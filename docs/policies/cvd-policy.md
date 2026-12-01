@@ -314,7 +314,7 @@ This is where the "open process, private data" balance is enforced.
   - **Low / Medium: under 37 days** (intake, deduplication and enrichment under 2 hours, then a SIRT hand-off of up to 7 days, then a 30-day embargo). There is no SIRT gate and no human patch review. Impacted Members are included and fix development starts at T0 + 2 hours, and the generated patch goes out as it is (by `security.md` or a pull request). Hardening findings follow this path and receive no CVE.
   - **High: under 44 days** (intake under 2 hours, 7 days of fix development by the impacted Members' PSIRT leads and the SIRT in a private fork, a SIRT hand-off of up to 7 days to inform upstream, then a 30-day embargo). The SIRT confirms the fix before upstream is informed.
   - **Critical: under 51 days** (the High flow with fix development of up to 14 days).
-  - **Black swans** (internet-shaking vulnerabilities) suspend every deadline above. The SIRT runs the case directly (Section 9 and the [Crit-Sit Playbook](../playbooks/crit-sit-playbook.md)).
+  - **Crit-Sit.** When the SIRT Director declares a Critical Situation, every deadline above is suspended and the SIRT runs the case directly under the [Crit-Sit Playbook](../playbooks/crit-sit-playbook.md).
   - Member invitations are automatic, based on each Member's prioritized package list. Embargo length and later timeline changes are negotiated with upstream case by case.
   - The SIRT's internal targets, such as informing upstream within 2 business days, are business days. They sit inside these public targets and are not themselves commitments.
   The longer totals for High and Critical reflect Member and SIRT fix development *before* hand-off, so the upstream maintainer receives a validated patch; they do not lengthen the 30-day upstream embargo. Actively exploited or exposed issues follow Section 9 instead.
@@ -356,7 +356,7 @@ CISA's Known Exploited Vulnerabilities (KEV) catalog — it moves to an
 - **Escalation.** Disputes over accelerating a timeline follow the dispute and
   appeals path in Section 15, with the Governing Board as the final escalation point.
 
-A **black swan** (an internet-shaking vulnerability) suspends every deadline in
+A declared **Critical Situation (Crit-Sit)** suspends every deadline in
 Section 8, and the SIRT runs the case directly under the
 [Crit-Sit Playbook](../playbooks/crit-sit-playbook.md).
 
@@ -515,7 +515,7 @@ SIRT@Akrites.dev.
 | 1.6     | 2026-11-23 | Editorial only — no change to policy substance. §3: term definitions moved to the Glossary and replaced with links, so each term is defined in one place (definitions of Collaborator, Clearinghouse, Finder, Owner and others carried into the Glossary unchanged in meaning). §7: states that this section holds the canonical nine-phase list and that the CVD Process and Case Handling Procedure follow it. To be reported to the Governing Board. |
 | 1.7     | 2026-11-23 | §5: the commitment "Communicate continuously" now reads "Consistent and reliable communication", since continuous communication cannot be promised (issue #105). To be reported to the Governing Board. |
 | 1.8     | 2026-11-23 | §8: where a case's agreed Public Disclosure date is more than 30 days after receipt, the SIRT designates the TLP restriction period to run until that date, as Charter §1(e)(ii) allows. This closes a gap between the Charter's 30-day default and the §8 disclosure targets. To be reported to the Governing Board. |
-| 1.9     | 2026-12-01 | Disclosure timelines replaced to match the SIRT Director's new timelines: 30-day upstream embargo (was 15 business days); total time to Public Disclosure under 37 / 44 / 51 days for Low-Medium / High / Critical (was ≤ 17 / 21 / 24 business days); calendar days for public targets. Low/Medium has no SIRT gate or human patch review; High and Critical add a 7 / 14-day Member fix phase before a hand-off of up to 7 days. TLP stages: AMBER+STRICT through fix development and hand-off, AMBER once upstream joins coordinated disclosure. SIRT designates the TLP restriction period on every case (Charter §1(e)(ii)). Black swans suspend every deadline. To be reported to the Governing Board. |
+| 1.9     | 2026-12-01 | Disclosure timelines replaced to match the SIRT Director's new timelines: 30-day upstream embargo (was 15 business days); total time to Public Disclosure under 37 / 44 / 51 days for Low-Medium / High / Critical (was ≤ 17 / 21 / 24 business days); calendar days for public targets. Low/Medium has no SIRT gate or human patch review; High and Critical add a 7 / 14-day Member fix phase before a hand-off of up to 7 days. TLP stages: AMBER+STRICT through fix development and hand-off, AMBER once upstream joins coordinated disclosure. SIRT designates the TLP restriction period on every case (Charter §1(e)(ii)). A declared Crit-Sit suspends every deadline. To be reported to the Governing Board. |
 
 ## 17. References
 

@@ -63,7 +63,7 @@ A Crit-Sit uses the commitments the SIRT already makes; it adds no new public SL
 | Read-in channels archived; material reclassified TLP:CLEAR | Within 72 hours of PD | Case Handling Procedure step 9 |
 | Post-incident review | Scheduled within 72 hours of PD | This playbook; Comms Play 18 |
 
-Where exploitation is not confirmed, the case keeps its CVD Policy §8 severity target (under 51 days for Critical) and the IC drives toward the earliest safe date. A shorter timeline set by the project or a coordinating list always governs (CVD Policy §9).
+A declared Crit-Sit suspends the CVD Policy §8 severity deadlines, and the IC drives toward the earliest safe date. A shorter timeline set by the project or a coordinating list always governs (CVD Policy §9).
 
 ---
 

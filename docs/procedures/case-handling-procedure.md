@@ -82,7 +82,7 @@ Times are calendar days from **T0**, the moment the intake API receives the repo
 | High | 7 days, by the impacted Members' PSIRT leads and the SIRT in a private fork. The SIRT confirms the fix, then informs upstream. | Up to 7 days | 30 days | Under 44 days |
 | Critical | Up to 14 days, otherwise the High flow | Up to 7 days | 30 days | Under 51 days |
 
-Member invitations are automatic, based on each Member's prioritized package list. Embargo length and later changes are negotiated with upstream case by case. A black swan (an internet-shaking vulnerability) suspends every deadline, and the SIRT runs the case directly under the [Crit-Sit Playbook](../playbooks/crit-sit-playbook.md). The numbered steps above apply in full to High and Critical cases; Low/Medium cases follow the flow in this table.
+Member invitations are automatic, based on each Member's prioritized package list. Embargo length and later changes are negotiated with upstream case by case. A declared Crit-Sit suspends every deadline, and the SIRT runs the case directly under the [Crit-Sit Playbook](../playbooks/crit-sit-playbook.md). The numbered steps above apply in full to High and Critical cases; Low/Medium cases follow the flow in this table.
 
 ![SIRT case timelines by Akrites severity, showing the stages, TLP labels and timelines for Low/Medium, High and Critical cases](../reference/case-timelines-by-severity.png)
 
