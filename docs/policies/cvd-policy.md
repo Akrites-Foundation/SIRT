@@ -2,12 +2,12 @@
 
 **Type:** Policy
 **Approver:** Governing Board
-**Version:** 1.8
+**Version:** 1.9
 **Status:** Board-reviewed — v1.0, 2026-10-20 (later edits reported to the Board)
 **Owner:** Akrites SIRT (Security Incident Response Team)
 **Primary contact:** SIRT@Akrites.dev
 **Canonical URL:** https://sirt.akrites.dev/security/policy
-**Last updated:** 2026-11-23
+**Last updated:** 2026-12-01
 
 > **Naming:** **Akrites SIRT** — the Security Incident Response Team hosted by the
 > Akrites Foundation — is the standard name used throughout this document.
@@ -117,10 +117,10 @@ rollout phase — see Section 12).
   within the Akrites SIRT's CNA scope, we reserve a CVE ID and publish and
   maintain the CVE Record in due time; otherwise we coordinate with the
   authoritative CNA (see Section 2).
-- **Target Public Disclosure:** ≤ 17 business days (Low/Medium), ≤ 21 bd (High), or ≤ 24 bd (Critical) from receipt, incorporating a 15-business-day proposed upstream embargo (see Section 8)
+- **Target Public Disclosure:** within **37 days** (Low/Medium), **44 days** (High) or **51 days** (Critical) of receipt, incorporating a 30-day proposed upstream embargo (see Section 8). These are calendar days; the SIRT's internal targets are in business days
 - **Consistent and reliable communication:** — we maintain an open dialogue, give status
   updates, and are transparent about anything that may delay resolution.
-- **Respect confidentiality:** — we handle case material under TLP 2.0: **TLP:RED** at intake, **TLP:AMBER+STRICT** during verification and remediation, **TLP:AMBER** for downstream staging, and **TLP:CLEAR** at the agreed public date (see the table in Section 8). We share only with those who need to know.
+- **Respect confidentiality:** — we handle case material under TLP 2.0: **TLP:RED** at intake, **TLP:AMBER+STRICT** during fix development and the SIRT hand-off, **TLP:AMBER** once upstream maintainers join coordinated disclosure, and **TLP:CLEAR** at the agreed public date (see the table in Section 8). We share only with those who need to know.
 - **Credit you:** — by default we credit the Finder under the name or handle they reported with, confirm the credit line with them before disclosure, and honor any request for anonymity (see Section 11).
 - **No NDA:** — we do not ask Finders to sign a non-disclosure agreement, and we cannot sign one on behalf of an Owner. Collaborators who are read in accept a confidentiality and embargo acknowledgement (the Read-In Notice).
 - **Be transparent about AI use:** — every advisory states, for both you and the
@@ -222,7 +222,7 @@ Discover → Deduplicate & Triage → Validate → Coordination → Patch → Te
 4. **Coordination** — Trusted Collaborators with a need-to-know are read in to
    assist with remediation, distribution, and disclosure. The team:
    1) determines whether an **embargo** is required,
-   2) sets a standard **15-business-day embargo window** to upstream maintainers,
+   2) sets a standard **30-day embargo window** to upstream maintainers,
    3) sets the **Public Disclosure (PD)** date, and
    4) prepares for the contingency that the embargo breaks early —
    deciding what can be shared with Consumers to protect themselves if details
@@ -256,7 +256,7 @@ Discover → Deduplicate & Triage → Validate → Coordination → Patch → Te
    authoritative CNA when the issue is outside the SIRT's scope).
 
 -  **Internal processing time** — the time Akrites takes to assess, deduplicate, enrich, and coordinate the finding.
--  **Upstream disclosure period** — the time provided to the affected project after Akrites formally engages with it (default 15 business days).
+-  **Upstream disclosure period** — the time provided to the affected project after Akrites formally engages with it (default 30 days).
 
 The SIRT tells the Finder, in writing, the date the upstream disclosure period starts.
 
@@ -283,8 +283,8 @@ This is where the "open process, private data" balance is enforced.
   | Phase | Who has access | TLP |
   | --- | --- | --- |
   | Intake & automated pipeline (submission, deduplication, enrichment, preliminary triage) | Finder and SIRT (Tier 0) | **TLP:RED** — named recipients only |
-  | Verification & remediation (human verification, patch development and testing, upstream maintainer engagement) | Read-in Tiers 1, 1.5 and 2 | **TLP:AMBER+STRICT** — recipient organization only, need-to-know |
-  | Downstream staging (second-order distributors, international coordinators) | Read-in Tiers 3 and 3.5 | **TLP:AMBER** — recipient organization and its clients, need-to-know; no onward sharing to other organizations |
+  | Fix development & SIRT hand-off (patch development in a private fork with the impacted Members' PSIRT leads; the SIRT informs upstream) | Tier 0, Tier 1 and impacted Members' PSIRT leads | **TLP:AMBER+STRICT** — recipient organization only, need-to-know |
+  | Coordinated disclosure (upstream maintainers engaged; patch testing; downstream staging, second-order distributors and international coordinators) | Adds Tier 1.5 (upstream maintainers), and Tiers 2, 3 and 3.5 as they are read in | **TLP:AMBER** — recipient organization and its clients, need-to-know; no onward sharing to other organizations |
   | Public Disclosure | Everyone | **TLP:CLEAR** |
 
   Material is never redistributed beyond what its current TLP label permits
@@ -293,10 +293,10 @@ This is where the "open process, private data" balance is enforced.
 
   The Akrites Charter (§1(e)(ii)) returns restricted TLP labels to TLP:CLEAR
   30 days after receipt unless the Governing Board or the SIRT designates a
-  longer restriction period. Where a case's agreed Public Disclosure date falls
-  more than 30 days after receipt (for example, a Critical case at 24 business
-  days, or an agreed extension), the SIRT designates the restriction period to
-  run until that date and records the designation in the case.
+  longer restriction period. Every severity target in this section ends after
+  day 30 (at day 37, 44 or 51), so for every case the SIRT designates the
+  restriction period to run until the agreed Public Disclosure date, and
+  records the designation in the case when the case opens.
 
 - **Need-to-know and read-in.** Access to embargoed details is restricted to the
   individuals required to resolve the issue. Collaborators are formally read in
@@ -310,12 +310,14 @@ This is where the "open process, private data" balance is enforced.
   basis; parties who need to preserve the embargo option must use private,
   confidential tooling. This is why AI use is captured at intake (Section 4.3).
   See the [Embargo Handling Guidelines](../guidelines/embargo-handling-guidelines.md) §4.3.
-- **Embargo duration.** The SIRT's default upstream embargo is 15 business days (bd). Accounting for intake/deduplication/enrichment, severity-based fix development and upstream hand-off, the total target window from report receipt to Public Disclosure (PD) is:
-  - Severity-Tiered Total Time to Public Disclosure (PD):
-    - Low / Medium Severity: Total time to PD is **≤ 17 business days** (Intake/Enrichment < 2 hours + SIRT Upstream hand-off ≤ 2 bd + Fix Development & Coordinated Disclosure 15 bd)
-    - High Severity: Total time to PD is **≤ 21 business days** (Intake/Enrichment < 2 hours + Fix Development ≤ 4 bd + SIRT Upstream hand-off ≤ 2 bd + Coordinated Disclosure 15 bd)
-    - Critical Severity: Total time to PD is **≤ 24 business days** (Intake/Enrichment < 2 hours + Fix Development ≤ 7 bd + SIRT Upstream hand-off ≤ 2 bd + Coordinated Disclosure 15 bd)
-  The longer totals for High and Critical reflect SIRT fix development *before* hand-off, so the upstream maintainer receives a validated patch; they do not lengthen the 15-bd upstream window. Actively exploited or exposed issues follow Section 9 instead.
+- **Embargo duration.** The SIRT's default upstream embargo is **30 days**, starting when the SIRT hands the case off to upstream. Times are calendar days from T0, the moment the intake API receives the report. The total target from receipt to Public Disclosure (PD) is shown in the [case timelines by severity](../reference/case-timelines-by-severity.png) and below:
+  - **Low / Medium: under 37 days** (intake, deduplication and enrichment under 2 hours, then a SIRT hand-off of up to 7 days, then a 30-day embargo). There is no SIRT gate and no human patch review. Impacted Members are included and fix development starts at T0 + 2 hours, and the generated patch goes out as it is (by `security.md` or a pull request). Hardening findings follow this path and receive no CVE.
+  - **High: under 44 days** (intake under 2 hours, 7 days of fix development by the impacted Members' PSIRT leads and the SIRT in a private fork, a SIRT hand-off of up to 7 days to inform upstream, then a 30-day embargo). The SIRT confirms the fix before upstream is informed.
+  - **Critical: under 51 days** (the High flow with fix development of up to 14 days).
+  - **Black swans** (internet-shaking vulnerabilities) suspend every deadline above. The SIRT runs the case directly (Section 9 and the [Crit-Sit Playbook](../playbooks/crit-sit-playbook.md)).
+  - Member invitations are automatic, based on each Member's prioritized package list. Embargo length and later timeline changes are negotiated with upstream case by case.
+  - The SIRT's internal targets, such as informing upstream within 2 business days, are business days. They sit inside these public targets and are not themselves commitments.
+  The longer totals for High and Critical reflect Member and SIRT fix development *before* hand-off, so the upstream maintainer receives a validated patch; they do not lengthen the 30-day upstream embargo. Actively exploited or exposed issues follow Section 9 instead.
 - Akrites SIRT will always **defer to the upstream project's own disclosure policy** where one exists. The disclosure timeline may be extended when additional time is reasonably required to develop and coordinate a fix. The upstream maintainer decides the PD date, including any extension; the SIRT advises, negotiates the date, and consults the Finder. Actively exploited issues follow Section 9. The SIRT Director is the final decision point for the SIRT: where the parties cannot agree, or a case would run past its severity target, the Director decides. The governing timeline is set by the precedence hierarchy in the
   [Embargo Handling Guidelines](../guidelines/embargo-handling-guidelines.md): a project's
   published policy or a coordinating list's cap takes precedence over the
@@ -353,6 +355,10 @@ CISA's Known Exploited Vulnerabilities (KEV) catalog — it moves to an
   principle and the leak-contingency handling in Section 8.
 - **Escalation.** Disputes over accelerating a timeline follow the dispute and
   appeals path in Section 15, with the Governing Board as the final escalation point.
+
+A **black swan** (an internet-shaking vulnerability) suspends every deadline in
+Section 8, and the SIRT runs the case directly under the
+[Crit-Sit Playbook](../playbooks/crit-sit-playbook.md).
 
 This accelerated track overrides the default and project-deferred timelines in
 Section 8; it does not override a shorter timeline a project or coordinating list
@@ -509,6 +515,7 @@ SIRT@Akrites.dev.
 | 1.6     | 2026-11-23 | Editorial only — no change to policy substance. §3: term definitions moved to the Glossary and replaced with links, so each term is defined in one place (definitions of Collaborator, Clearinghouse, Finder, Owner and others carried into the Glossary unchanged in meaning). §7: states that this section holds the canonical nine-phase list and that the CVD Process and Case Handling Procedure follow it. To be reported to the Governing Board. |
 | 1.7     | 2026-11-23 | §5: the commitment "Communicate continuously" now reads "Consistent and reliable communication", since continuous communication cannot be promised (issue #105). To be reported to the Governing Board. |
 | 1.8     | 2026-11-23 | §8: where a case's agreed Public Disclosure date is more than 30 days after receipt, the SIRT designates the TLP restriction period to run until that date, as Charter §1(e)(ii) allows. This closes a gap between the Charter's 30-day default and the §8 disclosure targets. To be reported to the Governing Board. |
+| 1.9     | 2026-12-01 | Disclosure timelines replaced to match the SIRT Director's new timelines: 30-day upstream embargo (was 15 business days); total time to Public Disclosure under 37 / 44 / 51 days for Low-Medium / High / Critical (was ≤ 17 / 21 / 24 business days); calendar days for public targets. Low/Medium has no SIRT gate or human patch review; High and Critical add a 7 / 14-day Member fix phase before a hand-off of up to 7 days. TLP stages: AMBER+STRICT through fix development and hand-off, AMBER once upstream joins coordinated disclosure. SIRT designates the TLP restriction period on every case (Charter §1(e)(ii)). Black swans suspend every deadline. To be reported to the Governing Board. |
 
 ## 17. References
 

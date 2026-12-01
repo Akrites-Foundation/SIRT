@@ -29,7 +29,7 @@ https://github.com/Akrites-Foundation/SIRT/blob/main/docs/policies/cvd-policy.md
 - Otherwise, the mitigation we propose in either configuration or elsewhere.
 
 ## 6. Embargo
-If your project has a published disclosure policy, we follow it. Otherwise, we propose an upstream embargo of fifteen (15) business days from <UPSTREAM_START_DATE>, with a proposed Public Disclosure date of <PD_DATE>. If you need more time to ship a fix, tell us and we will work out a date with you.
+If your project has a published disclosure policy, we follow it. Otherwise, we propose an upstream embargo of thirty (30) days from <UPSTREAM_START_DATE>, with a proposed Public Disclosure date of <PD_DATE>. If you need more time to ship a fix, tell us and we will work out a date with you.
 
 ## 7. Credit
 - Discovered by:

@@ -51,7 +51,7 @@ Audience key: **I** = internal team · **B** = Board/members · **P** = public. 
 | Automation ratio; capacity vs. demand | Efficiency/resourcing | I · B | Near | Ongoing (lightest weight) |
 | Acknowledgement within 2 business days (% of reports) | Commitment (SECURITY.md) | I · B · P | Now | Ongoing |
 | Initial assessment within 10 business days (%) | Commitment (SECURITY.md) | I · B · P | Now | Ongoing |
-| PD within severity target (≤ 17/21/24 bd) (%) | Commitment (CVD Policy §5) | I · B · P* | Near | Ongoing |
+| PD within severity target (under 37/44/51 days) (%) | Commitment (CVD Policy §5) | I · B · P* | Near | Ongoing |
 | Actionable guidance within 7 days of confirmed exploitation (%) | Commitment (CVD Policy §9) | I · B · P* | Near | Ongoing |
 | Appeals acknowledged within 3 bd / resolved within 10 bd (%) | Commitment (CVD Policy §15) | I · B | Now | Ongoing |
 | Known-affected consumers on a fixed version at 30 / 90 days post-PD | Outcome (MoLR Policy Part IV §2) | I · B | Later | — |

@@ -31,7 +31,7 @@ checklist. Unplanned disclosure (a leak or embargo break) is handled in the
   PD can be **intentional** (our coordinated release) or **unintentional** (a leak/break). Once
   information is genuinely public, it is public regardless of how it got there.
 - **Embargo / confidentiality arrangement:** an agreement that named parties will hold vulnerability
-  information privately until an agreed time or trigger. Default proposed upstream embargo is **15 business days (bd)** from owner hand-off (targeting total time to PD of ≤ 17 bd Low/Med, ≤ 21 bd High, ≤ 24 bd Critical), negotiable and deferring to upstream (see Embargo Handling Guidelines).
+  information privately until an agreed time or trigger. Default proposed upstream embargo is **30 days** from the SIRT hand-off to upstream (targeting total time to PD of under 37 days Low/Med, under 44 days High, under 51 days Critical), negotiable and deferring to upstream (see Embargo Handling Guidelines).
 - **PD date (Coordinated Release Date, CRD):** the pre-agreed date/time for intentional PD, set when the fix
   is available and an identifier is assigned. Other Akrites documents call this the PD date.
 - **Tiered / read-in sharing:** sharing with specific trusted parties under a confidentiality
