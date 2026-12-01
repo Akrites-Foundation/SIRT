@@ -118,7 +118,7 @@ flowchart TB
 <a id="1-contact-and-escalation-ladder"></a>
 <a id="contact-and-escalation-ladder"></a>
 
-This is the one place the ladder is written down. The other docs link here. Timing rules (the T0 + 30-day decision point and the 90-day abandonment floor) are set by the [MoLR Policy](../policies/molr-policy.md); this section gives the steps. Record every attempt, as it happens, in the [contact attempt log](../../templates/contact-attempt-log.md).
+This is the one place the ladder is written down. The other docs link here. Timing rules (the decision point, which is the case's Public Disclosure date, and the 90-day abandonment floor) are set by the [MoLR Policy](../policies/molr-policy.md); this section gives the steps. Record every attempt, as it happens, in the [contact attempt log](../../templates/contact-attempt-log.md).
 
 Before you start, check you have the right person: re-check `SECURITY.md`, PVR, `security.txt`, `OWNERS`/`CODEOWNERS`, `Stewards.md`, LFX listings and member contacts, and confirm our message looks legitimate (signed, verifiable). Silence is often a bad address, not an absent maintainer. To tell unmaintained, unresponsive and overwhelmed apart, see [Upstream Engagement Guidelines](../guidelines/upstream-engagement-guidelines.md) §2.2.
 
@@ -128,7 +128,7 @@ Before you start, check you have the right person: re-check `SECURITY.md`, PVR, 
 | 2. Re-send, widen contacts | 3 business days with no acknowledgement | Re-send on a second verified channel: commit-history emails, registry contacts, or a warm introduction from a member engineer who knows the project. Use [Play 10](../playbooks/communications-playbook.md). Offer to reduce their burden: label our work an "initial/proposed patch", offer testing help, offer PVR enablement. | SIRT case coordinator |
 | 3. Escalate | 7 business days with no acknowledgement | Go to the umbrella organization, foundations and distro security teams. Log every attempt. | SIRT case coordinator |
 | 4. Hand off and warn | Before the decision point | Hand off to a coordinator (CERT/CC, VINCE, CNA-LR) where one applies. Tell the maintainer plainly, in writing, that if we hear nothing by the decision point we will consider next steps to protect users, and give them the chance to respond first. | SIRT case coordinator |
-| 5. Decision point | T0 + 30 days | Move to the disclosure clock actions: advisory, VEX and source patch publish as usual. MoLR becomes possible only after the abandonment floor. | SIRT Director decides and approves any last-resort release; Governing Board informed |
+| 5. Decision point | The case's Public Disclosure date | Move to the disclosure clock actions: advisory, VEX and source patch publish as usual. MoLR becomes possible only after the abandonment floor. | SIRT Director decides and approves any last-resort release; Governing Board informed |
 
 Any reply moves the case back to normal coordination. Any sign of life restarts the abandonment floor.
 

@@ -78,7 +78,7 @@ Times are calendar days from **T0**, the moment the intake API receives the repo
 
 | Severity | Member fix development | SIRT hand-off to upstream | Embargo | Total to Public Disclosure |
 | --- | --- | --- | --- | --- |
-| Low / Medium | Starts at T0 + 2 hours. No SIRT gate and no human patch review; the generated patch goes out as it is (`security.md` or a pull request). Hardening findings follow this path and get no CVE. | Up to 7 days (target: 2 business days) | 30 days | Under 37 days |
+| Low / Medium | No SIRT gate and no human patch review. Once automated enrichment is done, the SIRT brings in the impacted Members and upstream as early as it can. The generated patch goes out as it is (`security.md` or a pull request). Hardening findings follow this path and get no CVE. | Up to 7 days (target: 2 business days) | 30 days | Under 37 days |
 | High | 7 days, by the impacted Members' PSIRT leads and the SIRT in a private fork. The SIRT confirms the fix, then informs upstream. | Up to 7 days | 30 days | Under 44 days |
 | Critical | Up to 14 days, otherwise the High flow | Up to 7 days | 30 days | Under 51 days |
 

@@ -23,7 +23,7 @@ A Crit-Sit is a **mode of the existing CVD lifecycle, not a separate process.** 
 | --- | --- |
 | **Trigger criteria** | Confirmed active exploitation in the wild (CVD Policy §9); a supply-chain compromise — malicious release, compromised maintainer account or signing key (MoLR Policy Part II §4, *Suspect / Compromised*); a critical vulnerability that has broken, or is about to break, embargo with broad exposure (Public Disclosure Guidelines §5); or a critical vulnerability spanning many projects or vendors that needs one synchronized response. |
 | **Declared by** | The **SIRT Director**, who also declares it closed. |
-| **TLP handling** | Phased, per CVD Policy §8: **TLP:RED** at intake, **TLP:AMBER+STRICT** for fix development and the SIRT hand-off, **TLP:AMBER** once upstream maintainers join coordinated disclosure (Tiers 1.5, 2, 3, 3.5), **TLP:CLEAR** at Public Disclosure. |
+| **TLP handling** | Phased, per CVD Policy §8: **TLP:RED** at intake, **TLP:AMBER+STRICT** for fix development and the SIRT hand-off, **TLP:AMBER** once the upstream maintainer has joined the case (Tiers 1.5, 3, 3.5), **TLP:CLEAR** at Public Disclosure. |
 | **Response timing** | Declaration as soon as a trigger is confirmed; actionable guidance to defenders within **7 days** of confirmed exploitation (CVD Policy §9). See §3. |
 | **Read-in and escalation** | The Incident Commander approves every read-in under the Read-In Policy (§6), on the SIRT case coordinator's verification of the gates and prerequisites. The Director escalates to the Governing Board through Comms Play 19. |
 

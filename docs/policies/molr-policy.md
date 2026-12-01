@@ -76,11 +76,11 @@ This policy governs SIRT actions when coordinated vulnerability disclosure (CVD)
 
 | Clock | Purpose | Speed / Controls |
 | :--- | :--- | :--- |
-| **Disclosure Clock** | Governs how quickly downstream users are protected via advisories and mitigations. | **SSVC-adjustable** based on severity, EPSS, and active exploitation. Default decision point at **T0 + 30 days**, aligned with the CVD Policy's 30-day upstream embargo. |
+| **Disclosure Clock** | Governs how quickly downstream users are protected via advisories and mitigations. | **SSVC-adjustable** based on severity, EPSS, and active exploitation. Default decision point is the case's agreed Public Disclosure date under the CVD Policy (never later than day 37, 44 or 51 from T0, by severity). |
 | **Abandonment Clock** | Governs when Akrites may conclude a project is abandoned and eligible for Track B. Does not apply to the EOL-branch path (§4), which never declares a project abandoned. | **Hard floor: 90 calendar days of total silence** across all channels. This period may begin at the T0 of a trusted third party's contact attempts, provided a complete log of those attempts is submitted (see §3.2). Insensitive to severity or exploit pressure. |
 
 ### 3.1 Disclosure Clock Contact & Escalation
-The SIRT works a fixed contact and escalation ladder from T0 to the T0 + 30-day decision point, recording every attempt. The ladder is set out in the [MoLR Procedure](../procedures/molr-procedure.md#contact-and-escalation-ladder).
+The SIRT works a fixed contact and escalation ladder from T0 to the decision point (the case's Public Disclosure date), recording every attempt. The ladder is set out in the [MoLR Procedure](../procedures/molr-procedure.md#contact-and-escalation-ladder).
 
 ### 3.2 Trusted Third-Party Clock Start
 * **Who qualifies**: For now, a trusted third party is an **active Akrites member organization**. Other coordinators (for example, a government CERT) will be defined once Akrites accepts reports from outside its membership.
@@ -175,4 +175,4 @@ Downstream users are routed to fixes through machine-readable advisories (OSV, V
 | 1.1 (draft) | 2026-11-10 | Approval of Track B moves to the SIRT Director, with the Governing Board informed (§5.2). "Do not fork" gains a critical-infrastructure exception decided by the SIRT Director, with advance notice to the maintainer (Part I §6). A returning maintainer takes control back and chooses how to continue (Part I §5). Adds transfer on request at the end of an engagement (§6). Aligns with the [MoLR Procedure](../procedures/molr-procedure.md) v0. |
 | 1.2 (draft) | 2026-11-23 | §5.1: the SIRT Director sets and publishes the concurrency cap and the criticality threshold, and informs the Governing Board of changes. |
 | 1.3 (draft) | 2026-11-23 | §5.2: fallback approver if the SIRT Director is conflicted is the Technical PgM Director (replaces undefined "CTO"). §6: states that MoLR is not maintainership under Charter §1(d). To be reported to the Governing Board. |
-| 1.4 (draft) | 2026-12-01 | §3 and §3.1: the Disclosure Clock decision point moves from T0 + 15 business days to T0 + 30 days, to match the CVD Policy's new 30-day upstream embargo (CVD Policy v1.9). To be reported to the Governing Board. |
+| 1.4 (draft) | 2026-12-01 | §3 and §3.1: the Disclosure Clock decision point changes from T0 + 15 business days to the case's agreed Public Disclosure date under the CVD Policy v1.9 (never later than day 37, 44 or 51 from T0). To be reported to the Governing Board. |

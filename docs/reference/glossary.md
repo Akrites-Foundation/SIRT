@@ -113,7 +113,7 @@ Entries within each section are ordered alphabetically. Instructions for proposi
 | **PVR (Private Vulnerability Reporting)** | A project's supported private channel for receiving vulnerability reports (e.g., GitHub's PVR feature). Akrites encourages projects to enable it. | — |
 | **SBOM (Software Bill of Materials)** | A formal inventory of the components in a piece of software. | [cisa.gov/sbom](https://www.cisa.gov/sbom) |
 | **TLP (Traffic Light Protocol)** | A standard set of labels governing how far information may be shared. | [first.org/tlp](https://www.first.org/tlp/) |
-| **TLP:AMBER** | Need-to-know sharing within the recipient's organization **and its clients**. Akrites uses it once upstream maintainers join coordinated disclosure, and for downstream staging (Tiers 1.5, 2, 3, 3.5). | [first.org/tlp](https://www.first.org/tlp/) |
+| **TLP:AMBER** | Need-to-know sharing within the recipient's organization **and its clients**. Akrites uses it once the upstream maintainer has joined the case (Tier 1.5), and for downstream staging (Tiers 3, 3.5). | [first.org/tlp](https://www.first.org/tlp/) |
 | **TLP:AMBER+STRICT** | Need-to-know sharing within the recipient's **organization only**. Akrites' default for fix development and the SIRT hand-off. | [first.org/tlp](https://www.first.org/tlp/) |
 | **TLP:GREEN** | Sharing within a community, but not public. Akrites uses it only for non-case material (e.g., sanitized postmortem summaries, trend reports) — never for case material before PD. | [first.org/tlp](https://www.first.org/tlp/) |
 | **TLP:RED** | For named recipients only — no onward sharing, including within one's own organization. | [first.org/tlp](https://www.first.org/tlp/) |

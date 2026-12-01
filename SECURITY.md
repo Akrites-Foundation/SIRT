@@ -46,7 +46,7 @@ To help us validate and reproduce the issue quickly, please include:
 | Acknowledgement | Receipt confirmed within **2 business days** |
 | Initial triage  | Triage and validation status provided within **10 business days** |
 | Communication   | Ongoing status updates through remediation |
-| Confidentiality | Phased TLP per our CVD policy: **TLP:RED** at intake, **TLP:AMBER+STRICT** during fix development and hand-off, **TLP:AMBER** once upstream maintainers join coordinated disclosure, **TLP:CLEAR** at public disclosure |
+| Confidentiality | Phased TLP per our CVD policy: **TLP:RED** at intake, **TLP:AMBER+STRICT** during fix development and hand-off, **TLP:AMBER** once the upstream maintainer has joined the case, **TLP:CLEAR** at public disclosure |
 | Credit          | Finder credited by default; anonymity honored on request |
 | Disclosure      | Coordinated with maintainers and finders under a proposed **30-day** upstream embargo; target under 37/44/51 days from receipt for Low–Medium/High/Critical |
 

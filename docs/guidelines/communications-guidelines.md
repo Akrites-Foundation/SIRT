@@ -59,8 +59,8 @@ Intake processing by the SIRT pipeline enforces three prioritized tiers:
 | Marking | Meaning in practice |
 | --- | --- |
 | **TLP:RED** | Named recipients only. Intake and the automated pipeline (Tier 0). No forwarding. |
-| **TLP:AMBER+STRICT** | Recipient's organization only, need-to-know. Fix development and SIRT hand-off material (Tiers 0 and 1, impacted Members' PSIRT leads, and the first message to upstream). |
-| **TLP:AMBER** | Recipient's organization and its clients, need-to-know. Coordinated disclosure, once upstream maintainers have joined (Tiers 1.5, 2, 3, 3.5). No onward sharing to other organizations. |
+| **TLP:AMBER+STRICT** | Recipient's organization only, need-to-know. Fix development and SIRT hand-off material (Tiers 0, 1 and 2, impacted Members' PSIRT leads, and the first message to upstream). |
+| **TLP:AMBER** | Recipient's organization and its clients, need-to-know. Coordinated disclosure, once the upstream maintainer has joined the case (Tier 1.5), and downstream staging (Tiers 3, 3.5). No onward sharing to other organizations. |
 | **TLP:GREEN** | Community/peer sharing, not public. **Not used for case material before PD** (CVD Policy §8); use for non-case material such as postmortem summaries and trend reports. |
 | **TLP:CLEAR** | Public — only at/after PD. |
 

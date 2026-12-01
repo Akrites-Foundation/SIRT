@@ -5,7 +5,7 @@ Pre-written messages for each communication point in the
 Replace every `{{PLACEHOLDER}}` before sending. Pre-disclosure material follows
 the phased TLP model in CVD Policy §8: **TLP:RED** at intake (Finder and SIRT),
 **TLP:AMBER+STRICT** during fix development and the SIRT hand-off, **TLP:AMBER**
-once upstream maintainers join coordinated disclosure (read-in Tiers 1.5, 2, 3
+once the upstream maintainer has joined the case (read-in Tiers 1.5, 3
 and 3.5), and **TLP:CLEAR** at Public Disclosure.
 
 Every embargoed notification and public advisory carries an **AI use** block
