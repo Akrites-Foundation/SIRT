@@ -144,7 +144,7 @@ The coordinator function centers on three activities that are distinct from an
 Owner's own vulnerability handling:
 
 1. **Intake and routing.** Receive a report when the SIRT is not the Owner;
-   deduplicate it against work already in flight; validate the finding and its
+   deduplicate it against work already in progress; validate the finding and its
    severity; and identify the right upstream project(s) and maintainer(s) to
    engage, confirming or assigning ownership.
 2. **Bridging Finder and Owner.** Establish a trusted channel between parties who
@@ -211,11 +211,11 @@ Discover → Deduplicate & Triage → Validate → Coordination → Patch → Te
    flight and merged if it duplicates a known case. Deduplication is the critical
    first step — a large share of reports arrive already known or in-flight. The
    Owner (or the SIRT, as coordinator) then reviews the report against prior risk
-   assessments, threat models, and bug bars to decide whether it is a
+   assessments, threat models, and severity thresholds to decide whether it is a
    vulnerability, a bug, or intended behavior.
 
 3. **Validate** — The finding is confirmed or refuted and reproduced, and its
-   severity and root cause are enriched (CWE, CVSS, blast radius). Additional
+   severity and root cause are enriched (CWE, CVSS, potential impact). Additional
    parties may be brought in to assist with review. A CVE ID is reserved for the
    issue if it is within the Akrites SIRT's CNA scope; otherwise by the authoritative CNA (Section 2).
 
@@ -337,7 +337,7 @@ This is where the "open process, private data" balance is enforced.
 
 ## 9. Actively exploited vulnerabilities
 
-Confirmed exploitation in the wild changes the calculus: defenders need
+Confirmed exploitation in the wild changes the risk assessment: defenders need
 protection immediately, and a private embargo no longer serves users. When the
 SIRT confirms active in-the-wild exploitation of a reported vulnerability — for
 example through credible telemetry, a public working exploit, or listing in
@@ -417,7 +417,7 @@ is opened, reports outside the active class(es) may be deferred or handled
 manually; the SIRT states the currently active intake modes at the Canonical URL. Intake is currently open to member reports; unsolicited / public reports are planned to open by the end of 2026. Anonymous reporting is not available in the earliest phase and opens with the
 unsolicited / public class.
 
-**Technical contribution is the price of admission.** For member and
+**Technical contribution is required for participation.** For member and
 working-group reports, intake and read-in carry an expectation that the reporting
 party contributes meaningfully to resolving the case — analysis, a patch, tests,
 or staging — rather than only reporting. This keeps the coordination model
