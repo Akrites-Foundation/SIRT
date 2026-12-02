@@ -29,7 +29,7 @@ This process is a lightweight, manual version of the broader [CVD](../processes/
 - **Akrites Case Coordinator**: Akrites staff on the Akrites SIRT, not a Member engineer. The Akrites Case Coordinator checks the issue list in GitHub every business day, picks up each report after the automated first triage, assigns it to a Member engineer based on severity and prioritization, and owns the case through Public Disclosure. The title tells the Akrites Case Coordinator apart from a Member engineer.
 - **Member engineer**: an engineer seconded from a member organization. A Member engineer does the technical assessment (reproduces, finds the root cause, scores) and helps with the patch and the report. Member engineers do not own cases.
 
-> Everyone above sees pre-disclosure material, so each must be read in under the [Read-In Policy](../policies/read-in-policy.md) and the [Read-In Procedure](read-in-procedure.md). Issues in these repositories are TLP:RED at intake, TLP:AMBER+STRICT through fix development and hand-off to upstream, and TLP:AMBER once the upstream maintainer joins the case (CVD Policy §8).
+> Everyone (members) is able to see pre-disclosure material, so each member must be read in under the [Read-In Policy](../policies/read-in-policy.md) and the [Read-In Procedure](read-in-procedure.md) to review cases. Issues in these repositories are TLP:RED at intake, TLP:AMBER+STRICT through fix development and hand-off to upstream, and TLP:AMBER once the upstream maintainer joins the case (CVD Policy §8).
 
 ## Tools assisting this process
 - **GitHub**: 
