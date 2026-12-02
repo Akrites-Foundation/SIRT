@@ -50,7 +50,7 @@ To help us validate and reproduce the issue quickly, please include:
 | Credit          | Finder credited by default; anonymity honored on request |
 | Disclosure      | Coordinated with maintainers and finders under a proposed **30-day** upstream embargo; target under 37/44/51 days from receipt for Low–Medium/High/Critical |
 
-## If you can't reach us, or we go quiet
+## If you can't reach us, or we stop responding after an initial response
 If you believe the process has stalled, add a comment to your private report, or email **SIRT@Akrites.dev** with your report link. If you disagree with how your report was handled, see the disputes and appeals path in [CVD Policy §15](docs/policies/cvd-policy.md). If the vulnerability is being actively exploited, tell us immediately so we can accelerate.
 
 ## Our process at a glance
