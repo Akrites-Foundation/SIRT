@@ -4,9 +4,9 @@ Pre-written messages for each communication point in the
 [CVD Policy](../docs/policies/cvd-policy.md) lifecycle.
 Replace every `{{PLACEHOLDER}}` before sending. Pre-disclosure material follows
 the phased TLP model in CVD Policy §8: **TLP:RED** at intake (Finder and SIRT),
-**TLP:AMBER+STRICT** during verification and remediation (read-in Tiers 1, 1.5
-and 2), **TLP:AMBER** for downstream staging (Tiers 3 and 3.5), and
-**TLP:CLEAR** at Public Disclosure.
+**TLP:AMBER+STRICT** during fix development and the SIRT hand-off, **TLP:AMBER**
+once the upstream maintainer has joined the case (read-in Tiers 1.5, 3
+and 3.5), and **TLP:CLEAR** at Public Disclosure.
 
 Every embargoed notification and public advisory carries an **AI use** block
 stating, for both the Finder and the Akrites SIRT, whether and how AI/LLM tooling was
@@ -94,10 +94,10 @@ Next steps:
     upstream maintainers to develop a fix (Low / Medium)}}.
   - We will request a CVE ID via {{CNA}}.
   - The upstream disclosure period starts on {{UPSTREAM_START_DATE}}. Our
-    default is 15 business days from that date, unless {{PROJECT}}'s own
+    default is 30 days from that date, unless {{PROJECT}}'s own
     disclosure policy sets a different timeline, which we follow.
   - Proposed Public Disclosure target: {{PD_DATE}} (our target from receipt is
-    {{≤ 17 / ≤ 21 / ≤ 24}} business days for {{Low–Medium / High / Critical}}
+    {{under 37 / under 44 / under 51}} days for {{Low–Medium / High / Critical}}
     severity; we aim to disclose as soon as a fix can ship). Let us know if
     this timing works for you.
 

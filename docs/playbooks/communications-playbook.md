@@ -460,7 +460,7 @@ reporting is relevant. Defer to upstream process where one exists.
 
 ## Play 12 — Embargo extension request / negotiation
 
-**When to use:** The fix needs more time than the default window (guideline: 15 business days proposed upstream embargo; total target time to PD of ≤ 17 bd Low/Med, ≤ 21 bd High, ≤ 24 bd Critical).
+**When to use:** The fix needs more time than the default window (guideline: 30-day proposed upstream embargo; total target time to PD of under 37 days Low/Med, under 44 days High, under 51 days Critical).
 **Audience:** Finder, maintainer, and any read-in parties affected by the date.
 **Channel & TLP:** Case channel; TLP:AMBER+STRICT.
 

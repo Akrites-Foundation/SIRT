@@ -79,7 +79,7 @@ Quality of the packet directly sets the pace. Model the report on what maintaine
 
 - Label contributions as an **"initial/proposed patch"** and explicitly invite the maintainer to
   refine or replace it.
-- We do **not** impose timelines. The embargo/PD window is a guideline we negotiate (a proposed 15-business-day upstream embargo), and we defer to upstream where they have their own process.   The narrow exceptions — confirmed exploitation or a public break — are in CVD Policy §9 and the public-disclosure guidance §5.
+- We do **not** impose timelines. The embargo/PD window is a guideline we negotiate (a proposed 30-day upstream embargo), and we defer to upstream where they have their own process.   The narrow exceptions — confirmed exploitation or a public break — are in CVD Policy §9 and the public-disclosure guidance §5.
 - Confirm the fix with the maintainer where possible rather than assuming; respect their final call
   on the fix and the disclosure date.
 

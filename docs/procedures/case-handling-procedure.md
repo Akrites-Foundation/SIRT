@@ -38,7 +38,7 @@ Discover → Deduplicate & Triage → Validate → Coordination → Patch → Te
 
 ### 4. Coordination — embargo & disclosure date
 - Identify read-in **Collaborators** (need-to-know only); formally read them in following the [Read-In Policy](../policies/read-in-policy.md) and log each acceptance of the Read-In Notice.
-- Decide whether an embargo is required; propose the **Public Disclosure (PD)** date to the maintainer, who has final say, and keep the Finder informed — tell the Finder in writing the date the upstream disclosure period starts (CVD Policy §7). Proposed upstream embargo: 15 business days (total target time to PD: **≤ 17 bd** Low/Med, **≤ 21 bd** High, **≤ 24 bd** Critical).
+- Decide whether an embargo is required; propose the **Public Disclosure (PD)** date to the maintainer, who has final say, and keep the Finder informed — tell the Finder in writing the date the upstream disclosure period starts (CVD Policy §7). Proposed upstream embargo: 30 days (total target time to PD: **under 37 days** Low/Med, **under 44 days** High, **under 51 days** Critical).
 - Record the agreed release trigger or date, who is participating, and the publication permissions agreed with the Finder and upstream. Align the advisory to the upstream release.
 - Prepare the **leak contingency** (Template 5): what to tell Consumers if
   details surface early.
@@ -71,6 +71,20 @@ Discover → Deduplicate & Triage → Validate → Coordination → Patch → Te
   high-impact issues, the general community channel too.
 - Reference the CVE ID; link the OSV record. Flip private patch branches public.
 - Credit the Finder and participating maintainers following the [Attribution and AI-Use Disclosure Policy](../policies/attribution-and-ai-use-disclosure-policy.md). Reclassify case material to TLP:CLEAR and archive read-in coordination channels within 72 hours.
+
+### Timeline by severity
+
+Times are calendar days from **T0**, the moment the intake API receives the report. Intake, deduplication and enrichment are automated and take under 2 hours for every severity. The SIRT's internal targets, such as informing upstream within 2 business days, are business days. The timeline is set by [CVD Policy §8](../policies/cvd-policy.md).
+
+| Severity | Member fix development | SIRT hand-off to upstream | Embargo | Total to Public Disclosure |
+| --- | --- | --- | --- | --- |
+| Low / Medium | No SIRT gate and no human patch review. Once automated enrichment is done, the SIRT brings in the impacted Members and upstream as early as it can. The generated patch goes out as it is (`security.md` or a pull request). Hardening findings follow this path and get no CVE. | Up to 7 days (target: 2 business days) | 30 days | Under 37 days |
+| High | 7 days, by the impacted Members' PSIRT leads and the SIRT in a private fork. The SIRT confirms the fix, then informs upstream. | Up to 7 days | 30 days | Under 44 days |
+| Critical | Up to 14 days, otherwise the High flow | Up to 7 days | 30 days | Under 51 days |
+
+Member invitations are automatic, based on each Member's prioritized package list. Embargo length and later changes are negotiated with upstream case by case. A declared Crit-Sit suspends every deadline, and the SIRT runs the case directly under the [Crit-Sit Playbook](../playbooks/crit-sit-playbook.md). The numbered steps above apply in full to High and Critical cases; Low/Medium cases follow the flow in this table.
+
+![SIRT case timelines by Akrites severity, showing the stages, TLP labels and timelines for Low/Medium, High and Critical cases](../reference/case-timelines-by-severity.png)
 
 ### Case checkpoints
 Give each open item an owner and a next action, and mark items that do not apply as not applicable.

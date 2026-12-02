@@ -21,24 +21,24 @@ It exists to give the SIRT a predictable, defensible default while making one th
 
 ## 2. Core principle: the default is a starting point, not the rule
 
-The SIRT proposes a standard upstream embargo of 15 business days from the point a finding is validated and handed off to upstream maintainers. Accounting for automated intake, fix development, and hand-off SLOs, the total target time to Public Disclosure (PD) is ≤ 17 business days for Low/Medium severity, ≤ 21 business days for High severity, and ≤ 24 business days for Critical severity.
+The SIRT proposes a standard upstream embargo of 30 days from the point the SIRT hands a finding off to upstream maintainers. Accounting for automated intake, Member fix development, and the hand-off, the total target time to Public Disclosure (PD) is under 37 days for Low/Medium severity, under 44 days for High severity, and under 51 days for Critical severity, counted in calendar days from receipt (the [case timelines by severity](../reference/case-timelines-by-severity.png) show the stages).
 
 **The default yields to the upstream project in every case where the project has its own policy.** The order of precedence the SIRT follows is:
 
 1. **A published upstream security/disclosure policy** for the affected project. If the project states an embargo length, a maximum, a fixed cadence, or a "fix-ready-then-disclose" rule, that governs.
 2. **A coordinating list or hub the project routes through** (e.g., the Linux kernel security team, the Openwall `linux-distros` list). Where an issue must flow through one of these, its rules cap the embargo regardless of the SIRT default — see §5.
 3. **A timeline negotiated with the maintainer** for this specific case, where no published policy exists.
-4. **The SIRT default — a 15-business-day proposed upstream embargo**, used only when none of the above applies (typically an unmaintained or policy-less project).
+4. **The SIRT default — a 30-day proposed upstream embargo**, used only when none of the above applies (typically an unmaintained or policy-less project).
 
 Practically: the SIRT case coordinator records which of these four applies at the start of Coordination and sets the PD date accordingly. If the applicable upstream timeline is *shorter* than the SIRT default, the SIRT uses the shorter one. If a project explicitly permits *longer* (rare, and mostly for cross-vendor hardware/microarchitectural issues), the SIRT may follow it with Governing Board awareness.
 
-### Why a 15-business-day default (and why it flexes down so often)
+### Why a 30-day default (and why it flexes down so often)
 
-A single fixed number is easy to communicate and lets members and downstream consumers plan. Fifteen business days (about three calendar weeks) sits well inside industry norms — CERT/CC commonly uses ~45 days and 90 days is the outer bound used by programs such as Project Zero — while most active open source projects move faster still. Because the fastest-moving, highest-impact projects (see §5) run embargoes measured in **days, not weeks**, the SIRT will in practice spend far more time shortening the default than extending it. The default mainly matters for projects that have *no* policy at all.
+A single fixed number is easy to communicate and lets members and downstream consumers plan. Thirty days sits well inside industry norms — CERT/CC commonly uses ~45 days and 90 days is the outer bound used by programs such as Project Zero — while most active open source projects move faster still. Because the fastest-moving, highest-impact projects (see §5) run embargoes measured in **days, not weeks**, the SIRT will in practice spend far more time shortening the default than extending it. The default mainly matters for projects that have *no* policy at all.
 
 ## 3. Guidance for the reader
 
-> When you open a case, do not assume the SIRT default applies. **Look up the upstream project's security policy first.** Check, in order: a `SECURITY.md` / security policy page in the project repo; a `/security` or "slash security" page and a `security@` contact; the project's advisory or announce channels; and whether the project routes security issues through a known coordinating list (kernel security team, `linux-distros`, a distro PSIRT). Set the PD date to match whatever you find. Use the 15-business-day default only when you have confirmed there is nothing to defer to.
+> When you open a case, do not assume the SIRT default applies. **Look up the upstream project's security policy first.** Check, in order: a `SECURITY.md` / security policy page in the project repo; a `/security` or "slash security" page and a `security@` contact; the project's advisory or announce channels; and whether the project routes security issues through a known coordinating list (kernel security team, `linux-distros`, a distro PSIRT). Set the PD date to match whatever you find. Use the 30-day default only when you have confirmed there is nothing to defer to.
 
 ## 4. What Finders need to know before reporting to the SIRT
 
@@ -119,11 +119,11 @@ Some projects run scheduled release trains rather than per-issue embargoes — e
 2. **Set PD to the shortest applicable timeline.** When multiple parties/components are involved with different windows, the tightest binding constraint (e.g., a `linux-distros` 14-day cap, or a project that has already committed to a date) governs the synchronized window.
 3. **The maintainer decides the PD date.** The SIRT proposes and negotiates, and consults the Finder; the maintainer approves or revises the PD date for their project. The SIRT does not extend an embargo past what the project or a coordinating list permits. The SIRT Director is the final decision point for the SIRT where the parties cannot agree or a case would run past its severity target (CVD Policy §8).
 4. **Prepare for embargo break from day one.** Per the FIRST guidance and the Coordination phase of the SIRT process, hold ready an interim advisory and consumer-protection guidance so that if the embargo leaks or an in-the-wild exploit appears, the SIRT can move immediately to accelerated or full disclosure. Recent kernel cases (multiple 2026 embargo collapses driven by AI-accelerated independent discovery) show this is now a routine contingency, not an edge case.
-5. **TLP throughout.** The embargo is enforced technically and procedurally via TLP 2.0 — TLP:RED at intake, TLP:AMBER+STRICT for verification and remediation, TLP:AMBER for downstream staging, TLP:CLEAR at PD (CVD Policy §8) — and least-privilege read-in.
+5. **TLP throughout.** The embargo is enforced technically and procedurally via TLP 2.0 — TLP:RED at intake, TLP:AMBER+STRICT for fix development and the SIRT hand-off, TLP:AMBER once the upstream maintainer has joined the case, TLP:CLEAR at PD (CVD Policy §8) — and least-privilege read-in.
 6. **Set Finder expectations at intake.** Confirm the Finder understands the timeline is governed by the project/list (§4.1), that duplicate reports may exist and alter the window (§4.2), and classify the report's **embargo eligibility** based on the tooling used — reports developed with public LLMs are treated as having **no embargo available** (§4.3).
 7. **Handle duplicates transparently.** When deduplication surfaces overlapping reports, inform the affected reporters that a duplicate exists (without leaking another Finder's confidential detail), and account for any embargo already set — or foreclosed — by a parallel discloser or Coordinator.
-8. **Unmaintained / unresponsive projects.** Where no policy and no responsive maintainer exist, the 15-business-day proposed embargo applies as the working clock. If the project remains unresponsive, follow the [Maintainer of Last Resort Policy](../policies/molr-policy.md): escalate per its disclosure clock, publish advisories and VEX at the decision point, and — only with Governing Board approval — a last-resort security release (a patch series, not a fork). CVEs are issued through the Akrites SIRT CNA authority.
-9. **Document deviations.** Any Public Disclosure later than the CVD Policy's severity target (≤ 17/21/24 bd) requires explicit written rationale and Governing Board awareness.
+8. **Unmaintained / unresponsive projects.** Where no policy and no responsive maintainer exist, the 30-day proposed embargo applies as the working clock. If the project remains unresponsive, follow the [Maintainer of Last Resort Policy](../policies/molr-policy.md): escalate per its disclosure clock, publish advisories and VEX at the decision point, and — only with SIRT Director approval (Governing Board informed) — a last-resort security release (a patch series, not a fork). CVEs are issued through the Akrites SIRT CNA authority.
+9. **Document deviations.** Any Public Disclosure later than the CVD Policy's severity target (under 37/44/51 days) requires explicit written rationale and Governing Board awareness.
 10. **Upstream confidentiality terms govern that project's case.** Some projects cannot or will not sign NDAs or acknowledgements, and some treat AI-assisted findings as public. Where the upstream project's policy sets such terms, follow them, record them in the case, and let them take precedence over the SIRT's embargo-eligibility defaults (§4.3). Do not publish a reporter's private report, correspondence or identity beyond the agreed advisory without their permission, and obtain permission for each intended publication.
 11. **Never hold a fix for a CVE ID.** The authoritative CNA (CVD Policy §2) assigns on its own process and timing. Reporting, fixing and coordination proceed in parallel.
 
@@ -136,7 +136,7 @@ Some projects run scheduled release trains rather than per-issue embargoes — e
 | OpenSSL | ~7-day prenotify; ≤~1 month total | Support short prenotification cadence |
 | Fixed-cadence projects | Project-defined (e.g., 72h, quarterly) | Align PD to project's release window |
 | Project with a published policy (general) | As published | Defer to it |
-| No policy / unmaintained project | **15 business days (SIRT proposed embargo)** | Use 15 bd proposed embargo (≤ 17–24 bd total PD target); escalate if unresponsive (MoLR Policy §3.1) |
+| No policy / unmaintained project | **30 days (SIRT proposed embargo)** | Use the 30-day proposed embargo (under 37–51 days total PD target); escalate if unresponsive (MoLR Policy §3.1) |
 | Finder's preferred window | N/A — does not govern | Align to project/list; Finder plans accordingly (§4.1) |
 | Duplicate / parallel disclosure | Set (or foreclosed) by another party | Inform both reporters; work within any existing embargo (§4.2) |
 | Report developed with public LLM tooling | **None — assume exposed** | Handle on accelerated / assume-exposed basis (§4.3) |

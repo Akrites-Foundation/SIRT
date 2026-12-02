@@ -113,6 +113,8 @@ Every person, regardless of tier, must have all of the following before access i
 
 **Finders.** A Finder (Tier 0) needs prerequisites 1, 3 and 5 only; hardware-key 2FA is required only if the Finder is given access to the case repository or channel.
 
+**Automatic invitations.** The SIRT invites each impacted Member's PSIRT lead automatically, based on the Member's prioritized package list. The invitation does not grant access: the lead still meets every prerequisite above, including acceptance of the Read-In Notice, before access is enabled.
+
 **Upstream maintainers (Tier 1.5).** An upstream maintainer or security team member needs prerequisites 1, 3 and 5 only. Hardware-key 2FA is required only if they are given access to an Akrites case repository or channel. Where prerequisite 3 cannot be met because the project's published policy does not allow its maintainers to sign agreements, see §10.
 
 ### 3.1 Emergency Read-In
@@ -128,8 +130,8 @@ Emergency Read-In relaxes the *mechanism* of prerequisites 2 and 3 — it does *
 | Tier | Who | What they do | Information & TLP | Read-in timing |
 |---|---|---|---|---|
 | **Tier 0** | Reporter / Finder and the SIRT (plus automated intake) | Originate and coordinate the report | Full case detail; TLP:RED at intake | Earliest; longest duration |
-| **Tier 1** | Akrites analysts and patch authors (SMEs) | Human & LLM-assisted review of the case, gathering all data, and producing the patch | Case material needed to analyze the issue and build the fix; TLP:AMBER+STRICT | When case analysis begins |
-| **Tier 1.5** | Upstream maintainer / security team of the affected project (whether or not an Akrites member) | Human-brokered collaboration to analyze and validate vulnerability, produce the patch | Case material needed to build and test the fix; TLP:AMBER+STRICT | When analysis/testing is ready to share with upstream |
+| **Tier 1** | Akrites analysts and patch authors (SMEs), including the impacted Members' PSIRT leads | Human & LLM-assisted review of the case, gathering all data, and producing the patch | Case material needed to analyze the issue and build the fix; TLP:AMBER+STRICT | When case analysis begins |
+| **Tier 1.5** | Upstream maintainer / security team of the affected project (whether or not an Akrites member) | Human-brokered collaboration to analyze and validate vulnerability, produce the patch | Case material needed to build and test the fix; TLP:AMBER+STRICT for the first message, TLP:AMBER once the maintainer has acknowledged and joined the case | When analysis/testing is ready to share with upstream |
 | **Tier 2** | Patch testers; distribution partners / maintainer pre-disclosure rings | Test the patch; prepare a coordinated downstream release | The fix, what is needed to verify it, and the timing — not full research detail; TLP:AMBER+STRICT | When a testable patch exists (testers); defined lead time before PD (distribution) |
 | **Tier 3** | Second-order distributors (CDNs, package registries, Linux Distributions and downstream distribution partners) | Pre-stage the fix for rapid propagation | The artifact and go-live time only; TLP:AMBER | Latest; shortest window |
 | **Tier 3.5 (Optional)** | International Coordinators and Strategic Partners (as needed) | Pre-stage PD notifications for rapid propagation | The advisory and go-live time only; TLP:AMBER | Latest; at most 24 hours before PD |
@@ -209,6 +211,8 @@ Working Groups are convened as needed; there are no standing Working Groups (see
 
 **Earlier participation does not grant automatic read-in to a later case.** Case-level access still follows §6.
 
+**Members' PSIRT leads.** A Member's PSIRT lead is vetted when the Member joins Akrites. For a case that affects the Member's packages, the SIRT case coordinator may rely on that vetting to satisfy **Gate 2** and **Gate 3**, as for any other person already vetted. All §3 prerequisites still apply.
+
 **Reduced paperwork for people already vetted.** A person who was vetted for earlier WG work, and is recognized for their contributions and domain expertise, is expected to receive read-in approval quickly. For such a person the SIRT case coordinator may rely on the earlier record to satisfy **Gate 2** (capacity, already assessed for the domain) and **Gate 3** (identity and affiliation, already verified), and on the §3 prerequisites already on file, provided the record is current. **Gate 1 is always assessed fresh**, against the specific case, and the exclusion check is always re-run. This is a reduction in paperwork, not a waiver of a gate (§2.1).
 
 People whose earlier record is out of date, or who have been unresponsive or not contributing for an extended period, follow the full §6 vetting.
@@ -234,7 +238,7 @@ People whose earlier record is out of date, or who have been unresponsive or not
 
 Triggers for escalation and the steps to follow are in the [Read-In Procedure](../procedures/read-in-procedure.md). Whatever the trigger, the change is recorded with its rationale and the embargo and PD date are re-evaluated.
 
-**Extension requests.** Any party may request an embargo or coordination-window extension through the SIRT. The proposed upstream embargo is **15 business days** (total target time to PD of ≤ 17 bd Low/Med, ≤ 21 bd High, ≤ 24 bd Critical), always deferring to the upstream project's own policy, and may be extended for the greater good. The maintainer decides, with the SIRT advising and consulting the Finder; the SIRT Director is the SIRT's final decision point (CVD Policy §8).
+**Extension requests.** Any party may request an embargo or coordination-window extension through the SIRT. The proposed upstream embargo is **30 days** (total target time to PD of under 37 days Low/Med, under 44 days High, under 51 days Critical), always deferring to the upstream project's own policy, and may be extended for the greater good. The maintainer decides, with the SIRT advising and consulting the Finder; the SIRT Director is the SIRT's final decision point (CVD Policy §8).
 
 **Anti-gaming.** Every escalation requires a stated justification and is logged. Severity re-scores are documented as deviation notices. **No party may escalate solely to gain earlier or broader access.** Escalation never waives a gate — it may change the tier or timing of an admitted person, or prompt a fresh nomination, but a new person still clears §2 and §3.
 

@@ -56,10 +56,10 @@ A four-level label gives maintainers, consumers, and stakeholders without a secu
 
 | Label | CVSS v4.0 guidance range | Meaning | Target time to PD (CVD Policy §8) |
 | --- | --- | --- | --- |
-| **Critical** | 9.0 – 10.0 | Straightforward exploitation leading to complete compromise (e.g., unauthenticated remote code execution, full authentication bypass). | ≤ 24 business days |
-| **High** | 7.0 – 8.9 | Significant impact, but exploitation needs meaningful preconditions (e.g., authenticated access, non-default configuration, user interaction). | ≤ 21 business days |
-| **Medium** | 4.0 – 6.9 | Real but limited impact, or significantly constrained exploitability. | ≤ 17 business days |
-| **Low** | 0.1 – 3.9 | Minimal impact, or conditions unlikely to occur in practice. | ≤ 17 business days |
+| **Critical** | 9.0 – 10.0 | Straightforward exploitation leading to complete compromise (e.g., unauthenticated remote code execution, full authentication bypass). | Under 51 days |
+| **High** | 7.0 – 8.9 | Significant impact, but exploitation needs meaningful preconditions (e.g., authenticated access, non-default configuration, user interaction). | Under 44 days |
+| **Medium** | 4.0 – 6.9 | Real but limited impact, or significantly constrained exploitability. | Under 37 days |
+| **Low** | 0.1 – 3.9 | Minimal impact, or conditions unlikely to occur in practice. | Under 37 days |
 
 Every label carries a disclosure target: the label sets the pace, not whether the issue is handled. Actively exploited issues follow the accelerated track in CVD Policy §9 whatever their label.
 
