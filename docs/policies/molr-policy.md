@@ -1,7 +1,7 @@
 # Maintainer of Last Resort (MoLR) Policy
 
 **Type:** Policy
-**Approver:** Governing Board
+**Approver:** Governing Board (this policy); SIRT Director (Track B engagements, §5.2)
 **Status:** Draft — for Governing Board review (v1.0)
 **Applies to:** Akrites SIRT, Working Groups, and Upstream Maintainers
 **Companion doc:** [MoLR Procedure](../procedures/molr-procedure.md) — how the SIRT carries out this policy, step by step.
@@ -176,3 +176,4 @@ Downstream users are routed to fixes through machine-readable advisories (OSV, V
 | 1.2 (draft) | 2026-11-23 | §5.1: the SIRT Director sets and publishes the concurrency cap and the criticality threshold, and informs the Governing Board of changes. |
 | 1.3 (draft) | 2026-11-23 | §5.2: fallback approver if the SIRT Director is conflicted is the Technical PgM Director (replaces undefined "CTO"). §6: states that MoLR is not maintainership under Charter §1(d). To be reported to the Governing Board. |
 | 1.4 (draft) | 2026-12-01 | §3 and §3.1: the Disclosure Clock decision point changes from T0 + 15 business days to the case's agreed Public Disclosure date under the CVD Policy v1.9 (never later than day 37, 44 or 51 from T0). To be reported to the Governing Board. |
+| 1.5 (draft) | 2026-12-02 | Header: the Approver line now says the Governing Board approves this policy and the SIRT Director approves Track B engagements (§5.2). To be reported to the Governing Board. |

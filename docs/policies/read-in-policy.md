@@ -149,7 +149,8 @@ Automated intake — deduplication, severity estimation, and routing — sits wi
 | WG analyst / patch author (SME) | Analyze and produce the patch | Tier 1 | When analysis/patch work begins |
 | Maintainer / upstream security team | Owns the fix and the final PD decision | Tier 1.5 | When the analysis and proposed patch are ready to share with upstream |
 | Patch tester (SME)	| Test the patch | Tier 2 | When a testable patch exists |
-| Distribution / staging party | Stage the fix ahead of PD | Tier 2 / Tier 3 | Latest — the minimum lead time consistent with a safe rollout: typically 7–14 days before PD (CVD Policy §7) |
+| Distribution partner / pre-disclosure ring member | Prepare a coordinated downstream release | Tier 2 | A defined lead time before PD |
+| Second-order distributor (CDN, package registry, Linux distribution) | Pre-stage the fix for rapid propagation | Tier 3 | Latest — the minimum lead time consistent with a safe rollout: typically 7–14 days before PD (CVD Policy §7) |
 | International coordinator / strategic partner | Pre-stage PD notifications | Tier 3.5 | At most 24 hours before PD |
 | Affected user / interested member engineer | — | None | Public disclosure |
 
@@ -238,7 +239,7 @@ People whose earlier record is out of date, or who have been unresponsive or not
 
 Triggers for escalation and the steps to follow are in the [Read-In Procedure](../procedures/read-in-procedure.md). Whatever the trigger, the change is recorded with its rationale and the embargo and PD date are re-evaluated.
 
-**Extension requests.** Any party may request an embargo or coordination-window extension through the SIRT. The proposed upstream embargo is **30 days** (total target time to PD of under 37 days Low/Med, under 44 days High, under 51 days Critical), always deferring to the upstream project's own policy, and may be extended for the greater good. The maintainer decides, with the SIRT advising and consulting the Finder; the SIRT Director is the SIRT's final decision point (CVD Policy §8).
+**Extension requests.** Any party may request an embargo or coordination-window extension through the SIRT. The proposed upstream embargo is **30 days** (total target time to PD of under 37 days Low/Med, under 44 days High, under 51 days Critical), always deferring to the upstream project's own policy, and may be extended when a longer window clearly reduces harm to users: for example, a fix is close but needs more testing, a coordinated release across several projects or distributions needs more time, or a shorter window would force an untested patch. An extension is not granted for commercial convenience or to delay the fix, and mitigations are shared while it runs. The maintainer decides, with the SIRT advising and consulting the Finder; the SIRT Director is the SIRT's final decision point (CVD Policy §8).
 
 **Anti-gaming.** Every escalation requires a stated justification and is logged. Severity re-scores are documented as deviation notices. **No party may escalate solely to gain earlier or broader access.** Escalation never waives a gate — it may change the tier or timing of an admitted person, or prompt a fresh nomination, but a new person still clears §2 and §3.
 

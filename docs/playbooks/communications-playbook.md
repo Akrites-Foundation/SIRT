@@ -477,7 +477,7 @@ those on the original timeline while the full fix completes. Any objections or c
 (customer obligations, tiered partners) by {date}?
 ```
 
-**Notes:** Extensions are for "the greater good" and are negotiated, not imposed. If patch time exceeds the window, share **mitigations/workarounds** rather than slipping silently. A PD later than the CVD Policy severity target requires written rationale and Governing Board awareness.
+**Notes:** Extensions are granted only when a longer window clearly reduces harm to users (Read-In Policy §9) and are negotiated, not imposed. If patch time exceeds the window, share **mitigations/workarounds** rather than slipping silently. A PD later than the CVD Policy severity target requires written rationale and Governing Board awareness.
 
 ---
 
