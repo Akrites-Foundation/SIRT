@@ -133,7 +133,7 @@ Emergency Read-In relaxes the *mechanism* of prerequisites 2 and 3 — it does *
 | **Tier 1** | Akrites analysts and patch authors (SMEs), including the impacted Members' PSIRT leads | Human & LLM-assisted review of the case, gathering all data, and producing the patch | Case material needed to analyze the issue and build the fix; TLP:AMBER+STRICT | When case analysis begins |
 | **Tier 1.5** | Upstream maintainer / security team of the affected project (whether or not an Akrites member) | Human-brokered collaboration to analyze and validate vulnerability, produce the patch | Case material needed to build and test the fix; TLP:AMBER+STRICT for the first message, TLP:AMBER once the maintainer has acknowledged and joined the case | When analysis/testing is ready to share with upstream |
 | **Tier 2** | Patch testers; distribution partners / maintainer pre-disclosure rings | Test the patch; prepare a coordinated downstream release | The fix, what is needed to verify it, and the timing — not full research detail; TLP:AMBER+STRICT | When a testable patch exists (testers); defined lead time before PD (distribution) |
-| **Tier 3** | Second-order distributors (CDNs, package registries, Linux Distributions and downstream distribution partners) | Pre-stage the fix for rapid propagation | The artifact and go-live time only; TLP:AMBER | Latest; shortest window |
+| **Tier 3** | Second-order distributors (CDNs, package registries and Linux distributions) | Pre-stage the fix for rapid propagation | The artifact and go-live time only; TLP:AMBER | Latest; shortest window |
 | **Tier 3.5 (Optional)** | International Coordinators and Strategic Partners (as needed) | Pre-stage PD notifications for rapid propagation | The advisory and go-live time only; TLP:AMBER | Latest; at most 24 hours before PD |
 | **Public** | Everyone | — | Fully public; TLP:CLEAR | Public disclosure (PD) |
 
@@ -168,7 +168,7 @@ Every candidate must first clear the Three-Gate Test (§2) and the Prerequisites
 | **Tier 1** | You will review the case, gather the data, or write the patch. You need code-level case material, read in when analysis begins. |
 | **Tier 1.5** | You maintain the affected upstream code or run its security team. You receive the analysis and proposed patch when they are ready to share upstream. |
 | **Tier 2** | You will test the patch, or you operate a distribution channel or pre-disclosure ring that must prepare a coordinated release. You need the fix and the timing (and, for testing, what is needed to verify it), not the underlying research. |
-| **Tier 3** | You operate second-order distribution (CDN, registry) that must pre-stage for a rapid rollout. You need the artifact and the go-live time only. |
+| **Tier 3** | You operate second-order distribution (CDN, registry, Linux distribution) that must pre-stage for a rapid rollout. You need the artifact and the go-live time only. |
 | **Tier 3.5** | You are an international coordinator or strategic partner preparing your constituency's notification. You receive the advisory and go-live time only. |
 | **None** | You are an affected user or an interested member engineer with no active role. You are served at public disclosure. |
 
