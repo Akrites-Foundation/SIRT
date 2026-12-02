@@ -26,7 +26,7 @@ This process is a lightweight, manual version of the broader [CVD](../processes/
 
 ## Parties involved
 - **Akrites SIRT**: A persistent "`SIRT-Team`" is available as a reviewer, assignee or just tagging in GitHub.
-- **Akrites Case Coordinator**: an Akrites SIRT staff member. Akrites SIRT staff check the issue list in GitHub every business day. The Akrites Case Coordinator picks up each report after the automated first triage, assigns it to a Member engineer based on severity and prioritization, and owns the case through Public Disclosure. The title tells the Akrites Case Coordinator apart from a Member engineer. Akrites SIRT is Akrites staff, not Member engineers.
+- **Akrites Case Coordinator**: Akrites staff on the Akrites SIRT, not a Member engineer. The Akrites Case Coordinator checks the issue list in GitHub every business day, picks up each report after the automated first triage, assigns it to a Member engineer based on severity and prioritization, and owns the case through Public Disclosure. The title tells the Akrites Case Coordinator apart from a Member engineer.
 - **Member engineer**: an engineer seconded from a member organization. A Member engineer does the technical assessment (reproduces, finds the root cause, scores) and helps with the patch and the report. Member engineers do not own cases.
 
 > Everyone above sees pre-disclosure material, so each must be read in under the [Read-In Policy](../policies/read-in-policy.md) and the [Read-In Procedure](read-in-procedure.md). Issues in these repositories are TLP:RED at intake, TLP:AMBER+STRICT through fix development and hand-off to upstream, and TLP:AMBER once the upstream maintainer joins the case (CVD Policy §8).
@@ -45,7 +45,7 @@ We rely on the following labels, and their definitions:
 
 | Label | When to use | Responsible party for action |
 | --- | --- | --- |
-| `action: need-triage` | This label should not stick for long, and is used to explicitly force the Akrites SIRT staff to look at and triage an issue asap. | Akrites Case Coordinator |
+| `action: need-triage` | This label should not stick for long, and is used to explicitly force the Akrites Case Coordinator to look at and triage an issue asap. | Akrites Case Coordinator |
 | `action: need-SME-review` | The assessment is inconclusive and we need additional engineering eyes on the issue. | Member engineers |
 | `action: need-SIRT-review` | When we need the Akrites SIRT to put their eyes on this. | Member engineer |
 | `action: need-more-artifacts` | We need more information or artifacts to this report. Typically used when we need patches or proof of concept attached. | Finder |
@@ -111,10 +111,10 @@ flowchart TD
 
 | Target | Measured Objective |
 | --- | --- |
-| **1 business day** | Akrites SIRT staff review the queue and respond to assigned tasks. |
+| **1 business day** | The Akrites Case Coordinator reviews the queue and responds to assigned tasks. |
 | **2 days** | The Akrites SIRT Director runs the import and the initial scaffolding of the case. |
 | **2 business days** | The Akrites Case Coordinator acknowledges each new report to the reporting engineer (Template 1). The assigned Member engineer accepts the case, or says they cannot take it. |
-| **7 days** | Review: the Member engineer's assessment and the Akrites SIRT Security Engineering reviews are done, and the Akrites SIRT has confirmed the report is ready (everything in the [definition of done](#definition-of-done-for-an-assessment)). |
+| **7 days** | Review: the Member engineer's assessment and the Akrites Case Coordinator's review are done, and the Akrites SIRT has confirmed the report is ready (everything in the [definition of done](#definition-of-done-for-an-assessment)). |
 | **7 days after that** | The Akrites SIRT finalizes the report and patch and contacts upstream, first contact included. If upstream does not acknowledge, follow the [MoLR Procedure ladder](molr-procedure.md#contact-and-escalation-ladder) and log every attempt in the [contact attempt log](../../templates/contact-attempt-log.md). |
 
 The severity timelines in the lifecycle section set the time to Public Disclosure. These internal SLOs sit inside the public commitments in the CVD Policy §5 (acknowledge within 2 business days; initial assessment within 10). The severity label from the assessment sets the case's target time to Public Disclosure (CVD Policy §8).
@@ -123,7 +123,7 @@ The severity timelines in the lifecycle section set the time to Public Disclosur
 
 ## Assessing a report: step by step
 
-Use this whenever a report is in the queue. Reports come from Member engineers and Akrites SIRT staff. Two roles share the work:
+Use this whenever a report is in the queue. Reports come from Member engineers and Akrites Case Coordinators. Two roles share the work:
 
 - **The Akrites Case Coordinator** picks up the case after the automated first triage. Based on severity and prioritization, the Akrites Case Coordinator assigns it to a Member engineer for review. Cases are not verified before they are assigned. The Akrites Case Coordinator reviews the Member engineer's work and owns the case until Public Disclosure.
 - **The Member engineer doing the technical assessment** reproduces the issue, finds the root cause, and scores it. If the result is inconclusive, tag the case `action: need-SME-review` for additional engineering eyes on the issue.
@@ -235,7 +235,7 @@ Hardening findings get no CVE. The upstream maintainer has the final say on the 
 | # | Step | Done when |
 | --- | --- | --- |
 | A1 | **Take the case and set it up.** Write T0, the severity label, the target PD from the clock above, and the **TLP restriction period** (the Charter default is 30 days) in the issue. Open the case record from the [Case Handling Procedure](case-handling-procedure.md#1-discover--intake--acknowledge--ack-within-2-business-days) (reporter, project, versions, TLP, maintainer contacts, PD date) and keep it current. | The case record exists and the dates are written down. |
-| A2 | **Read in the people who need to be in.** Need-to-know only ([Read-In Policy](../policies/read-in-policy.md)). Tier 0: Akrites SIRT staff on the case. Tier 1: the impacted Members' PSIRT leads (look them up from each Member's prioritized package list; they are already vetted at onboarding) and the Member engineers you need for the fix. For each person: send the Read-In Notice, check the prerequisites, record their acceptance in the [case read-in log](../../templates/case-read-in-log-template.csv), and only then give them access to the case's issue and private fork. Read in Tiers 1.5 to 3.5 later, at the steps below. | Everyone with access is read in and logged. *(In the pipeline, Member invitations are automatic; here you do them by hand.)* |
+| A2 | **Read in the people who need to be in.** Need-to-know only ([Read-In Policy](../policies/read-in-policy.md)). Tier 0: the Akrites Case Coordinator on the case. Tier 1: the impacted Members' PSIRT leads (look them up from each Member's prioritized package list; they are already vetted at onboarding) and the Member engineers you need for the fix. For each person: send the Read-In Notice, check the prerequisites, record their acceptance in the [case read-in log](../../templates/case-read-in-log-template.csv), and only then give them access to the case's issue and private fork. Read in Tiers 1.5 to 3.5 later, at the steps below. | Everyone with access is read in and logged. *(In the pipeline, Member invitations are automatic; here you do them by hand.)* |
 | A3 | **Draft the patch** (every case, whoever works it; it goes to upstream with the report). Work in a private branch or fork, with Member engineers if you need them. Member engineers can also update the patch or the report themselves: everything is in draft pull requests. Do **not** trigger public CI or push to public branches: build logs and commits are public disclosure ([What counts as public disclosure](../guidelines/public-disclosure-guidelines.md)). Fix the root cause (the CWE), not only the symptom. Use only confidential AI tooling ([AI Operations Guidelines](../guidelines/ai-operations-guidelines.md)). | A patch is drafted in the private fork: within 7 days (High), 14 days (Critical), or before hand-off (Low/Medium). |
 | A4 | **Hand off to upstream.** Finish the [upstream report](../../templates/upstream-report-template.txt) (sections 4 to 7: analysis, patch or mitigation, embargo, credit) and attach the drafted patch. Confirm the maintainer contact and an encrypted channel ([Case checkpoints](case-handling-procedure.md#case-checkpoints)). Send it as TLP:AMBER+STRICT, by GitHub private vulnerability reporting or the project's `security.md` contact. Change the label from `action: ready-for-submission` to `submitted: not-acknowledged-yet`, tell the Finder in writing the date the upstream period starts, and log the attempt in the [contact attempt log](../../templates/contact-attempt-log.md). | Upstream has the report and the patch within 7 days of the patch being ready (Low/Medium: within 7 days of T0). |
 | A5 | **Get upstream to acknowledge.** Follow the [MoLR Procedure ladder](molr-procedure.md#contact-and-escalation-ladder) if they do not reply (re-send at 3 days, escalate at 7). When the maintainer acknowledges and joins the case, set `submitted: accepted-upstream`, change the TLP to AMBER, and read them in at Tier 1.5 (prerequisites 1, 3 and 5). Agree the PD date with them: propose a 30-day embargo, and record the date, who is participating and what the Finder may publish. | The maintainer has acknowledged, and the PD date is recorded and sent to the Finder. |
@@ -262,7 +262,7 @@ The pipeline automates intake, deduplication, enrichment, Member invitations and
 At the high level, this process exists to allow us to ensure we do not drop vulnerabilities. We prioritize getting fixes upstream.
 
 **Daily**
-- Akrites SIRT staff check the issues in the queue
+- The Akrites Case Coordinator checks the issues in the queue
 - The Akrites SIRT ensures anything tagged with `action: ready-for-submission` or `action: public-intake-report` is reported upstream accordingly
 
 ### Responsibilities
