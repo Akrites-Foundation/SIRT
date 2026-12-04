@@ -87,7 +87,7 @@ stay internal.
 
 **When to use:** At each stage transition, or on a regular cadence for long-running cases.
 **Audience:** Varies by stage (see table). Tailor detail to the audience's need-to-know.
-**Channel & TLP:** Case channel / dashboard for read-in parties; member list (high-level) for
+**Channel & TLP:** Case issue in the private repository (GitHub; TAP once it is live) / dashboard for read-in parties; member list (high-level) for
 members; TLP scales down only at PD.
 
 | Stage | Finder | Read-in WG/SME | Maintainer | Members (high-level) | Coordinators |
@@ -126,7 +126,7 @@ against their own tracking.
 
 **When to use:** Keeping a Finder who is read into the case informed through the lifecycle.
 **Audience:** The Finder (and co-finders individually).
-**Channel & TLP:** Case channel; TLP:RED / AMBER+STRICT.
+**Channel & TLP:** Case issue in the private repository (GitHub; TAP once it is live); TLP:RED / AMBER+STRICT.
 
 **Template**
 
@@ -211,7 +211,7 @@ Fire the parallel member notice and, if relevant, the SIREN alert simultaneously
 **When to use:** An embargo is broken (leak, premature publication, third-party disclosure).
 **Audience:** Internal SIRT first; then case team, maintainer, coordinators, and — if warranted —
 accelerated public notice.
-**Channel & TLP:** Start on the case channel; TLP:RED until a public decision is made.
+**Channel & TLP:** Start on the case issue in the private repository; TLP:RED until a public decision is made.
 
 **Core rule from prior discussion:** In the event of an embargo breach, the **SIRT coordinates the
 response**, based on what was broken and how. Any member who discovers a break **must notify the
@@ -254,7 +254,7 @@ full-detail leaks usually do. Capture the break in the postmortem (Play "Blamele
 
 **When to use:** At intake and again before PD, to confirm attribution preference.
 **Audience:** Finder (each co-finder individually).
-**Channel & TLP:** Case/intake channel; TLP:RED.
+**Channel & TLP:** Case issue in the private repository (GitHub; TAP once it is live); TLP:RED.
 **Companion:** `attribution-and-ai-use-disclosure-policy.md` (scenarios 1–3, controlled AI vocabulary).
 
 **Template**
@@ -288,7 +288,7 @@ WG-level credit may substitute for individuals where appropriate. Record the con
 someone be looped in.
 **Audience:** Two directions — (a) the person/org to be read in; (b) approvers (SIRT as needed)
 and the parties who must be informed (Finder, WG, maintainer).
-**Channel & TLP:** Case channel; TLP:RED. Read-in is need-to-know, validated, and can be delegated
+**Channel & TLP:** Case issue in the private repository (GitHub; TAP once it is live); TLP:RED. Read-in is need-to-know, validated, and can be delegated
 (e.g., a coordinator decides whom to loop in); the maintainer may weigh in on read-ins.
 
 **8a — Read-in request/approval (internal)**
@@ -462,7 +462,7 @@ reporting is relevant. Defer to upstream process where one exists.
 
 **When to use:** The fix needs more time than the default window (guideline: 30-day proposed upstream embargo; total target time to PD of under 37 days Low/Med, under 44 days High, under 51 days Critical).
 **Audience:** Finder, maintainer, and any read-in parties affected by the date.
-**Channel & TLP:** Case channel; TLP:AMBER+STRICT.
+**Channel & TLP:** Case issue in the private repository (GitHub; TAP once it is live); TLP:AMBER once the maintainer has joined the case (AMBER+STRICT before that).
 
 **Template**
 
@@ -485,7 +485,7 @@ those on the original timeline while the full fix completes. Any objections or c
 
 **When to use:** A report duplicates one already in flight, or multiple finders converge.
 **Audience:** The reporting finder(s).
-**Channel & TLP:** Case/intake channel; TLP:RED.
+**Channel & TLP:** Case issue in the private repository (GitHub; TAP once it is live); TLP:RED.
 
 **Template**
 
@@ -515,7 +515,7 @@ own tracking.
 
 **When to use:** The maintainer disputes the finding, or there's a scoring/validity disagreement.
 **Audience:** Maintainer (and internally, SIRT Director).
-**Channel & TLP:** Case channel; TLP:AMBER.
+**Channel & TLP:** Case issue in the private repository (GitHub; TAP once it is live); TLP:AMBER.
 
 **Template**
 
@@ -571,7 +571,7 @@ in. Avoid implying ongoing maintenance you won't provide.
 
 **When to use:** A critical-infra operator/sector needs to be read in before public knowledge.
 **Audience:** Requesting party; decided via WG → Governing Board.
-**Channel & TLP:** Case channel; TLP:RED.
+**Channel & TLP:** Case issue in the private repository (GitHub; TAP once it is live); TLP:RED.
 
 **Template**
 
@@ -595,7 +595,7 @@ pre-disclosure.
 
 **When to use:** The maintainer declines the proposed fix.
 **Audience:** Finder, WG, internally.
-**Channel & TLP:** Case channel; TLP:AMBER+STRICT.
+**Channel & TLP:** Case issue in the private repository (GitHub; TAP once it is live); TLP:AMBER+STRICT.
 
 **Template**
 
