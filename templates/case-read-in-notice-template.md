@@ -1,6 +1,6 @@
 # Akrites Case Read-In Notice — TEMPLATE
 
-> **How to use.** The SIRT case coordinator completes the fields in `{{…}}` and the read-in list in §2, then sends this to the person being read in (email, the case mailing list, or as the pinned first message in the case Slack channel and GitHub repo). Delete this instruction block before sending.
+> **How to use.** The Akrites Case Coordinator completes the fields in `{{…}}` and the read-in list in §2, then sends this to the person being read in (by email, or as the first comment on the case issue in the private case repository). Delete this instruction block before sending.
 
 ---
 You have passed verification confirming you have expertise relevant to this disclosure and that you are able to contribute.
@@ -19,7 +19,7 @@ You have passed verification confirming you have expertise relevant to this disc
 | **Read-in date** | {{DATE}} |
 | **Embargo / public disclosure target** | {{PD_DATE}} |
 | **Access expires** | At public disclosure or case close |
-| **SIRT case coordinator (your point of contact)** | {{COORDINATOR_NAME}} — {{COORDINATOR_CONTACT}} |
+| **Akrites Case Coordinator (your point of contact)** | {{COORDINATOR_NAME}} — {{COORDINATOR_CONTACT}} |
 
 **What this case concerns (brief, need-to-know only):** 
 {{ONE_LINE_SCOPE}}
@@ -28,7 +28,7 @@ You have passed verification confirming you have expertise relevant to this disc
 
 ## 1. Data classification — Traffic Light Protocol (TLP)
 
-This case is governed by the **FIRST Traffic Light Protocol (TLP 2.0)**. Every piece of case information carries a TLP label that tells you exactly how far you may share it. What information you receive is scoped to your tier per the [Read-In Policy §4](https://github.com/Akrites-Foundation/SIRT/blob/main/docs/policies/read-in-policy.md#4-the-tiers-at-a-glance). **When in doubt, treat information as TLP:RED and ask the SIRT case coordinator.**
+This case is governed by the **FIRST Traffic Light Protocol (TLP 2.0)**. Every piece of case information carries a TLP label that tells you exactly how far you may share it. What information you receive is scoped to your tier per the [Read-In Policy §4](https://github.com/Akrites-Foundation/SIRT/blob/main/docs/policies/read-in-policy.md#4-the-tiers-at-a-glance). **When in doubt, treat information as TLP:RED and ask the Akrites Case Coordinator.**
 
 | Label | What it means for you |
 |---|---|
@@ -55,24 +55,21 @@ You are authorized to discuss this case **only** with the named individuals on t
 
 ## 3. Requesting additional read-ins
 
-If you believe another person is needed — for example, an additional expert to analyze, test, or stage the fix — **request it from the SIRT case coordinator. Do not loop anyone in yourself.** In your request, state: who, their organization, why they are needed, what information they need, and which sanctioned role they will perform (analyze/patch, test, or stage). Share nothing with them until the SIRT confirms they are read in. The SIRT verifies eligibility, reads the person in, and adds them to the list in §2. Only the SIRT grants access.
+If you believe another person is needed — for example, an additional expert to analyze, test, or stage the fix — **request it from the Akrites Case Coordinator. Do not loop anyone in yourself.** In your request, state: who, their organization, why they are needed, what information they need, and which sanctioned role they will perform (analyze/patch, test, or stage). Share nothing with them until the SIRT confirms they are read in. The SIRT verifies eligibility, reads the person in, and adds them to the list in §2. Only the SIRT grants access.
 
 ---
 
 ## 4. Communications channels
 
-Use **only** the dedicated, case-specific channels below. Do not discuss this case on general Slack, personal email, shared ticketing systems, or any channel not listed here.
+Use **only** the case channels below. Do not discuss this case on general Slack, personal email, shared ticketing systems, or any channel not listed here.
 
-- **Private Slack channel — {{#SLACK_CHANNEL}}**
-  Coordination and discussion only. **Do not upload exploit code, proof-of-concept, patches, or sensitive files here.** Those belong in the case repository.
+- **Private case repository — {{GITHUB_REPO}}, case issue {{CASE_ISSUE}}**
+  Where all coordination, analysis, patch development and testing happen. Comment on the case issue to discuss. **Do not upload exploit code, proof-of-concept, patches, or sensitive files anywhere else.** All work stays in this private repository and is **not** pushed to the public project, a public fork, or anywhere else until the Akrites SIRT and the maintainer coordinate moving it upstream at disclosure. Nothing about this case becomes public before the disclosure date.
 
-- **Dedicated case mailing list — {{MAILING_LIST}}**
-  For formal notices and announcements. Signed and encrypted email is encouraged.
+- **Formal notices — {{NOTICE_CONTACT}}**
+  The Akrites Case Coordinator's signed email, for formal notices and announcements. Signed and encrypted email is encouraged.
 
-- **Private GitHub repository — {{GITHUB_REPO}}**
-  Where analysis, patch development, and testing happen. All work stays in this private repository and is **not** pushed to the public project, a public fork, or anywhere else until the SIRT and maintainer coordinate moving it upstream at disclosure. Nothing about this case becomes public before the disclosure date.
-
-Access to all three requires hardware-key two-factor authentication.
+Access requires hardware-key two-factor authentication.
 
 ---
 
@@ -88,7 +85,7 @@ Access to all three requires hardware-key two-factor authentication.
 ## 6. Embargo & disclosure
 
 - **Nothing** about this case is public until the disclosure date in the header. This includes the fix, the finding, and the fact that a case exists.
-- If you learn of a **suspected or actual embargo break**, notify the SIRT case coordinator **immediately** — the SIRT coordinates all breach response.
+- If you learn of a **suspected or actual embargo break**, notify the Akrites Case Coordinator **immediately** — the SIRT coordinates all breach response.
 - Your access **expires automatically** at public disclosure or case close.
 
 ---
@@ -103,4 +100,4 @@ By replying to accept this notice, you agree to participate in this case and con
 4. Will comply with the **embargo** and report any suspected break (§6).
 5. Understand that an embargo break results in **immediate suspension of your access**, that the Akrites Governing Board decides on permanent removal (for you and potentially your sponsoring organization), and that an accidental break you promptly self-report is reviewed blamelessly ([Read-In Policy §11](https://github.com/Akrites-Foundation/SIRT/blob/main/docs/policies/read-in-policy.md#11-embargo-breaches)).
 
-*Questions about this notice go to the SIRT case coordinator listed in the header — not to anyone outside the read-in list.*
+*Questions about this notice go to the Akrites Case Coordinator listed in the header — not to anyone outside the read-in list.*
