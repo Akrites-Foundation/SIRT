@@ -17,7 +17,7 @@
 
 | Audience | Who | Default posture | Primary channels |
 | --- | --- | --- | --- |
-| **Members** | Akrites member orgs, WG participants | Trusted, need-to-know; least privilege | Member Slack, member mailing list, dashboard/API |
+| **Members** | Akrites member orgs, Member engineers | Trusted, need-to-know; least privilege | Member Slack, member mailing list, dashboard/API |
 | **External security SMEs** | Read-in experts not on staff | Time-boxed, scoped to the case; spun down after | Case issue in the private repository (GitHub; TAP once it is live) |
 | **Upstream maintainers / developers** | Project owners receiving a report | Humble, human-to-human, "maintainer keeps authority" | PVR, security.txt contact, direct email (signed) |
 | **Coordinators / Clearinghouses / Strategic Partners** | CISA, ENISA, FIRST, national CERTs, vendor SIRTs, IT-ISACs | Peer coordinator; balanced, no single-government favoritism | Established coordinator channels, partner API, signed email |
@@ -105,6 +105,6 @@ Impersonation is a real risk; make Akrites easy to verify and hard to spoof.
 | Upstream engagement | PVR / signed email / security.txt contact | AMBER+STRICT for the first message; AMBER once the maintainer joins (Tier 1.5) |
 | Public advisory | Website, GHSA, OSV→CVE/EUVD, VEX feed, SIREN | CLEAR |
 
-**Hard rules:** no files or exploit code on Slack; no WG TLP:RED work conducted in general Slack;
+**Hard rules:** no files or exploit code on Slack; no TLP:RED case work conducted in general Slack;
 encrypted file share only; no pre-disclosure to any single government.
 

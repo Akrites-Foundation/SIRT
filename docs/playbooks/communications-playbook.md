@@ -198,7 +198,7 @@ target. Members receive a special notice again at PD (Play 5 companion).
 **Audience:** General public + members (member notice in parallel).
 **Channel & TLP:** Website, GHSA, OSV (→ CVE-LIST/EUVD), CSAF VEX feed, SIREN; TLP:CLEAR.
 
-**Template:** use [Notification Template 4 — Public disclosure advisory](../../templates/notification-templates.md). Where they apply, also include: a deviation notice if our severity assessment differs from the maintainer's; **Detection / IOCs** (prefer IOCs over PoC); and a short **Timeline**.
+**Template:** use [Notification Template 4 — Public disclosure advisory](../../templates/notification-templates.md). Where they apply, also include: a deviation notice if our severity assessment differs from the maintainer's, and **Detection / IOCs** (prefer IOCs over PoC). The timeline is part of Template 4.
 
 **Notes:** Publish machine-readable data (CSAF VEX, OSV) alongside human-readable. Do **not** publish
 PoC/exploit code; prefer IOCs. Attribute coordination to the Akrites SIRT / Akrites Foundation.
