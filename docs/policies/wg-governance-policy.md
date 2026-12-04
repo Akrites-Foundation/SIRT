@@ -12,9 +12,9 @@
 ---
 
 ## 1. Purpose & Precedence
-Working Groups (WGs) are where Akrites performs its core technical work: analyzing, patching, testing, and coordinating fixes for vulnerabilities in upstream open-source projects. This section defines the formal rules, voting rights, lifecycle, and governance obligations for all Akrites Working Groups.
+Working Groups (WGs) are not the normal structure for technical work. The normal path is the Akrites Case Coordinator working the case with Member engineers under the Case Handling Procedures. A WG is an exception: a small team created ad hoc, only when a case needs more expertise or help developing a remediation than that path can provide. This section defines the formal rules, voting rights, lifecycle, and governance obligations for the Working Groups that are created.
 
-**Working Groups are convened as needed.** There are no standing Working Groups at present. The SIRT convenes a WG for a specific case, incident, or defined need, and it ends when the end condition stated at creation is met (§7). The rules drafted for standing WGs are kept in §9 in case the Governing Board approves one; they do not apply today.
+**Working Groups are created ad hoc, only as necessary.** There are no standing Working Groups at present. A WG is created for a specific case, incident, or defined need, and it ends when the end condition stated at creation is met (§7). If a case needs more expertise, raise it with the Akrites Case Coordinator, who decides, or raises it to the Akrites SIRT Director if necessary (§6). The rules drafted for standing WGs are kept in §9 in case the Governing Board approves one; they do not apply today.
 
 In the event of any contradiction or inconsistency between this Governance Policy and tactical operational documents (including the [Working Group Operating Procedure](../procedures/wg-operating-procedure.md)), this Governance Policy takes precedence.
 
@@ -22,7 +22,7 @@ In the event of any contradiction or inconsistency between this Governance Polic
 
 ## 2. Working Groups
 
-Every WG today is an **as-needed WG**: convened by the SIRT for a specific case, incident, or defined need, with an end condition stated at creation.
+Every WG today is an **as-needed WG**, an exception to the normal workflow: convened by the SIRT for a specific case, incident, or defined need, with an end condition stated at creation.
 
 | Type | Purpose | Expected Duration | Examples |
 | :--- | :--- | :--- | :--- |
@@ -101,10 +101,10 @@ Removal is non-punitive by default; it exists to ensure stalled WGs regain leade
 ## 6. WG Creation & Minimum Viable WG
 
 ### 6.1 Creation Triggers
-An as-needed WG is warranted when a case, incident, or defined need requires analysis, patching, or testing expertise, or cross-organization coordination, beyond what the SIRT and the case's read-in participants can provide.
+An as-needed WG is warranted only when a case, incident, or defined need requires analysis, patching, or testing expertise, help developing a remediation before a fix exists, or cross-organization coordination, beyond what the Akrites Case Coordinator and the case's read-in participants can provide. Anyone working the case who sees this need raises it with the Akrites Case Coordinator.
 
 ### 6.2 Approval Authority
-As-needed WGs are created directly by the SIRT. The SIRT notifies the Governing Board within **5 business days**.
+As-needed WGs are created directly by the SIRT. The Akrites Case Coordinator decides, or raises the question to the Akrites SIRT Director if necessary. The SIRT notifies the Governing Board within **5 business days**.
 
 ### 6.3 Minimum Viable WG
 Every active WG must maintain at least:
@@ -122,13 +122,13 @@ Any WG falling below these minimums for more than **30 days** enters the stall e
 An ephemeral WG has a defined end condition stated at creation (e.g., disclosure completed, fix shipped, or incident resolved). When met:
 1. The Chair confirms all hand-off checklists are complete.
 2. Open cases are closed or returned to the SIRT.
-3. The SIRT archives the WG's private repository (read-only) and closes dedicated Slack channels.
+3. The SIRT archives the WG's private repository (read-only).
 4. Read-in grants for that specific WG expire per the Read-In Policy.
 
 ### 7.2 Member Retirement
 Individual members who cease active contribution are retired from the WG:
 1. The Chair flags the inactive member to the SIRT.
-2. The SIRT revokes repository, channel, and case access.
+2. The SIRT revokes repository and case access.
 3. The case read-in log and Security Rolodex are updated accordingly.
 
 ---
@@ -199,4 +199,4 @@ A standing WG is archived when:
 * Membership remains below minimum viability (§6.3) for more than 30 days.
 * The 6-month review recommends retirement.
 
-Archival sets the private repository to read-only, closes Slack/mailing channels, transfers open cases, and preserves advisories and historical case logs.
+Archival sets the private repository to read-only, transfers open cases, and preserves advisories and historical case logs.

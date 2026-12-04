@@ -24,14 +24,16 @@
 2. **Named Parties Only**: Discuss a case *only* with individuals explicitly read into that specific case. Un-read-in individuals do not exist with respect to the case.
 3. **Work Stays Private**: All technical artifacts reside in the WG's private repository until formal upstream coordination at public disclosure. Never commit fixes to public forks or branches ahead of time.
 4. **No Sensitive Artifacts in Chat or Email**: Never paste exploit code, PoCs, or raw patches into Slack or unencrypted email. Use private repository attachments.
-5. **Environment Containment & 2FA**: Hardware-key 2FA is required for repository, Slack, and mailing list access. Do not copy Case Material to personal accounts or unapproved local machines.
+5. **Environment Containment & 2FA**: Hardware-key 2FA is required for repository access. Do not copy Case Material to personal accounts or unapproved local machines.
 6. **Immediate Embargo Break Escalation**: Report any suspected or actual embargo break to the SIRT immediately. Embargo breaches result in immediate access suspension; the Governing Board decides on permanent removal (Read-In Policy §11).
 
 ---
 
 ## 2. WG Setup Procedure (One-Time)
 
-The SIRT provisions three private spaces for each new WG: a **GitHub repository**, a **Slack channel** (`#wg-<name>`), and a **mailing list**.
+A WG is an exception to the normal workflow. If a case needs more expertise, raise it with the Akrites Case Coordinator, who decides, or raises it to the Akrites SIRT Director if necessary. The steps below start once a WG is approved.
+
+The SIRT provisions one private **GitHub repository** for each new WG. WG discussion happens in comments on the case issues in that repository; there are no dedicated Slack channels or mailing lists.
 
 ### Setup Checklist
 0. **Develop Charter**: Define the formal purpose, the case or need the WG addresses, and its end condition.
@@ -49,7 +51,7 @@ The SIRT provisions three private spaces for each new WG: a **GitHub repository*
 
 ## 3. Member Nomination & Read-In
 
-Working Group members **cannot** add individuals directly to repositories, Slack channels, or mailing lists. 
+Working Group members **cannot** add individuals directly to the repository or its case issues. 
 
 ### Nomination Workflow
 1. **Apply Self-Check**: Confirm the candidate satisfies both:
