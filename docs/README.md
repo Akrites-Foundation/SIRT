@@ -49,6 +49,7 @@ Titles follow `<Subject> <Type>`, and filenames follow `<subject>-<type>.md` in 
 ## Reference
 - [Glossary](reference/glossary.md) — includes how to contribute terms
 - [Metrics Framework](reference/metrics-framework.md)
+- [Pipeline Timelines](reference/pipeline-timelines.md)
 - [TAP Intake API Specification](reference/tap-intake-api-specification.md) (members)
 - [Read-In Engineer Quick Reference](reference/read-in-engineer-quick-reference.md)
 - [Read-In Process Diagram](reference/read-in-process-diagram.svg)
@@ -98,6 +99,7 @@ Titles follow `<Subject> <Type>`, and filenames follow `<subject>-<type>.md` in 
 | [Communications Guidelines](guidelines/communications-guidelines.md) | Guidelines | SIRT Director | Draft — for Akrites SIRT review |
 | [Read-In Engineer Quick Reference](reference/read-in-engineer-quick-reference.md) | Reference | SIRT Director | Draft — for Akrites SIRT review |
 | [Metrics Framework](reference/metrics-framework.md) | Reference | SIRT Director | Draft — for Akrites SIRT review |
+| [Pipeline Timelines](reference/pipeline-timelines.md) | Reference | SIRT Director | Draft — for Akrites SIRT review |
 | [TAP Intake API Specification](reference/tap-intake-api-specification.md) | Reference | SIRT Director | Draft — for Akrites SIRT review |
 | [CVD Process](processes/cvd-process.md) | Process | SIRT Director | Draft — for Akrites SIRT review |
 | [Communications Playbook](playbooks/communications-playbook.md) | Playbook | SIRT Director | Draft — for Akrites SIRT review |
