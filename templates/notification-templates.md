@@ -212,13 +212,14 @@ SIRT@Akrites.dev
 
 ## 4. Public disclosure advisory (Disclose)
 
-> Publish at PD — the SIRT case coordinator is accountable for executing
+> Publish at PD — the Akrites Case Coordinator is accountable for executing
 > publication. For GitHub projects, publishing the draft Security Advisory
 > populates the Security tab; also announce to {{security-announce list}} and,
 > for high-impact issues, the general community channel. Include the CVE ID and
 > link the OSV record. Structure follows a standard advisory template: title,
 > summary, identifiers, impact/status, mitigation, acknowledgement, AI use,
-> references, revision history. The **AI use** block is required on every
+> timeline, references, revision history. The first-report date is published
+> unless the Finder objects. The **AI use** block is required on every
 > advisory — include both lines, and use the negative form ("No AI tooling was
 > used.") where that applies.
 
@@ -258,6 +259,13 @@ AI use
     patch development}. Tools: {names — only if the Finder consented}.}}
   - Coordinator (Akrites SIRT): {{No AI tooling was used. / AI-assisted {phase(s) —
     e.g., triage, advisory drafting}, under human review.}}
+
+Timeline (UTC)
+  - {{DATE}}: Reported privately to the Akrites SIRT
+  - {{DATE}}: Upstream maintainers informed
+  - {{DATE}}: Fix or mitigation available
+  - {{DATE}}: Public disclosure
+  {{Add a line for any embargo extension or break, with its date.}}
 
 References
   - Advisory: {{ADVISORY_URL}}

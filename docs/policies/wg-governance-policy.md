@@ -38,7 +38,7 @@ Standing WG types are described in §9 and are not in use.
 The Chair is an organizer and point of contact, not a manager. Responsibilities include:
 * **Triage Decisions**: Maintaining and driving a visible vulnerability triage queue, prioritizing which vulnerabilities the WG works on next.
 * **Read-In Nominations**: Nominating new members to the SIRT for read-in when the WG needs additional expertise.
-* **Coordination with the SIRT**: Acting as the primary liaison between the WG and the SIRT case coordinator. Reporting status, escalating blockers, and ensuring hand-off checklists are complete before cases move to upstream engagement.
+* **Coordination with the SIRT**: Acting as the primary liaison between the WG and the Akrites Case Coordinator. Reporting status, escalating blockers, and ensuring hand-off checklists are complete before cases move to upstream engagement.
 * **Keeping the WG Functional**: Maintaining the private repository and read-in list, ensuring the agreed working cadence is followed, and flagging inactive members.
 * **Escalation**: Raising issues the WG cannot resolve internally: disputed findings, cross-WG overlaps, resource shortfalls, or cases that may require Maintainer of Last Resort (MoLR) consideration.
 

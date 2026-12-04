@@ -2,7 +2,7 @@
 
 **Type:** Policy
 **Approver:** Governing Board (this policy); SIRT Director (Track B engagements, §5.2)
-**Status:** Draft — for Governing Board review (v1.0)
+**Status:** Board-reviewed — v1.5, 2026-12-04 (later edits reported to the Board)
 **Applies to:** Akrites SIRT, Working Groups, and Upstream Maintainers
 **Companion doc:** [MoLR Procedure](../procedures/molr-procedure.md) — how the SIRT carries out this policy, step by step.
 **Precedence:** The plain-language commitments in Part I are the non-negotiable floor for all SIRT actions and take precedence over the rest of this policy and over the Guidelines and Procedures.

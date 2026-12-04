@@ -4,7 +4,7 @@
 **Approver:** SIRT Director
 **Owner:** Akrites SIRT
 **Status:** Draft for Akrites SIRT review
-**Audience:** SIRT staff, case coordinators, and Working Group members who build, run, or rely on AI-assisted tooling
+**Audience:** SIRT staff, Akrites Case Coordinators, and Working Group members who build, run, or rely on AI-assisted tooling
 **Companion docs:** [Attribution and AI-Use Disclosure Policy](../policies/attribution-and-ai-use-disclosure-policy.md), [CVD Policy](../policies/cvd-policy.md) (§8 confidentiality, §13 AI disclosure), [Case Handling Procedure](../procedures/case-handling-procedure.md), [Maintainer of Last Resort Policy](../policies/molr-policy.md) (Part II §5.4), [Communications Playbook](../playbooks/communications-playbook.md) (Play 18), [Metrics](../reference/metrics-framework.md), [Upstream Engagement Guidelines](upstream-engagement-guidelines.md)
 
 ---
@@ -42,7 +42,7 @@ AI-drafted code can look right and still be wrong: a fix that does not fix, a ne
 
 1. **Isolated analysis.** Static analysis (SAST) and dynamic testing in an isolated sandbox.
 2. **Project tests and a scoped diff.** The project's own test suite passes, and a syntax-tree (AST) diff confirms the patch touches only what the fix needs — no unrelated code or hidden behavior.
-3. **Named human sign-off.** At least **one named reviewer** — a Tier 1 analyst or patch author designated by the SIRT case coordinator — reviews and signs off before the patch is submitted upstream. A MoLR last-resort release needs **two named reviewers**, per MoLR Policy Part II §5.4.
+3. **Named human sign-off.** At least **one named reviewer** — a Tier 1 analyst or patch author designated by the Akrites Case Coordinator — reviews and signs off before the patch is submitted upstream. A MoLR last-resort release needs **two named reviewers**, per MoLR Policy Part II §5.4.
 
 The upstream maintainer reviews the patch when it is submitted to them and keeps authority over whether, and how, it is merged.
 
@@ -60,7 +60,7 @@ AI-assisted triage reduces noise. It does not make final decisions about reports
 
 ### 3.2 Sampling audit *(proposed)*
 
-Each week, the SIRT case coordinator on duty reviews a random sample of at least **15%** of the reports AI classified as duplicate or low priority, records the error rate, and raises any pattern with the SIRT Director. Results feed the metrics program ([Metrics](../reference/metrics-framework.md) — automation ratio).
+Each week, the Akrites Case Coordinator reviews a random sample of at least **15%** of the reports AI classified as duplicate or low priority, records the error rate, and raises any pattern with the SIRT Director. Results feed the metrics program ([Metrics](../reference/metrics-framework.md) — automation ratio).
 
 ---
 

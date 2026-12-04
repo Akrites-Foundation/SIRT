@@ -5,7 +5,7 @@
 **Formerly titled:** MoLR Guidelines and Procedures
 **Owner:** Akrites SIRT
 **Status:** Draft — for Akrites SIRT review (v0)
-**Audience:** Part A: upstream maintainers. Part B: SIRT case coordinators and Member engineers.
+**Audience:** Part A: upstream maintainers. Part B: Akrites Case Coordinators and Member engineers.
 **Companion docs:** [Maintainer of Last Resort (MoLR) Policy](../policies/molr-policy.md), [Upstream Engagement Guidelines](../guidelines/upstream-engagement-guidelines.md), [Communications Playbook](../playbooks/communications-playbook.md), [CVD Policy](../policies/cvd-policy.md), [Templates](../../templates/README.md)
 
 The [MoLR Policy](../policies/molr-policy.md) sets the rules; this document sets the steps. Where they differ, the policy governs, and the Policy's Part I maintainer commitments always come first.
@@ -83,7 +83,7 @@ You are probably reading this because the Akrites SIRT emailed you about your pr
 
 | Role | Does |
 | --- | --- |
-| **SIRT case coordinator** | Owns the case issue, runs the contact ladder, sends every notice, keeps the registry current. |
+| **Akrites Case Coordinator** | Owns the case issue, runs the contact ladder, sends every notice, keeps the registry current. |
 | **Staffing Member** | An Akrites Member that provides a named engineer and a backup for 12 months to patch and maintain the fork. |
 | **SIRT Director** | Approves the engagement and informs the Governing Board. |
 | **Publishers** | Two people who jointly publish each release under two-person control. |
@@ -124,10 +124,10 @@ Before you start, check you have the right person: re-check `SECURITY.md`, PVR, 
 
 | Step | When | Action | Who |
 |---|---|---|---|
-| 1. First contact | T0 | Send the private report through the project's published channel (`SECURITY.md`, PVR or security email). Log it. | SIRT case coordinator |
-| 2. Re-send, widen contacts | 3 business days with no acknowledgement | Re-send on a second verified channel: commit-history emails, registry contacts, or a warm introduction from a member engineer who knows the project. Use [Play 10](../playbooks/communications-playbook.md). Offer to reduce their burden: label our work an "initial/proposed patch", offer testing help, offer PVR enablement. | SIRT case coordinator |
-| 3. Escalate | 7 business days with no acknowledgement | Go to the umbrella organization, foundations and distro security teams. Log every attempt. | SIRT case coordinator |
-| 4. Hand off and warn | Before the decision point | Hand off to a coordinator (CERT/CC, VINCE, CNA-LR) where one applies. Tell the maintainer plainly, in writing, that if we hear nothing by the decision point we will consider next steps to protect users, and give them the chance to respond first. | SIRT case coordinator |
+| 1. First contact | T0 | Send the private report through the project's published channel (`SECURITY.md`, PVR or security email). Log it. | Akrites Case Coordinator |
+| 2. Re-send, widen contacts | 3 business days with no acknowledgement | Re-send on a second verified channel: commit-history emails, registry contacts, or a warm introduction from a member engineer who knows the project. Use [Play 10](../playbooks/communications-playbook.md). Offer to reduce their burden: label our work an "initial/proposed patch", offer testing help, offer PVR enablement. | Akrites Case Coordinator |
+| 3. Escalate | 7 business days with no acknowledgement | Go to the umbrella organization, foundations and distro security teams. Log every attempt. | Akrites Case Coordinator |
+| 4. Hand off and warn | Before the decision point | Hand off to a coordinator (CERT/CC, VINCE, CNA-LR) where one applies. Tell the maintainer plainly, in writing, that if we hear nothing by the decision point we will consider next steps to protect users, and give them the chance to respond first. | Akrites Case Coordinator |
 | 5. Decision point | The case's Public Disclosure date | Move to the disclosure clock actions: advisory, VEX and source patch publish as usual. MoLR becomes possible only after the abandonment floor. | SIRT Director decides and approves any last-resort release; Governing Board informed |
 
 Any reply moves the case back to normal coordination. Any sign of life restarts the abandonment floor.

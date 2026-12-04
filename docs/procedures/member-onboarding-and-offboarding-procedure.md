@@ -216,7 +216,7 @@ SIRT staff send the guide below, filling in the engineer's name and the prioriti
 
 - **A person leaves a member organization:** the member organization tells Akrites staff, who reverse the §7 checklist — remove the person from the roster's active list, LFX committees, mailing lists, and meetings, member-only Slack channels (`#psirt-leads`, `#sirt-disclosures`, `#sirt-ops-eng`, and the workspace if they have no other reason to be there), and the [Akrites-Foundation GitHub organization](https://github.com/Akrites-Foundation). Any case access ends immediately (Read-In Policy §8, departure from the sponsoring organization).
 - **A read-in ends:** when a member engineer is no longer read in, Akrites staff remove them from `#sirt-ops-eng`.
-- **A member organization leaves Akrites:** Akrites staff do the same for all of its people in member-only groups. Ongoing cases they are read in to are handled case by case by the SIRT case coordinator.
+- **A member organization leaves Akrites:** Akrites staff do the same for all of its people in member-only groups. Ongoing cases they are read in to are handled case by case by the Akrites Case Coordinator.
 - **Periodic review:** Akrites staff check the roster, LFX lists, Slack channels, and GitHub access against current membership at least once a year.
 - **#all-akrites is open to guests,** so leaving a member organization does not remove someone from it. Staff remove them only if they are leaving the Slack workspace; otherwise they may leave the channel themselves.
 

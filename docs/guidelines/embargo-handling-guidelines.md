@@ -30,7 +30,7 @@ The SIRT proposes a standard upstream embargo of 30 days from the point the SIRT
 3. **A timeline negotiated with the maintainer** for this specific case, where no published policy exists.
 4. **The SIRT default — a 30-day proposed upstream embargo**, used only when none of the above applies (typically an unmaintained or policy-less project).
 
-Practically: the SIRT case coordinator records which of these four applies at the start of Coordination and sets the PD date accordingly. If the applicable upstream timeline is *shorter* than the SIRT default, the SIRT uses the shorter one. If a project explicitly permits *longer* (rare, and mostly for cross-vendor hardware/microarchitectural issues), the SIRT may follow it with Governing Board awareness.
+Practically: the Akrites Case Coordinator records which of these four applies at the start of Coordination and sets the PD date accordingly. If the applicable upstream timeline is *shorter* than the SIRT default, the SIRT uses the shorter one. If a project explicitly permits *longer* (rare, and mostly for cross-vendor hardware/microarchitectural issues), the SIRT may follow it with Governing Board awareness.
 
 ### Why a 30-day default (and why it flexes down so often)
 
