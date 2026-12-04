@@ -59,7 +59,7 @@ A Chair does **not**:
 ## 4. Chair Designation
 
 ### 4.1 Designation
-The Akrites Case Coordinator for the case chairs the WG from creation. There is no separate designation or eligibility process. The SIRT records the Chair, and any Co-Chair, in the creation notice to the Governing Board (§6.2).
+The Akrites Case Coordinator for the case chairs the WG from creation. There is no separate designation or eligibility process. The SIRT records the Chair, and any Co-Chair, in the case issue.
 
 ### 4.2 Stepping Down
 If the Akrites Case Coordinator can no longer chair the WG, the Akrites SIRT Director assigns a new Akrites Case Coordinator to the case, who then chairs the WG.
@@ -88,7 +88,7 @@ The Akrites SIRT Director may reassign the case to another Akrites Case Coordina
 An as-needed WG is warranted only when a case, incident, or defined need requires analysis, patching, or testing expertise, help developing a remediation before a fix exists, or cross-organization coordination, beyond what the Akrites Case Coordinator and the case's read-in participants can provide. Anyone working the case who sees this need raises it with the Akrites Case Coordinator.
 
 ### 6.2 Approval Authority
-As-needed WGs are created directly by the SIRT. The Akrites Case Coordinator decides, or raises the question to the Akrites SIRT Director if necessary. The SIRT notifies the Governing Board within **5 business days**.
+As-needed WGs are created directly by the SIRT. The Akrites Case Coordinator decides, or raises the question to the Akrites SIRT Director if necessary. The Governing Board sees as-needed WGs in the periodic summary (§8.2); there is no separate notice.
 
 ### 6.3 Minimum Viable WG
 An as-needed WG needs:
