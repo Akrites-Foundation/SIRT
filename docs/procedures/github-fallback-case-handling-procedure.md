@@ -118,7 +118,7 @@ flowchart TD
 | **7 days after that** | High and Critical: the Akrites SIRT finalizes the report and patch and contacts upstream, first contact included. If upstream does not acknowledge, follow the [MoLR Procedure ladder](molr-procedure.md#contact-and-escalation-ladder) and log every attempt in the [contact attempt log](../../templates/contact-attempt-log.md). |
 | **7 days from T0** | Low and Medium: review, report and patch are finished and upstream is contacted (CVD Policy §8; internal target 2 business days). |
 
-The severity timelines in the lifecycle section set the time to Public Disclosure. These internal SLOs sit inside the public commitments in the CVD Policy §5 (acknowledge within 2 business days; initial assessment within 10). The severity label from the assessment sets the case's target time to Public Disclosure (CVD Policy §8).
+The severity timelines in the lifecycle section set the time to Public Disclosure. These internal SLOs sit inside the public commitments in the CVD Policy §5 (acknowledge within 2 business days; initial assessment within 10). The severity label from the assessment sets the case's target time to Public Disclosure (CVD Policy §8). All the pipeline timelines are collected in [Pipeline Timelines](../reference/pipeline-timelines.md).
 
 </details>
 
