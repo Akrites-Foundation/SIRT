@@ -5,7 +5,7 @@
 **Approver:** SIRT Director
 **Status:** Draft — for Akrites SIRT review
 **Formerly titled:** Working Group Governance and Operations Guide (Part II)
-**Applies to:** Working Group Chairs, Co-Chairs, and Read-In Members
+**Applies to:** Akrites Case Coordinators who chair a Working Group, Co-Chairs, and Read-In Members
 **Implements:** [Working Group Governance Policy](../policies/wg-governance-policy.md). Where they conflict, the policy governs.
 
 ---
@@ -24,24 +24,26 @@
 2. **Named Parties Only**: Discuss a case *only* with individuals explicitly read into that specific case. Un-read-in individuals do not exist with respect to the case.
 3. **Work Stays Private**: All technical artifacts reside in the WG's private repository until formal upstream coordination at public disclosure. Never commit fixes to public forks or branches ahead of time.
 4. **No Sensitive Artifacts in Chat or Email**: Never paste exploit code, PoCs, or raw patches into Slack or unencrypted email. Use private repository attachments.
-5. **Environment Containment & 2FA**: Hardware-key 2FA is required for repository, Slack, and mailing list access. Do not copy Case Material to personal accounts or unapproved local machines.
+5. **Environment Containment & 2FA**: Hardware-key 2FA is required for repository access. Do not copy Case Material to personal accounts or unapproved local machines.
 6. **Immediate Embargo Break Escalation**: Report any suspected or actual embargo break to the SIRT immediately. Embargo breaches result in immediate access suspension; the Governing Board decides on permanent removal (Read-In Policy §11).
 
 ---
 
 ## 2. WG Setup Procedure (One-Time)
 
-The SIRT provisions three private spaces for each new WG: a **GitHub repository**, a **Slack channel** (`#wg-<name>`), and a **mailing list**.
+A WG is an exception to the normal workflow. If a case needs more expertise, raise it with the Akrites Case Coordinator, who decides, or raises it to the Akrites SIRT Director if necessary. The steps below start once a WG is approved.
+
+The SIRT provisions one private **GitHub repository** for each new WG. WG discussion happens in comments on the case issues in that repository; there are no dedicated Slack channels or mailing lists.
 
 ### Setup Checklist
 0. **Develop Charter**: Define the formal purpose, the case or need the WG addresses, and its end condition.
 1. **Submit Notification**: Email **`SIRT@Akrites.dev`** with the subject `New-Akrites-WG` containing:
    * WG Name, the DRAFT charter, and Scope.
    * The case, incident, or need the WG addresses, and its end condition.
-   * Initial Chair and Co-Chair names and contact details.
+   * The Chair (the Akrites Case Coordinator) and any Co-Chair, with contact details.
    * Member invitation list and specific engineering resource needs (e.g., protocol developers, test engineers).
 3. **Announce Internally**: Post an announcement in `#all-akrites` calling for qualified member participation.
-4. **Designate Leadership**: The SIRT Director or the Technical PgM Director designates the Chair, and a Co-Chair where the [Governance Policy](../policies/wg-governance-policy.md) §3.3 requires one.
+4. **Leadership**: The Akrites Case Coordinator for the case chairs the WG. A Co-Chair is optional, and is a Member engineer with expertise in the matter ([Governance Policy](../policies/wg-governance-policy.md) §3.3).
 5. **Agree on Cadence**: Establish working norms (e.g., async repository tracking plus short weekly syncs) and assign functional roles (analysis, patching, testing).
 6. **Verify Access**: Ensure all members complete hardware-key 2FA setup.
 
@@ -49,7 +51,7 @@ The SIRT provisions three private spaces for each new WG: a **GitHub repository*
 
 ## 3. Member Nomination & Read-In
 
-Working Group members **cannot** add individuals directly to repositories, Slack channels, or mailing lists. 
+Working Group members **cannot** add individuals directly to the repository or its case issues. 
 
 ### Nomination Workflow
 1. **Apply Self-Check**: Confirm the candidate satisfies both:

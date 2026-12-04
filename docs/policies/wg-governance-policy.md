@@ -5,16 +5,16 @@
 **Approver:** SIRT Director
 **Status:** Draft — for Akrites SIRT review
 **Formerly titled:** Working Group Governance and Operations Guide (Part I)
-**Applies to:** All Akrites Working Group (WG) Chairs, Co-Chairs, and Read-In Members
+**Applies to:** Akrites Case Coordinators who chair a Working Group, Co-Chairs, and Read-In Members
 **Related:** [Working Group Operating Procedure](../procedures/wg-operating-procedure.md), [Read-In Policy](read-in-policy.md)
 **Precedence:** This policy governs structure, voting, and leadership rules. Where it conflicts with the [Working Group Operating Procedure](../procedures/wg-operating-procedure.md), this policy takes precedence.
 
 ---
 
 ## 1. Purpose & Precedence
-Working Groups (WGs) are where Akrites performs its core technical work: analyzing, patching, testing, and coordinating fixes for vulnerabilities in upstream open-source projects. This section defines the formal rules, voting rights, lifecycle, and governance obligations for all Akrites Working Groups.
+Working Groups (WGs) are not the normal structure for technical work. The normal path is the Akrites Case Coordinator working the case with Member engineers under the Case Handling Procedures. A WG is an exception: a small team created ad hoc, only when a case needs more expertise or help developing a remediation than that path can provide. This section defines the formal rules, voting rights, lifecycle, and governance obligations for the Working Groups that are created.
 
-**Working Groups are convened as needed.** There are no standing Working Groups at present. The SIRT convenes a WG for a specific case, incident, or defined need, and it ends when the end condition stated at creation is met (§7). The rules drafted for standing WGs are kept in §9 in case the Governing Board approves one; they do not apply today.
+**Working Groups are created ad hoc, only as necessary.** There are no standing Working Groups at present. A WG is created for a specific case, incident, or defined need, and it ends when the end condition stated at creation is met (§7). If a case needs more expertise, raise it with the Akrites Case Coordinator, who decides, or raises it to the Akrites SIRT Director if necessary (§6). The rules drafted for standing WGs are kept in §9 in case the Governing Board approves one; they do not apply today.
 
 In the event of any contradiction or inconsistency between this Governance Policy and tactical operational documents (including the [Working Group Operating Procedure](../procedures/wg-operating-procedure.md)), this Governance Policy takes precedence.
 
@@ -22,7 +22,7 @@ In the event of any contradiction or inconsistency between this Governance Polic
 
 ## 2. Working Groups
 
-Every WG today is an **as-needed WG**: convened by the SIRT for a specific case, incident, or defined need, with an end condition stated at creation.
+Every WG today is an **as-needed WG**, an exception to the normal workflow: convened by the SIRT for a specific case, incident, or defined need, with an end condition stated at creation.
 
 | Type | Purpose | Expected Duration | Examples |
 | :--- | :--- | :--- | :--- |
@@ -34,85 +34,69 @@ Standing WG types are described in §9 and are not in use.
 
 ## 3. Chair and Co-Chair Roles
 
+The Akrites Case Coordinator for the case chairs an as-needed WG. A Co-Chair is optional and is a Member engineer with expertise in the matter.
+
 ### 3.1 Responsibilities
 The Chair is an organizer and point of contact, not a manager. Responsibilities include:
-* **Triage Decisions**: Maintaining and driving a visible vulnerability triage queue, prioritizing which vulnerabilities the WG works on next.
-* **Read-In Nominations**: Nominating new members to the SIRT for read-in when the WG needs additional expertise.
-* **Coordination with the SIRT**: Acting as the primary liaison between the WG and the Akrites Case Coordinator. Reporting status, escalating blockers, and ensuring hand-off checklists are complete before cases move to upstream engagement.
+* **Keeping the work visible**: Tracking the WG's tasks, blockers, and dependencies in the case issue.
+* **Read-In**: Reading in new members when the WG needs additional expertise, under the Read-In Policy.
+* **Staying on the case**: Because the Chair is the Akrites Case Coordinator, the WG's work and the case stay in one place. The Chair reports status, escalates blockers to the Akrites SIRT Director, and ensures hand-off checklists are complete before the case moves to upstream engagement.
 * **Keeping the WG Functional**: Maintaining the private repository and read-in list, ensuring the agreed working cadence is followed, and flagging inactive members.
-* **Escalation**: Raising issues the WG cannot resolve internally: disputed findings, cross-WG overlaps, resource shortfalls, or cases that may require Maintainer of Last Resort (MoLR) consideration.
+* **Escalation**: Raising issues the WG cannot resolve internally: disputed findings, resource shortfalls, or cases that may require Maintainer of Last Resort (MoLR) consideration.
 
 ### 3.2 Non-Responsibilities
 A Chair does **not**:
-* Override the SIRT on read-in decisions, embargo timelines, or upstream engagement.
 * Unilaterally disclose or publish case material or advisories.
 * Make policy decisions that belong to the Governing Board.
-* Represent the WG to external parties (external representation is handled by the SIRT).
+* Decide embargo timelines or upstream engagement outside the case's normal decision path.
 
-### 3.3 Co-Chairs & Replacement Chairs
-* **Co-Chairs**: An as-needed WG with more than 3 members must designate a Co-Chair. The Co-Chair shares the Chair's responsibilities and acts in their absence.
-* **Organizational Separation**: The Co-Chair **must be from a different member organization** than the Chair to ensure continuity and prevent single-organization dependency.
-* **Foundation Staff Review**: Where either the Chair or Co-Chair is employed by the foundation or its fiscal sponsor ("staff"), the other role should be filled by a non-staff member organization whenever possible. WGs where both leadership roles are held by staff are flagged to the Governing Board for review.
-* **Replacement Chairs**: If an as-needed WG's Chair steps down or is removed, the SIRT Director or Technical PgM Director designates a replacement from among the WG's members.
+### 3.3 Co-Chairs
+* **Optional**: A Co-Chair is designated only if necessary. It is a Member engineer with expertise in the matter, and it shares the Chair's responsibilities except read-in approvals, which stay with the Akrites SIRT.
+* **Replacement Chairs**: If the Akrites Case Coordinator for the case changes, the new Akrites Case Coordinator chairs the WG.
 
 ---
 
 ## 4. Chair Designation
 
-### 4.1 Eligibility Requirements
-A Chair candidate must:
-* Be an active member in good standing of the WG (active contributor, all read-in prerequisites met).
-* Demonstrate relevant technical domain expertise for the WG's scope.
-* Have explicit member organization support for the required time commitment.
-* Not hold Chair roles in more than **two WGs simultaneously**.
+### 4.1 Designation
+The Akrites Case Coordinator for the case chairs the WG from creation. There is no separate designation or eligibility process. The SIRT records the Chair, and any Co-Chair, in the case issue.
 
-### 4.2 Designation
-The SIRT Director or the Technical Program Management (PgM) Director designates the Chair, and a Co-Chair where §3.3 requires one, when the WG is created, after consulting the proposed members and their member organizations. The SIRT records the designation and includes it in the creation notice to the Governing Board (§6.2).
-
-### 4.3 Stepping Down
-A Chair may step down at any time by written notice to the SIRT and WG. The Co-Chair, if there is one, assumes the Chair role; otherwise the SIRT Director or Technical PgM Director designates a replacement (§3.3).
+### 4.2 Stepping Down
+If the Akrites Case Coordinator can no longer chair the WG, the Akrites SIRT Director assigns a new Akrites Case Coordinator to the case, who then chairs the WG.
 
 ---
 
-## 5. Accountability, Stalls & Chair Removal
+## 5. Accountability, Stalls & Chair Changes
 
-### 5.1 Measurement of Accountability
-Chairs are accountable for keeping their WG operational, measured by:
-* **Active Queue Movement**: Vulnerabilities assigned to the WG are actively prioritized and worked, or explicitly deferred with documented rationale.
-* **Status Visibility**: Current work, blockers, and dependencies are clearly tracked.
-* **Communication Cadence**: The WG maintains its agreed working cadence. Silence for more than two weeks without explanation constitutes a stall signal.
-* **Current Read-In List**: Inactive members are regularly flagged for access revocation.
+### 5.1 Accountability
+Status is visible in the case issue and updated at least weekly, or on the agreed cadence. Inactive members are flagged for access revocation.
 
 ### 5.2 Stall Escalation Protocol
-A WG is considered stalled when untriaged vulnerabilities accumulate without action and no communication explains the delay:
-1. **Week 1 (SIRT Inquiry)**: The SIRT contacts the Chair to identify root causes and blockers.
-2. **Week 2 (Remediation Plan)**: The Chair provides a written plan detailing blockers, resource requirements, and a target date to resume active triage. The SIRT may offer additional read-ins, reassign cases, or supply direct support.
-3. **Week 3 (Governing Board Notification)**: If inactivity persists without a credible remediation plan, the SIRT notifies the Governing Board with triage queue counts, inactivity logs, and Chair responses. The Board may direct remedial action, reassign the Chair, or initiate WG archival.
+A WG is considered stalled when it is silent for more than two weeks without explanation:
+1. **Week 1 (Inquiry)**: The Akrites Case Coordinator, as Chair, asks members what is blocking work.
+2. **Week 2 (Plan)**: The Chair provides a written plan with blockers, resource needs, and a target date to resume work. The Akrites SIRT Director may add members, reassign work, or supply direct support.
+3. **Week 3 (Decision)**: If work has not resumed without a credible plan, the Akrites SIRT Director may add or reassign members or end the WG. The Governing Board hears about it in the periodic summary (§8.2); there is no separate notification.
 
-### 5.3 Chair Removal
-A Chair may be removed by:
-* **The Governing Board**, for cause (sustained inactivity, breach of confidentiality, or failure to maintain the WG).
-* **A Two-Thirds (2/3) Vote of Active WG Members**, submitted to the SIRT, which confirms the vote and opens the vacancy process.
-
-Removal is non-punitive by default; it exists to ensure stalled WGs regain leadership when a Chair is unable to step down voluntarily.
+### 5.3 Chair Changes
+The Akrites SIRT Director may reassign the case to another Akrites Case Coordinator at any time, and the new Akrites Case Coordinator chairs the WG. The Governing Board may require a change for cause (for example, a breach of confidentiality). The member vote does not apply to as-needed WGs.
 
 ---
 
 ## 6. WG Creation & Minimum Viable WG
 
 ### 6.1 Creation Triggers
-An as-needed WG is warranted when a case, incident, or defined need requires analysis, patching, or testing expertise, or cross-organization coordination, beyond what the SIRT and the case's read-in participants can provide.
+An as-needed WG is warranted only when a case, incident, or defined need requires analysis, patching, or testing expertise, help developing a remediation before a fix exists, or cross-organization coordination, beyond what the Akrites Case Coordinator and the case's read-in participants can provide. Anyone working the case who sees this need raises it with the Akrites Case Coordinator.
 
 ### 6.2 Approval Authority
-As-needed WGs are created directly by the SIRT. The SIRT notifies the Governing Board within **5 business days**.
+As-needed WGs are created directly by the SIRT. The Akrites Case Coordinator decides, or raises the question to the Akrites SIRT Director if necessary. The Governing Board sees as-needed WGs in the periodic summary (§8.2); there is no separate notice.
 
 ### 6.3 Minimum Viable WG
-Every active WG must maintain at least:
-* A Chair, and a Co-Chair where §3.3 requires one.
+An as-needed WG needs:
+* The Akrites Case Coordinator as Chair.
 * Two additional members with relevant domain expertise.
-* Representation from at least **two distinct member organizations**.
+* Members from at least **two distinct member organizations**, unless the creation decision states a reason why only one organization is involved. A single-organization WG with a stated reason is allowed.
 
-Any WG falling below these minimums for more than **30 days** enters the stall escalation path (§5.2).
+A WG that has fallen below these minimums is raised to the Akrites SIRT Director, who adds members or ends the WG.
 
 ---
 
@@ -122,28 +106,24 @@ Any WG falling below these minimums for more than **30 days** enters the stall e
 An ephemeral WG has a defined end condition stated at creation (e.g., disclosure completed, fix shipped, or incident resolved). When met:
 1. The Chair confirms all hand-off checklists are complete.
 2. Open cases are closed or returned to the SIRT.
-3. The SIRT archives the WG's private repository (read-only) and closes dedicated Slack channels.
+3. The SIRT archives the WG's private repository (read-only).
 4. Read-in grants for that specific WG expire per the Read-In Policy.
 
 ### 7.2 Member Retirement
 Individual members who cease active contribution are retired from the WG:
-1. The Chair flags the inactive member to the SIRT.
-2. The SIRT revokes repository, channel, and case access.
+1. The Chair flags the inactive member to the Akrites SIRT.
+2. The SIRT revokes repository and case access.
 3. The case read-in log and Security Rolodex are updated accordingly.
 
 ---
 
 ## 8. Reporting & Governance Interfaces
 
-### 8.1 Triage Metrics
-Each WG Chair reports the following counts to the SIRT weekly (or on an agreed cadence):
-* Count of vulnerabilities pending triage.
-* Count of vulnerabilities in active remediation.
-* Count of cases handed off to the SIRT for upstream engagement.
-* Any active blockers or resource shortfalls.
+### 8.1 Status Reporting
+The Chair posts a short status on the case issue weekly, or on the agreed cadence: what is done, what is blocked, and what is next. The SIRT does not collect triage counts for as-needed WGs.
 
 ### 8.2 Governing Board Interface
-* **SIRT to Board**: The SIRT provides periodic summaries covering WG triage throughput, stall escalations, Chair vacancies, and creation/archival actions.
+* **SIRT to Board**: The SIRT provides periodic summaries covering the as-needed WGs created, stall escalations, and archival actions.
 
 ---
 
@@ -199,4 +179,4 @@ A standing WG is archived when:
 * Membership remains below minimum viability (§6.3) for more than 30 days.
 * The 6-month review recommends retirement.
 
-Archival sets the private repository to read-only, closes Slack/mailing channels, transfers open cases, and preserves advisories and historical case logs.
+Archival sets the private repository to read-only, transfers open cases, and preserves advisories and historical case logs.
