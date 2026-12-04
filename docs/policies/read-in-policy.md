@@ -2,7 +2,7 @@
 
 **Type:** Policy
 **Approver:** Governing Board
-**Status:** Draft — for Governing Board review (v0.9)
+**Status:** Board-reviewed — v1.0, 2026-12-04 (later edits reported to the Board)
 **Procedure:** [Read-In Procedure](../procedures/read-in-procedure.md) — the steps the SIRT follows to apply this policy
 **Scope:** All Akrites vulnerability Working Groups (WGs) and all pre-disclosure cases handled by the Akrites SIRT.
 
@@ -41,7 +41,7 @@ Definitions are kept in the [Glossary](../reference/glossary.md). This policy us
 
 **A candidate is read in only if *all three* gates are satisfied.** The gates are conjunctive: failure at any one gate ends the evaluation and the candidate is not read in. Passing all three gates establishes *eligibility* only — the Prerequisites in §3 must also be complete before access is enabled.
 
-The gates are evaluated by the **SIRT case coordinator** and recorded, gate by gate, in the case read-in log.
+The gates are evaluated by the **Akrites Case Coordinator** and recorded, gate by gate, in the case read-in log.
 
 ### Gate 1 — Demonstrable Need-to-Know
 
@@ -192,7 +192,7 @@ A detailed **RACI** — the specific actions each tier may take, and by whom —
 Every read-in meets these requirements. The steps for doing it are in the [Read-In Procedure](../procedures/read-in-procedure.md).
 
 - **Nominated with a stated role.** The Finder, WG, maintainer, or delegated authority proposes the person and the sanctioned role they will perform.
-- **Verified and approved by the SIRT case coordinator**, who records each of the three gates (§2), confirms the prerequisites (§3), and completes the exclusion check. The Finder and maintainer are consulted on Tier 0, 1 and 1.5 additions; they do not hold a veto. In a declared Crit-Sit, the Incident Commander approves, on the case coordinator's verification (§13).
+- **Verified and approved by the Akrites Case Coordinator**, who records each of the three gates (§2), confirms the prerequisites (§3), and completes the exclusion check. The Finder and maintainer are consulted on Tier 0, 1 and 1.5 additions; they do not hold a veto. In a declared Crit-Sit, the Incident Commander approves, on the Akrites Case Coordinator's verification (§13).
 - **Tier assigned under §5**, with the rationale recorded.
 - **Acknowledged first.** The read-in is sent from the SIRT and the individual must acknowledge it **before** access is enabled.
 - **Scoped.** Access covers that single case's private repository and communications channel — nothing else.
@@ -212,9 +212,9 @@ Working Groups are convened as needed; there are no standing Working Groups (see
 
 **Earlier participation does not grant automatic read-in to a later case.** Case-level access still follows §6.
 
-**Members' PSIRT leads.** A Member's PSIRT lead is vetted when the Member joins Akrites. For a case that affects the Member's packages, the SIRT case coordinator may rely on that vetting to satisfy **Gate 2** and **Gate 3**, as for any other person already vetted. All §3 prerequisites still apply.
+**Members' PSIRT leads.** A Member's PSIRT lead is vetted when the Member joins Akrites. For a case that affects the Member's packages, the Akrites Case Coordinator may rely on that vetting to satisfy **Gate 2** and **Gate 3**, as for any other person already vetted. All §3 prerequisites still apply.
 
-**Reduced paperwork for people already vetted.** A person who was vetted for earlier WG work, and is recognized for their contributions and domain expertise, is expected to receive read-in approval quickly. For such a person the SIRT case coordinator may rely on the earlier record to satisfy **Gate 2** (capacity, already assessed for the domain) and **Gate 3** (identity and affiliation, already verified), and on the §3 prerequisites already on file, provided the record is current. **Gate 1 is always assessed fresh**, against the specific case, and the exclusion check is always re-run. This is a reduction in paperwork, not a waiver of a gate (§2.1).
+**Reduced paperwork for people already vetted.** A person who was vetted for earlier WG work, and is recognized for their contributions and domain expertise, is expected to receive read-in approval quickly. For such a person the Akrites Case Coordinator may rely on the earlier record to satisfy **Gate 2** (capacity, already assessed for the domain) and **Gate 3** (identity and affiliation, already verified), and on the §3 prerequisites already on file, provided the record is current. **Gate 1 is always assessed fresh**, against the specific case, and the exclusion check is always re-run. This is a reduction in paperwork, not a waiver of a gate (§2.1).
 
 People whose earlier record is out of date, or who have been unresponsive or not contributing for an extended period, follow the full §6 vetting.
 
@@ -233,7 +233,7 @@ People whose earlier record is out of date, or who have been unresponsive or not
 
 **Levels.**
 
-1. **SIRT case coordinator** (the Incident Commander in a declared Crit-Sit). Adjusts priority, pulls in additional Tier 1 SMEs, or reads a party in earlier — all within existing tier definitions.
+1. **Akrites Case Coordinator** (the Incident Commander in a declared Crit-Sit). Adjusts priority, pulls in additional Tier 1 SMEs, or reads a party in earlier — all within existing tier definitions.
 2. **SIRT Director.** Cross-cutting or contested decisions: vertical-versus-industry severity conflicts, broad-scope resourcing, or convening a Working Group.
 3. **Governing Board.** Policy and legal matters: antitrust, and government or critical-infrastructure coordination.
 
@@ -284,8 +284,8 @@ Exceptions are handled case-by-case. Each is time-bounded, justified, approved b
 
 | Body | Authority |
 |---|---|
-| **SIRT case coordinator** | Evaluates the Three-Gate Test and prerequisites; runs the exclusion check; approves read-ins; assigns tiers; grants and revokes access; maintains the case read-in log; Level-1 escalation; coordinates breach response. In a declared Crit-Sit, keeps the gate, prerequisite and exclusion-check evaluation and technical coordination; the other authorities in this row pass to the Incident Commander. |
-| **Incident Commander** (declared Crit-Sit only) | Akrites staff brought in by the SIRT Director at declaration; never the case coordinator. Takes responsibility for handling the case: approves read-ins; assigns tiers; grants and revokes access; Level-1 escalation; coordinates breach response; is accountable for the case read-in log, kept by the Scribe ([Crit-Sit Playbook §2](../playbooks/crit-sit-playbook.md#2-roles)). |
+| **Akrites Case Coordinator** | Evaluates the Three-Gate Test and prerequisites; runs the exclusion check; approves read-ins; assigns tiers; grants and revokes access; maintains the case read-in log; Level-1 escalation; coordinates breach response. In a declared Crit-Sit, keeps the gate, prerequisite and exclusion-check evaluation and technical coordination; the other authorities in this row pass to the Incident Commander. |
+| **Incident Commander** (declared Crit-Sit only) | Akrites staff brought in by the SIRT Director at declaration; never the Akrites Case Coordinator. Takes responsibility for handling the case: approves read-ins; assigns tiers; grants and revokes access; Level-1 escalation; coordinates breach response; is accountable for the case read-in log, kept by the Scribe ([Crit-Sit Playbook §2](../playbooks/crit-sit-playbook.md#2-roles)). |
 | **SIRT Director** | Level-2 escalation: cross-cutting severity and vertical decisions; broad-scope resourcing; convening a Working Group; approving Maintainer-of-Last-Resort engagements ([MoLR Policy §5.2](molr-policy.md#52-approval-authority--recusal)). |
 | **Finder & maintainer** | Consulted on the read-in list, embargo, and PD. The maintainer sets the final fix and PD date. |
 | **Working Group** | Nominates SMEs; requests escalation for its domain or vertical. |

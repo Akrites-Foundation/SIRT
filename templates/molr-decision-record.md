@@ -18,7 +18,7 @@ Steps follow docs/procedures/molr-procedure.md. Tick boxes as you go; link evide
 - **Affected versions:**
 - **Route:** <!-- Unresponsive (past the abandonment floor) | End-of-life refusal -->
 - **Advisory / CVE:** <!-- links -->
-- **Case coordinator:** @
+- **Akrites Case Coordinator:** @
 
 ## Step 0 — Entry check
 

@@ -80,9 +80,9 @@ Titles follow `<Subject> <Type>`, and filenames follow `<subject>-<type>.md` in 
 | Document | Type | Approver | Status |
 | --- | --- | --- | --- |
 | [CVD Policy](policies/cvd-policy.md) | Policy | Governing Board | Board-reviewed — v1.0, 2026-10-20 (later edits reported to the Board) |
-| [Read-In Policy](policies/read-in-policy.md) | Policy | Governing Board | Draft — for Governing Board review |
+| [Read-In Policy](policies/read-in-policy.md) | Policy | Governing Board | Board-reviewed — v1.0, 2026-12-04 (later edits reported to the Board) |
 | [Read-In Procedure](procedures/read-in-procedure.md) | Procedure | SIRT Director | Draft — for Akrites SIRT review |
-| [Maintainer of Last Resort (MoLR) Policy](policies/molr-policy.md) | Policy | Governing Board | Draft — for Governing Board review |
+| [Maintainer of Last Resort (MoLR) Policy](policies/molr-policy.md) | Policy | Governing Board | Board-reviewed — v1.5, 2026-12-04 (later edits reported to the Board) |
 | [MoLR Procedure](procedures/molr-procedure.md) | Procedure | SIRT Director | Draft — for Akrites SIRT review |
 | [Security Policy](../SECURITY.md) | Policy | SIRT Director | Draft — for Akrites SIRT review |
 | [Attribution and AI-Use Disclosure Policy](policies/attribution-and-ai-use-disclosure-policy.md) | Policy | SIRT Director | Draft — for Akrites SIRT review |

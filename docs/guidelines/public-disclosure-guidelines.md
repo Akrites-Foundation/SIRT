@@ -114,7 +114,7 @@ This is the planned, intentional crossing of the public boundary on the Coordina
 
 ### 4.1 Preconditions (all should be true before CRD)
 
-- **Identifier assigned.** Nothing is published without a CVE (or equivalent) identifier.
+- **Identifier assigned.** The advisory carries a CVE (or equivalent) identifier, reserved by the Akrites SIRT as CNA or by the authoritative CNA (CVD Policy §2 and §10). A fix is never held waiting for an ID ([Embargo Handling Guidelines](embargo-handling-guidelines.md) §6). Hardening findings get no CVE (CVD Policy §8) and are not published as advisories.
 - **Fix or mitigation available.** A fixed version, fixed commit, and/or deployable
   workaround/mitigation exists. If the full fix isn't ready in time, mitigations are shared rather
   than slipping silently.

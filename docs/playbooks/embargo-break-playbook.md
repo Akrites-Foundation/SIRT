@@ -61,7 +61,7 @@ CRD but increase monitoring and readiness.
    comms.
 2. **Internal flash** to the case team — use Play 6, Step 1. Assign a decision owner and a deadline.
 3. **Assess & classify** per §4–5. Snapshot the evidence.
-4. **Decide: accelerate or hold.** Decision owner is the SIRT case coordinator; escalate to the SIRT Director, who makes the
+4. **Decide: accelerate or hold.** Decision owner is the Akrites Case Coordinator; escalate to the SIRT Director, who makes the
    final decision, for high-impact/critical-infra timing calls or disputes (CVD Policy §15). Inform the Governing Board of any policy deviation.
 5. **Notify affected parties** — maintainer and coordinators (Play 6, Step 2), and read-in finders
    (Play 3). Balanced coordinator notice; **no single-government pre-disclosure.**
@@ -110,5 +110,5 @@ flowchart TD
 
 Decided by the SIRT Director under the document approval rules (decision D2):
 
-- **Break matrix and decision authority** (§4–§7): the SIRT case coordinator decides accelerate or hold; the SIRT Director makes the final decision; the Governing Board is informed of policy deviations.
+- **Break matrix and decision authority** (§4–§7): the Akrites Case Coordinator decides accelerate or hold; the SIRT Director makes the final decision; the Governing Board is informed of policy deviations.
 - **Mandatory notification:** anyone who discovers or suspects a break must notify the SIRT immediately (§2).
