@@ -5,7 +5,7 @@
 **Approver:** SIRT Director
 **Status:** Draft — for Akrites SIRT review
 **Formerly titled:** Working Group Governance and Operations Guide (Part II)
-**Applies to:** Working Group Chairs, Co-Chairs, and Read-In Members
+**Applies to:** Akrites Case Coordinators who chair a Working Group, Co-Chairs, and Read-In Members
 **Implements:** [Working Group Governance Policy](../policies/wg-governance-policy.md). Where they conflict, the policy governs.
 
 ---
@@ -40,10 +40,10 @@ The SIRT provisions one private **GitHub repository** for each new WG. WG discus
 1. **Submit Notification**: Email **`SIRT@Akrites.dev`** with the subject `New-Akrites-WG` containing:
    * WG Name, the DRAFT charter, and Scope.
    * The case, incident, or need the WG addresses, and its end condition.
-   * Initial Chair and Co-Chair names and contact details.
+   * The Chair (the Akrites Case Coordinator) and any Co-Chair, with contact details.
    * Member invitation list and specific engineering resource needs (e.g., protocol developers, test engineers).
 3. **Announce Internally**: Post an announcement in `#all-akrites` calling for qualified member participation.
-4. **Designate Leadership**: The SIRT Director or the Technical PgM Director designates the Chair, and a Co-Chair where the [Governance Policy](../policies/wg-governance-policy.md) §3.3 requires one.
+4. **Leadership**: The Akrites Case Coordinator for the case chairs the WG. A Co-Chair is optional, and is a Member engineer with expertise in the matter ([Governance Policy](../policies/wg-governance-policy.md) §3.3).
 5. **Agree on Cadence**: Establish working norms (e.g., async repository tracking plus short weekly syncs) and assign functional roles (analysis, patching, testing).
 6. **Verify Access**: Ensure all members complete hardware-key 2FA setup.
 
