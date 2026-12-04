@@ -48,7 +48,7 @@ Everyone onboarded to Akrites is invited to the Akrites Slack workspace and `#al
 | `#sirt-disclosures` | PSIRT leads and alternates; Akrites staff who work with them | At onboarding |
 | `#sirt-ops-eng` | Read-In member engineers; Akrites SIRT staff | After read-in, through the [Read-In Policy](../policies/read-in-policy.md) — never at onboarding |
 
-**Case channels are separate.** Each is created for a single case, and access is granted only through the Read-In Policy. Never post case information in `#all-akrites`.
+**Cases are not discussed in Slack.** Every case is handled in its private GitHub issue (in TAP once it is live), and access is granted only through the Read-In Policy. Never post case information in `#all-akrites`.
 
 ## 3. GitHub access
 
@@ -128,7 +128,7 @@ Work through every step that applies to the person's groups (§1).
 - [ ] **LFX committees** — add them to the LFX committee for each of their groups (for example, the Governing Board or PSIRT Leads).
 - [ ] **LFX mailing lists** — subscribe them to each group's mailing list in LFX: **extended-sirt** for member engineers (board members and alternates only on request), and the group's own list for board and PSIRT Leads.
 - [ ] **LFX meetings** — add them to each group's meeting series in LFX so they receive the invitations (board meetings, PSIRT Leads meetings).
-- [ ] **Slack** — invite them to the Akrites Slack workspace and `#all-akrites` (accepting is up to them). For PSIRT leads, also add `#psirt-leads` and `#sirt-disclosures`. **Do not** add anyone to `#sirt-ops-eng` or a case channel at onboarding; that happens only through read-in.
+- [ ] **Slack** — invite them to the Akrites Slack workspace and `#all-akrites` (accepting is up to them). For PSIRT leads, also add `#psirt-leads` and `#sirt-disclosures`. **Do not** add anyone to `#sirt-ops-eng` or a case issue at onboarding; that happens only through read-in.
 - [ ] **GitHub** — for member engineers and PSIRT leads, add their GitHub ID to the [Akrites-Foundation GitHub organization](https://github.com/Akrites-Foundation). **Do not** add anyone to a case repository; that happens only through read-in.
 - [ ] **Welcome** — send the welcome email ([Communications Playbook](../playbooks/communications-playbook.md) Play 21).
 - [ ] **Record** — note the date and the groups, channels, and repo access added on the roster entry.

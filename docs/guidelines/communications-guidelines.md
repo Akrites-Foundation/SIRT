@@ -18,7 +18,7 @@
 | Audience | Who | Default posture | Primary channels |
 | --- | --- | --- | --- |
 | **Members** | Akrites member orgs, WG participants | Trusted, need-to-know; least privilege | Member Slack, member mailing list, dashboard/API |
-| **External security SMEs** | Read-in experts not on staff | Time-boxed, scoped to the case; spun down after | Case channel, case repo |
+| **External security SMEs** | Read-in experts not on staff | Time-boxed, scoped to the case; spun down after | Case issue in the private repository (GitHub; TAP once it is live) |
 | **Upstream maintainers / developers** | Project owners receiving a report | Humble, human-to-human, "maintainer keeps authority" | PVR, security.txt contact, direct email (signed) |
 | **Coordinators / Clearinghouses / Strategic Partners** | CISA, ENISA, FIRST, national CERTs, vendor SIRTs, IT-ISACs | Peer coordinator; balanced, no single-government favoritism | Established coordinator channels, partner API, signed email |
 | **General public** | Downstream consumers, press, ecosystem | Clear, accurate, machine-readable, no exploitation aid | Akrites website, GHSA/OSV, VEX feed, SIREN |
@@ -97,12 +97,12 @@ Impersonation is a real risk; make Akrites easy to verify and hard to spoof.
 
 | Content type | Channel | Typical TLP |
 | --- | --- | --- |
-| New case intake / triage | Case repo (private GH), case channel | RED |
+| New case intake / triage | Case issue in the private repo (GitHub; TAP once it is live) | RED |
 | Remediation / patch work | Private case repo, analyst workbench | AMBER+STRICT |
 | Member awareness (no specifics) | Member mailing list / member Slack | AMBER |
-| Read-in SME coordination | Case channel (time-boxed) | RED / AMBER+STRICT |
+| Read-in SME coordination | Case issue in the private repo, time-boxed | RED / AMBER+STRICT |
 | Strategic Partner & Coordinator Engagement | Partner API / dedicated signed email | TLP:AMBER (≤ 24 h before PD, Tier 3.5) |
-| Upstream engagement | PVR / signed email / security.txt contact | AMBER+STRICT (Tier 1.5) |
+| Upstream engagement | PVR / signed email / security.txt contact | AMBER+STRICT for the first message; AMBER once the maintainer joins (Tier 1.5) |
 | Public advisory | Website, GHSA, OSV→CVE/EUVD, VEX feed, SIREN | CLEAR |
 
 **Hard rules:** no files or exploit code on Slack; no WG TLP:RED work conducted in general Slack;

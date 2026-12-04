@@ -112,10 +112,11 @@ flowchart TD
 | Target | Measured Objective |
 | --- | --- |
 | **1 business day** | The Akrites Case Coordinator reviews the queue and responds to assigned tasks. |
-| **2 days** | The Akrites SIRT Director runs the import and the initial scaffolding of the case. |
+| **2 days** | The Akrites SIRT Director runs the import and the initial scaffolding of the case. For Low and Medium this counts inside the 7 days below. |
 | **2 business days** | The Akrites Case Coordinator acknowledges each new report to the reporting engineer (Template 1). The assigned Member engineer accepts the case, or says they cannot take it. |
-| **7 days** | Review: the Member engineer's assessment and the Akrites Case Coordinator's review are done, and the Akrites SIRT has confirmed the report is ready (everything in the [definition of done](#definition-of-done-for-an-assessment)). |
-| **7 days after that** | The Akrites SIRT finalizes the report and patch and contacts upstream, first contact included. If upstream does not acknowledge, follow the [MoLR Procedure ladder](molr-procedure.md#contact-and-escalation-ladder) and log every attempt in the [contact attempt log](../../templates/contact-attempt-log.md). |
+| **7 days** | High and Critical: review. The Member engineer's assessment and the Akrites Case Coordinator's review are done, and the Akrites SIRT has confirmed the report is ready (everything in the [definition of done](#definition-of-done-for-an-assessment)). |
+| **7 days after that** | High and Critical: the Akrites SIRT finalizes the report and patch and contacts upstream, first contact included. If upstream does not acknowledge, follow the [MoLR Procedure ladder](molr-procedure.md#contact-and-escalation-ladder) and log every attempt in the [contact attempt log](../../templates/contact-attempt-log.md). |
+| **7 days from T0** | Low and Medium: review, report and patch are finished and upstream is contacted (CVD Policy §8; internal target 2 business days). |
 
 The severity timelines in the lifecycle section set the time to Public Disclosure. These internal SLOs sit inside the public commitments in the CVD Policy §5 (acknowledge within 2 business days; initial assessment within 10). The severity label from the assessment sets the case's target time to Public Disclosure (CVD Policy §8).
 

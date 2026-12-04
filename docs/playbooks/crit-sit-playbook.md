@@ -77,7 +77,7 @@ The phases map to the nine-phase CVD lifecycle used in the Case Handling Procedu
 1. **Intake & dedupe.** Take in the finding (from a member, scanner, or external Finder) and merge duplicate reports into one canonical case ID (Case Handling Procedure step 2).
 2. **Declare the Crit-Sit.** The SIRT Director records the declaration in the case record — case ID, trigger, time (UTC), and the Incident Commander the Director has brought in. Case material is **TLP:RED** at this stage (CVD Policy §8).
 3. **Enforce read-in.**
-   1. Restrict the case channel, bridge, and private advisory workspace to people on the case's read-in list. Being in the same company, WG, or Slack workspace is not being read in.
+   1. Restrict the case issue and private repository, the bridge, and the private advisory workspace to people on the case's read-in list. Being in the same company, WG, or Slack workspace is not being read in.
    2. Every participant accepts the [Case Read-In Notice](../../templates/case-read-in-notice-template.md) before access is enabled, and the Scribe records it in the case read-in log.
 4. **Mobilize core roles** (§2) and send the **Crit-Sit declaration** (Template A) to everyone already read in.
 

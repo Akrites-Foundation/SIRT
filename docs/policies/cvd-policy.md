@@ -2,7 +2,7 @@
 
 **Type:** Policy
 **Approver:** Governing Board
-**Version:** 1.9
+**Version:** 1.10
 **Status:** Board-reviewed — v1.0, 2026-10-20 (later edits reported to the Board)
 **Owner:** Akrites SIRT (Security Incident Response Team)
 **Primary contact:** SIRT@Akrites.dev
@@ -389,7 +389,7 @@ has already set.
 
 At PD, the Akrites SIRT publishes the advisory (for GitHub projects, by
 publishing the Security Advisory), releases the patched version(s), and
-references the CVE ID(s). The SIRT case coordinator is accountable for
+references the CVE ID(s). The Akrites Case Coordinator is accountable for
 executing publication. High-impact issues are also announced to the relevant
 community and security-announce channels. Where it does not aid attackers,
 exploit detail may be briefly withheld to give Consumers time to update. Finders are credited by default under the name or handle they reported with, unless they request otherwise. At intake (and again before PD) a Finder may choose: (a) **named** — individual and, if they wish, organization; (b) **clearinghouse** — the reporting organization only; or (c) **anonymous** — no Finder credit, with the Akrites SIRT credited as coordinator. If the SIRT cannot confirm the choice before PD, it uses the name or handle as submitted and never names an organization without consent. The wording of each option is in the [Attribution and AI-Use Disclosure Policy](attribution-and-ai-use-disclosure-policy.md).
@@ -469,11 +469,13 @@ triage outcome (for example, a report assessed as "not a vulnerability"), or a
 maintainer may object to a proposed Public Disclosure date. The SIRT commits to a
 documented, good-faith path:
 
-1. **Raise it with the case coordinator.** Reply on the case channel explaining
-   the disagreement and the outcome you're seeking. The coordinator re-examines
-   the decision, shares the reasoning, and corrects it where warranted.
+1. **Raise it with the Akrites Case Coordinator.** Reply within the case repo
+   (or, if you do not have access, to the contact you were given when you
+   reported) explaining the disagreement and the outcome you're seeking. The
+   Akrites Case Coordinator re-examines the decision, shares the reasoning, and
+   corrects it where warranted.
 2. **Request an independent review.** If that does not resolve it, either party
-   may request a formal review by a SIRT case coordinator not involved in
+   may request a formal review by an Akrites Case Coordinator not involved in
    the original decision.
 3. **Escalate to the SIRT Director, then the Governing Board.** Unresolved technical
    or process disputes — contested severity, disclosure timing, or a decision not
@@ -518,6 +520,7 @@ SIRT@Akrites.dev.
 | 1.7     | 2026-11-23 | §5: the commitment "Communicate continuously" now reads "Consistent and reliable communication", since continuous communication cannot be promised (issue #105). To be reported to the Governing Board. |
 | 1.8     | 2026-11-23 | §8: where a case's agreed Public Disclosure date is more than 30 days after receipt, the SIRT designates the TLP restriction period to run until that date, as Charter §1(e)(ii) allows. This closes a gap between the Charter's 30-day default and the §8 disclosure targets. To be reported to the Governing Board. |
 | 1.9     | 2026-12-01 | Disclosure timelines replaced to match the SIRT Director's new timelines: 30-day upstream embargo (was 15 business days); total time to Public Disclosure under 37 / 44 / 51 days for Low-Medium / High / Critical (was ≤ 17 / 21 / 24 business days); calendar days for public targets. Low/Medium has no SIRT gate or human patch review; High and Critical add a 7 / 14-day Member fix phase before a hand-off of up to 7 days. TLP stages: AMBER+STRICT through fix development and hand-off, AMBER once the upstream maintainer acknowledges and joins the case; PSIRT leads of impacted Members sit in Tier 1. SIRT designates the TLP restriction period on every case (Charter §1(e)(ii)). A declared Crit-Sit suspends every deadline. To be reported to the Governing Board. |
+| 1.10    | 2026-12-04 | §15 (Disputes): step 1 now says to reply within the case repo instead of "on the case channel", and the case coordinator is named the Akrites Case Coordinator (also in §15 step 2 and the CVE section). No change to the dispute path. To be reported to the Governing Board. |
 
 ## 17. References
 
