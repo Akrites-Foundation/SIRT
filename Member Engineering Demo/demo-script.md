@@ -1,38 +1,62 @@
-# Demo script and transcript: DEMO-0001 (issue #283)
+# Demo script and transcript: DEMO-0001 (issue #284)
 
-Recording: `Member-Engineer-Demo-DEMO-0001.mp4`, 4:41. Two synthetic voices play the Case Coordinator and the Member Engineer
+Recording: `Member-Engineer-Demo-DEMO-0001.mp4`, 4:53. Two synthetic voices play the Case Coordinator and the Member Engineer
 and hand the case back and forth, following the comment order of a real example case. Red circles on the screen mark what
-is being discussed. The issue scenes are a rendering of the real content of
-[#283](https://github.com/Akrites-Foundation/SIRT/issues/283) laid out like a GitHub issue page; they are not a live capture of github.com.
+is being discussed. The issue scenes are a rendering of the real content of [#284](https://github.com/Akrites-Foundation/SIRT/issues/284) laid out like a GitHub issue page;
+they are not a live capture of github.com.
 
 Pronunciation note: "Akrites" is said **uh-KREE-teez**.
 
+## What the engineer receives (not starting from scratch)
+
+When a Member engineer is assigned, the automated triage has already produced three things:
+
+1. a **proposed severity scoring**,
+2. a **proposed patch**,
+3. a **proposed vulnerability report** (sections 1 to 3 drafted).
+
+The engineer verifies and completes each one. When the review is done, **tag your Case Coordinator in your comment**; no separate message is needed to hand it over.
+**Slack** is open for questions and for getting in touch with the SIRT Coordinators, and for anything that needs attention or additional engineering eyes.
+
+## Label flow in the demo
+
+| Moment | Label change |
+| --- | --- |
+| Report arrives | `action: need-triage` |
+| Coordinator assigns the case to the Member engineer | `action: need-triage` replaced by `action: need-SME-review` |
+| Engineer finds the proposed patch (PR #1) incomplete and sends it back | `action: need-SME-review` replaced by `action: need-more-artifacts` |
+| Coordinator proposes the replacement patch (PR #2) | `action: need-more-artifacts` replaced by `action: need-SME-review` |
+| Engineer verifies PR #2 is complete and proposes it | `action: need-SME-review` replaced by `action: ready-for-submission` |
+| Coordinator agrees | `severity: high` added |
+| Sent upstream | `action: ready-for-submission` replaced by `submitted: not-acknowledged-yet` |
+| Maintainer joins | `submitted: not-acknowledged-yet` replaced by `submitted: accepted-upstream` |
+
 ## Scenes
 
-| # | Starts | Scene and procedure step | Comment on #283 | Agenda item |
+| # | Starts | Scene and procedure step | Comment on #284 | Agenda item |
 | --- | --- | --- | --- | --- |
 | 1 | 0:00 | Introduction | - | Vulnerability case handling |
-| 2 | 0:17 | C1 Pick up the report | [issue body](https://github.com/Akrites-Foundation/SIRT/issues/283) | Vulnerability case handling |
-| 3 | 0:33 | Automated first triage | [comment](https://github.com/Akrites-Foundation/SIRT/issues/283#issuecomment-7444312222) | Vulnerability case handling |
-| 4 | 0:47 | C2, C3 Prioritize and assign | [comment](https://github.com/Akrites-Foundation/SIRT/issues/283#issuecomment-7444339788) | Vulnerability case handling |
-| 5 | 1:00 | E1 to E3 Accept, interests, completeness, duplicates | [comment](https://github.com/Akrites-Foundation/SIRT/issues/283#issuecomment-7444342771) | Vulnerability case handling |
-| 6 | 1:17 | Work Package A, severity verification | [comment](https://github.com/Akrites-Foundation/SIRT/issues/283#issuecomment-7444348264) | Vulnerability case handling |
-| 7 | 1:38 | Work Packages B and C, patch and report review | [same comment](https://github.com/Akrites-Foundation/SIRT/issues/283#issuecomment-7444348264) | Vulnerability case handling |
-| 8 | 2:02 | Coordinator re-review, one discrepancy to re-test | [comment](https://github.com/Akrites-Foundation/SIRT/issues/283#issuecomment-7444349235) | Vulnerability case handling |
-| 9 | 2:23 | Member re-test: exact tree, literal inputs, per-finding verdicts | [comment](https://github.com/Akrites-Foundation/SIRT/issues/283#issuecomment-7444352635) | Vulnerability case handling |
-| 10 | 2:42 | C4 Review against the definition of done | [comment](https://github.com/Akrites-Foundation/SIRT/issues/283#issuecomment-7444355422) | Vulnerability case handling |
-| 11 | 3:04 | A4 Send upstream | [comment](https://github.com/Akrites-Foundation/SIRT/issues/283#issuecomment-7444358442) | Expectations for working cases |
-| 12 | 3:21 | A5 Upstream accepts | [comment](https://github.com/Akrites-Foundation/SIRT/issues/283#issuecomment-7444361983) | Expectations for working cases |
-| 13 | 3:36 | What a Member engineer owes the case | - | Expectations for working cases |
-| 14 | 3:53 | What the Case Coordinator owes the case | - | Expectations for working cases |
-| 15 | 4:03 | Onboarding questions | - | Onboarding questions |
-| 16 | 4:10 | Onboarding answers | - | Onboarding questions |
-| 17 | 4:29 | Wrap-up | - | Onboarding questions |
+| 2 | 0:17 | C1 Pick up the report | [issue body](https://github.com/Akrites-Foundation/SIRT/issues/284) | Vulnerability case handling |
+| 3 | 0:33 | Automated first triage: proposed severity score, proposed patch (PR #1), proposed report | [comment](https://github.com/Akrites-Foundation/SIRT/issues/284#issuecomment-7444681485) | Vulnerability case handling |
+| 4 | 0:48 | C2, C3 Prioritize, assign, hand over (not from scratch); `need-triage` replaced by `need-SME-review` | [comment](https://github.com/Akrites-Foundation/SIRT/issues/284#issuecomment-7444683423) | Vulnerability case handling |
+| 5 | 1:06 | E1 to E3 Accept, interests, completeness, duplicates | [comment](https://github.com/Akrites-Foundation/SIRT/issues/284#issuecomment-7444687275) | Vulnerability case handling |
+| 6 | 1:21 | Work Package A, severity verification | [comment](https://github.com/Akrites-Foundation/SIRT/issues/284#issuecomment-7444691298) | Vulnerability case handling |
+| 7 | 1:42 | Work Packages B and C: PR #1 is incomplete, sent back as `need-more-artifacts` | [same comment](https://github.com/Akrites-Foundation/SIRT/issues/284#issuecomment-7444691298) | Vulnerability case handling |
+| 8 | 2:07 | Coordinator proposes replacement PR #2; one discrepancy to re-test; back to `need-SME-review` | [comment](https://github.com/Akrites-Foundation/SIRT/issues/284#issuecomment-7444695607) | Vulnerability case handling |
+| 9 | 2:28 | Member re-test, PR #2 verified complete, proposes `ready-for-submission`, tags the Coordinator | [comment](https://github.com/Akrites-Foundation/SIRT/issues/284#issuecomment-7444699827) | Vulnerability case handling |
+| 10 | 2:49 | C4 Review against the definition of done; applies `severity: high` | [comment](https://github.com/Akrites-Foundation/SIRT/issues/284#issuecomment-7444703231) | Vulnerability case handling |
+| 11 | 3:11 | A4 Send upstream | [comment](https://github.com/Akrites-Foundation/SIRT/issues/284#issuecomment-7444706887) | Expectations for working cases |
+| 12 | 3:29 | A5 Upstream accepts | [comment](https://github.com/Akrites-Foundation/SIRT/issues/284#issuecomment-7444710519) | Expectations for working cases |
+| 13 | 3:43 | What a Member engineer owes the case | - | Expectations for working cases |
+| 14 | 4:01 | What the Case Coordinator owes the case | - | Expectations for working cases |
+| 15 | 4:11 | Onboarding questions | - | Onboarding questions |
+| 16 | 4:18 | Onboarding answers | - | Onboarding questions |
+| 17 | 4:42 | Wrap-up | - | Onboarding questions |
 
 ## What to copy: the Member engineer's comments
 
-- **Work packages** (scenes 6 and 7): each package answered point by point, with evidence, exact versions and files.
-- **Re-test** (scene 9): when a claim is disputed, paste **the exact tree**, **the exact literal inputs**, and a **verdict per finding** (F-1, F-2 ...). Withdraw a claim that does not reproduce, and say so plainly.
+- **Work packages** (scenes 6 and 7): each package answered point by point, with evidence, exact versions and files. When the patch is incomplete, say so, show what you tested, and send it back with `action: need-more-artifacts`.
+- **Re-test** (scene 9): paste **the exact tree**, **the exact literal inputs**, and a **verdict per finding** (F-1, F-2 ...). Withdraw a claim that does not reproduce, say plainly whether the new patch is complete, then tag your Case Coordinator.
 - Document everything in **comments on the issue**.
 
 ## Transcript
@@ -41,21 +65,21 @@ Pronunciation note: "Akrites" is said **uh-KREE-teez**.
 
 **Case Coordinator:** I am the Case Coordinator. This is the demo issue. A report lands in the queue labeled action need triage, with a receipt, the finder's write up, and seven sections. I check the queue every business day, and acknowledge the reporter within two business days.
 
-**Case Coordinator:** The automated triage has already run. It calls the finding confirmed plausible, from static analysis only, and its draft patch was never compiled. That is a starting point, not a verdict. A person must verify it.
+**Case Coordinator:** The automated triage has already run. It calls the finding confirmed plausible, from static analysis only, and proposes a draft patch that was never compiled. That is a starting point, not a verdict. A person must verify it.
 
-**Case Coordinator:** I prioritize by source, then severity and age. Exploitation in the wild would go first. I assign a Member engineer, say what I expect and by when, and remove the need triage label. Over to you.
+**Case Coordinator:** I prioritize by source, then severity and age. I assign a Member engineer, and you are not starting from scratch: you get a proposed severity score, a proposed patch, and a proposed report. Verify them. I replace the need triage label with need SME review. Over to you.
 
-**Member Engineer:** Thanks. I accept within two business days. I checked my interests: none. The report is complete, and my duplicate search covered the private repos and the upstream advisories, with the exact search terms I used. I document all of it in a comment on the issue.
+**Member Engineer:** Thanks. I accept within two business days, and I verify what I was handed. I checked my interests: none. The report is complete, and my duplicate search covered the private repos and the upstream advisories. I document it all in a comment.
 
 **Member Engineer:** Now my work packages. In A, severity verification, I confirm reachability, reproduce the issue statically and live, and say exactly what I ran. I keep the reporter's CVSS estimate, record the CWE, and split the affected versions into confirmed by running, and inferred from code.
 
-**Member Engineer:** In B, patch review, the proposed fix is incomplete because it misses a second file. I applied both fixes, and the proof of concept stopped working, with a negative control. In C, report review, the version range and mitigation text must change before this goes upstream. My verdict, threat model check and SSVC outcome are in the assessment note. Handing it back to you.
+**Member Engineer:** In B, patch review, the proposed fix is incomplete because it misses a second file. I tested a two file fix and the exploit stopped, with a negative control. So I send it back to the coordinator as need more artifacts, because we need a complete patch. In C, report review, the version range and mitigation text must change. My verdict, threat model check and SSVC outcome are in the assessment note.
 
-**Case Coordinator:** Before I approve, I re-review. Your patch review says the first fix is incomplete, so I drafted a replacement with one shared resolver. It passes every acceptance test, with a negative control. But reviewers could not reproduce one claim: a single link plus one extra dot dot. Please re-test it, and paste the exact tree and literal strings you used.
+**Case Coordinator:** You sent the patch back, so I re-reviewed and drafted a replacement with one shared resolver. It passes every acceptance test, with a negative control. But reviewers could not reproduce one claim: a single link plus one extra dot dot. Please re-test, and paste the exact tree and literal strings you used. The label goes back to need SME review.
 
-**Member Engineer:** Here are my re-test results, with the exact tree and literal inputs. The full chain from the report is fixed. The plain out of bounds link is fixed too. The single link claim does not reproduce, so I withdraw it. And the cache finding is not addressed by the replacement, so it needs routing.
+**Member Engineer:** Here are my re-test results, with the exact tree and literal inputs. The full chain from the report is fixed. The plain out of bounds link is fixed too. The single link claim does not reproduce, so I withdraw it. The replacement is a complete patch, so I propose ready for submission, and tag my coordinator in this comment.
 
-**Case Coordinator:** That closes the discrepancy. I review against the definition of done: every point answered, with evidence, and one claim corrected. I agree, so I apply severity high and ready for submission. The cache finding becomes a follow-up. If we had disagreed, we would each write our view and escalate to the SIRT Director. From here, I own the case until public disclosure.
+**Case Coordinator:** That closes the discrepancy. I review against the definition of done: every point answered, with evidence, and one claim corrected. I agree, so I confirm ready for submission and apply severity high. The cache finding becomes a follow-up. If we had disagreed, we would each write our view and escalate to the SIRT Director. From here, I own the case until public disclosure.
 
 **Case Coordinator:** I update the report from work package C, then send it upstream as TLP amber plus strict, with the patch. I tell the finder the date and log the attempt. The label becomes submitted, not acknowledged yet. If upstream stays silent, I re-send at three days and escalate at seven.
 
@@ -67,6 +91,6 @@ Pronunciation note: "Akrites" is said **uh-KREE-teez**.
 
 **Member Engineer:** I have onboarding questions. How do I get access? Which tools do I use? And who do I ask for what?
 
-**Case Coordinator:** Access first: you must be read in. If you are not, stop and tell me. Tools: the private GitHub repositories, labels, issue comments, and the report templates. For the queue and assignments, ask me. Tag the SIRT team for reviews. Take disagreements or slipping dates to the SIRT Director. No question is too small.
+**Case Coordinator:** Access first: you must be read in. If you are not, stop and tell me. Tools: the private GitHub repositories, labels, issue comments, and the report templates. When your review is done, tag your coordinator in a comment. The Slack channel is open for questions, for reaching the coordinators, and when something needs attention or more engineering eyes. Disagreements or slipping dates go to the SIRT Director. No question is too small.
 
 **Case Coordinator:** That is the full path from intake to accepted upstream. The demo issue and this recording live in the Member Engineering Demo folder, next to the process documentation. Thank you.
