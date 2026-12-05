@@ -1,6 +1,7 @@
 # Member Engineering Demo
 
-Training material for Member Engineers and PSIRT Leads. It walks one **fictional** case through the
+Training material for Member Engineers and PSIRT Leads. A Case Coordinator and a Member Engineer work one **fictional**
+case together, following the
 [GitHub Fallback Case Handling Procedure](../docs/procedures/github-fallback-case-handling-procedure.md),
 step by step, from intake to `submitted: accepted-upstream`.
 
@@ -10,9 +11,9 @@ step by step, from intake to `submitted: accepted-upstream`.
 
 | Agenda item | Where it appears in the recording |
 | --- | --- |
-| **Vulnerability case handling:** how we triage, assess and prioritize cases, and what good looks like at each step | Scenes 2 to 9: Coordinator pick-up (C1 to C3), Member engineer assessment (E1 to E10, including the work package write-up), Coordinator review (C4) |
-| **Expectations for working cases:** what is expected of you from start to finish | Scenes 10 and 11: ground rules, service levels, hand-off to upstream, acceptance, closing checklist |
-| **Onboarding questions:** access, tooling, processes, and who to ask for what | Scenes 12 and 13: access, tooling, who to ask, and where to bring questions |
+| **Vulnerability case handling:** how we triage, assess and prioritize cases, and what good looks like at each step | Scenes 2 to 8: Coordinator pick-up (C1 to C3), Member engineer assessment (E1 to E10, including the work package write-up), Coordinator review (C4) |
+| **Expectations for working cases:** what is expected of you from start to finish | Scenes 9 to 12: hand-off to upstream and acceptance, then what a Member engineer and the Case Coordinator each owe the case |
+| **Onboarding questions:** access, tooling, processes, and who to ask for what | Scenes 13 to 15: the questions, the answers, and where to ask |
 
 ## The example to copy: the work package comment
 
@@ -31,8 +32,8 @@ The procedure's assessment note template sits inside the same comment, in a coll
 
 | File | What it is |
 | --- | --- |
-| `Member-Engineer-Demo-DEMO-0001.mp4` | The recorded, narrated walkthrough (under 5 minutes) |
-| `demo-script.md` | Scene-by-scene script mapped to the procedure steps and to the comments on the demo issue |
+| `Member-Engineer-Demo-DEMO-0001.mp4` | The recorded, narrated walkthrough (about 4 minutes), two voices: Case Coordinator and Member Engineer |
+| `demo-script.md` | Scene-by-scene script with timings, procedure steps, links to each comment, and the full dialogue transcript |
 | This README | Overview |
 
 ## The demo issue
@@ -43,7 +44,8 @@ triage through work packages and review to upstream acceptance). It ends at `sub
 as the procedure requires until the closing checklist is complete.
 
 > **Everything in DEMO-0001 is fictional.** The project (`widgetlib`), versions, receipt, hashes, finder and upstream
-> links do not exist. The recording's frames reproduce the real activity on issue #282; they are not a live screen capture.
+> links do not exist. In the recording, the issue scenes show the real content of #282 laid out like a GitHub issue page;
+> it is a rendering, not a live capture of github.com.
 >
 > **Real cases are never filed in this repository.** Real vulnerability issues live only in the private triage
 > repositories (TLP:RED at intake). This public repo holds the demo because it contains no real vulnerability.
