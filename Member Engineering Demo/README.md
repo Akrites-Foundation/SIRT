@@ -9,43 +9,51 @@ step by step, from intake to `submitted: accepted-upstream`.
 
 | Agenda item | Where it appears in the recording |
 | --- | --- |
-| **Vulnerability case handling:** how we triage, assess and prioritize cases, and what good looks like at each step | Scenes 2 to 10: Coordinator pick-up (C1 to C3), Member engineer assessment (E1 to E10, including the work package write-up), Coordinator re-review, Member re-test, Coordinator approval (C4) |
+| **Vulnerability case handling:** how we triage, assess and prioritize cases, and what good looks like at each step | Scenes 2 to 10: Coordinator pick-up and hand-over (C1 to C3), Member engineer assessment (E1 to E10, including the work package write-up), the incomplete patch sent back, the replacement patch, the re-test, Coordinator approval (C4) |
 | **Expectations for working cases:** what is expected of you from start to finish | Scenes 11 to 14: hand-off to upstream and acceptance, then what a Member engineer and the Case Coordinator each owe the case |
 | **Onboarding questions:** access, tooling, processes, and who to ask for what | Scenes 15 to 17: the questions, the answers, and where to ask |
 
+## You are not starting from scratch
+
+When you are assigned a case, the automated triage has already produced a **proposed severity scoring**, a **proposed patch**
+and a **proposed vulnerability report**. Your job is to verify and complete each one. When your review is done, **tag your
+Case Coordinator in your comment**. Slack is open for questions and for getting in touch with the SIRT Coordinators, and for
+anything that needs attention or additional engineering eyes.
+
 ## The examples to copy
 
-The Member engineer's comments on [#283](https://github.com/Akrites-Foundation/SIRT/issues/283) are the model for what we
+The Member engineer's comments on [#284](https://github.com/Akrites-Foundation/SIRT/issues/284) are the model for what we
 expect you to provide. Everything is documented in **comments on the issue**.
 
-- **[Work packages](https://github.com/Akrites-Foundation/SIRT/issues/283#issuecomment-7444348264)**, answered point by point, with evidence:
+- **[Work packages](https://github.com/Akrites-Foundation/SIRT/issues/284#issuecomment-7444691298)**, answered point by point, with evidence:
   - **A, Severity verification:** reachability, vulnerability assessment (how it was reproduced), CVSS score, CWE,
     affected versions (confirmed by running versus inferred from code).
-  - **B, Patch review:** is the fix complete, does it build, are there regressions.
+  - **B, Patch review:** is the fix complete, does it build, are there regressions. If the patch is incomplete, say so, show
+    what you tested, and send it back with `action: need-more-artifacts`.
   - **C, Report review:** what must change in the upstream report before it is sent.
   - The procedure's assessment note template sits inside the same comment, in a collapsed block.
-- **[Re-test](https://github.com/Akrites-Foundation/SIRT/issues/283#issuecomment-7444352635)**, when the Coordinator disputes a claim:
-  **the exact tree**, **the exact literal inputs**, and a **verdict per finding** (F-1, F-2 ...). Withdraw what does not
-  reproduce, and route what is not addressed.
+- **[Re-test](https://github.com/Akrites-Foundation/SIRT/issues/284#issuecomment-7444699827)**, when the Coordinator proposes a replacement patch:
+  **the exact tree**, **the exact literal inputs**, a **verdict per finding** (F-1, F-2 ...), and whether the new patch is complete.
+  Withdraw what does not reproduce, and route what is not addressed.
 
 ## Contents of this folder
 
 | File | What it is |
 | --- | --- |
-| `Member-Engineer-Demo-DEMO-0001.mp4` | The recorded, narrated walkthrough (4:41), two voices: Case Coordinator and Member Engineer, with red circles on what is being discussed |
-| `demo-script.md` | Scene-by-scene script with timings, links to each comment, and the full dialogue transcript |
+| `Member-Engineer-Demo-DEMO-0001.mp4` | The recorded, narrated walkthrough (4:53), two voices: Case Coordinator and Member Engineer, with red circles on what is being discussed |
+| `demo-script.md` | Scene-by-scene script with timings, the label flow, links to each comment, and the full dialogue transcript |
 | This README | Overview |
 
 ## The demo issue
 
-**[Issue #283: DEMO-0001](https://github.com/Akrites-Foundation/SIRT/issues/283)** mirrors the structure of a real case
+**[Issue #284: DEMO-0001](https://github.com/Akrites-Foundation/SIRT/issues/284)** mirrors the structure of a real case
 (receipt table, untrusted-input banner, attachments table, report sections 1 to 7, and the comment trail from automated
-triage through work packages, re-review and re-test, to upstream acceptance). It ends at `submitted: accepted-upstream`
-and stays open, as the procedure requires until the closing checklist is complete.
-[#282](https://github.com/Akrites-Foundation/SIRT/issues/282) was an earlier draft without the re-review round and is closed as superseded.
+triage through work packages, an incomplete patch sent back, a replacement patch and re-test, to upstream acceptance).
+It ends at `submitted: accepted-upstream` and stays open, as the procedure requires until the closing checklist is complete.
+Issues #282 and #283 were earlier drafts and are closed as superseded.
 
 > **Everything in DEMO-0001 is fictional.** The project (`widgetlib`), versions, receipt, hashes, finder and upstream
-> links do not exist. In the recording, the issue scenes show the real content of #283 laid out like a GitHub issue page;
+> links do not exist. In the recording, the issue scenes show the real content of #284 laid out like a GitHub issue page;
 > it is a rendering, not a live capture of github.com.
 >
 > **Real cases are never filed in this repository.** Real vulnerability issues live only in the private triage
@@ -53,6 +61,6 @@ and stays open, as the procedure requires until the closing checklist is complet
 
 ## Labels used in the demo
 
-`DEMO`, `action: need-triage`, `action: ready-for-submission`, `severity: high`, `submitted: not-acknowledged-yet`,
-`submitted: accepted-upstream`. The full label set and workflow are in the
+`DEMO`, `action: need-triage`, `action: need-SME-review`, `action: need-more-artifacts`, `action: ready-for-submission`,
+`severity: high`, `submitted: not-acknowledged-yet`, `submitted: accepted-upstream`. The full label set and workflow are in the
 [procedure](../docs/procedures/github-fallback-case-handling-procedure.md#labels).
