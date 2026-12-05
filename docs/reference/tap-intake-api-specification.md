@@ -9,8 +9,9 @@
 Submit vulnerability reports to the Akrites pipeline and check their status.
 
 There is one submission endpoint plus two status endpoints, by receipt and by
-[`external_id`](#external-id). All return JSON; submissions accept JSON or
-`multipart/mixed`.
+[`external_id`](#external-id). The status endpoints are
+[deprecated](#get-v1submissionsreceipt) and will be removed in v0.2.13. All return JSON;
+submissions accept JSON or `multipart/mixed`.
 
 ---
 
@@ -32,17 +33,17 @@ verification.
 
 ---
 
-## Submission token
+## Organization API token
 
-Every `POST`, and every lookup by `external_id`, must carry a submission token issued by
-Akrites:
+Every `POST`, and every lookup by `external_id`, must carry an organization API token
+issued by Akrites:
 
 ```
-Authorization: Bearer <your-submission-token>
+Authorization: Bearer <your-organization-api-token>
 ```
 
 A `tap_v1_…` token expires at most a year after it was issued, and can be revoked
-sooner; if Akrites disables a member, all its tokens stop working. Any of these is
+sooner; if Akrites disables an organization, all its tokens stop working. Any of these is
 then refused like an unrecognized token; ask Akrites for a new one.
 
 ---
@@ -60,23 +61,30 @@ Command-line clients do not need to send an `Origin` header.
 
 ### `GET /v1/submissions/{receipt}`
 
+**Deprecated, and will be removed in v0.2.13:** use the Member Portal's
+[`GET /v1/submissions/{receipt}`](tap-member-portal-api-specification.md#endpoints)
+instead. The Member Portal serves the same path at its
+[base URL](tap-member-portal-api-specification.md#base-urls), and takes an organization
+API token as well as the receipt. Its response is a
+[submission](tap-member-portal-api-specification.md#the-submission-object), whose
+`updated_at` moves more often than `at` and whose `status` can also be `processing`: see
+[Status](tap-member-portal-api-specification.md#status).
+
 The status endpoint. Returns the latest status change, e.g.
 `{"at":"2026-09-25T16:00:13Z","receipt":"SUB-wfd5rx5u64ffq5e2pm","status":"done"}`.
 **The receipt is a proof-of-submission** — holding one is what lets a
 submission be read via this endpoint. Anyone who has it can read the status.
 A receipt that does not exist returns `404`.
 
-Members will also be able to get report status information from the Member Portal when it is
-available, without the need for receipts.
-
 ### `GET /v1/external-ids/{external_id}`
 
-The same status, found by the [`external_id`](#external-id) your member filed the report
-under. These external IDs are unique to your member account. The response carries the
-`receipt`, so later polls can use the status endpoint without a token.
+**Deprecated, and will be removed in v0.2.13:** use the Member Portal's
+[`GET /v1/external-ids/{external_id}`](tap-member-portal-api-specification.md#endpoints)
+instead, the same path at its base URL. Its response changes as
+[the receipt lookup's](#get-v1submissionsreceipt) does.
 
-Members will also be able to get report status information from the Member Portal when it is
-available, without the need for external IDs.
+The same status, found by the [`external_id`](#external-id) your organization filed the
+report under. These external IDs are unique to your organization.
 
 ---
 
@@ -236,7 +244,7 @@ A content type without its payload is `missing_field` on the payload.
 
 | Field | Type | Limit | Notes |
 |---|---|---|---|
-| `external_id` | string | 1–64 B | Optional: your own id for the report, unique among your member's reports and compared byte for byte. Only letters, digits, `-`, `.`, `_` and `~` ([URI (RFC 3986)](https://datatracker.ietf.org/doc/html/rfc3986#section-2.3)'s unreserved characters), and not `.` or `..`, so that it is a [path segment](#get-v1external-idsexternal_id) as is; anything else is `invalid_external_id`. A report reusing one is refused with [`409`](#409-conflict) naming the receipt that holds it, so a resend after a lost response is never filed twice. |
+| `external_id` | string | 1–64 B | Optional: your own id for the report, unique among your organization's reports and compared byte for byte. Only letters, digits, `-`, `.`, `_` and `~` ([URI (RFC 3986)](https://datatracker.ietf.org/doc/html/rfc3986#section-2.3)'s unreserved characters), and not `.` or `..`, so that it is a [path segment](#get-v1external-idsexternal_id) as is; anything else is `invalid_external_id`. A report reusing one is refused with [`409`](#409-conflict) naming the receipt that holds it, so a resend after a lost response is never filed twice. |
 
 ### `enrichment`
 
@@ -330,7 +338,7 @@ For example, with metadata in `report.json`:
 
 ```bash
 curl 'https://intake.tap.akrites.dev/v1/reports' \
-  -H "Authorization: Bearer $TAP_SUBMISSION_TOKEN" \
+  -H "Authorization: Bearer $TAP_ORGANIZATION_API_TOKEN" \
   -H 'Content-Type: multipart/mixed' \
   -F 'report=@report.json;type=application/json' \
   -F 'attachment=@poc.c;type=text/plain;headers="Content-Akrites-Type: exploit-proof-of-concept"'
@@ -355,20 +363,20 @@ Link: </v1/submissions/SUB-d2mhenw4iave42m4oe>; rel="monitor"
 }
 ```
 
-To track your submissions before the Member Portal is available, either keep the `receipt`
-from the submission response, or send your own [`external_id`](#external-id) with each
-submission. An `external_id` is treated as an idempotency key: a duplicate submission is
-rejected with a [`409 Conflict`](#409-conflict) naming the original `receipt`.
+The [Member Portal](tap-member-portal-api-specification.md) lists all your organization's
+submissions. To track one in particular, either keep the `receipt` from the submission
+response, or send your own [`external_id`](#external-id) with each submission. An
+`external_id` is treated as an idempotency key: a duplicate submission is rejected with a
+[`409 Conflict`](#409-conflict) naming the original `receipt`.
 
 Either way, the response's `Link` header ([RFC 8288](https://datatracker.ietf.org/doc/html/rfc8288)),
-marked `rel="monitor"` ([RFC 5989](https://datatracker.ietf.org/doc/html/rfc5989)), is where
-to monitor the submission's status. The ref is root-relative, so resolve it against the host
-you submitted to. The `message` field says the same thing in prose — prefer the header for
-automation. Poll with backoff rather than in a tight loop.
-
-See [`GET /v1/submissions/{receipt}`](#get-v1submissionsreceipt) and
-[`GET /v1/external-ids/{external_id}`](#get-v1external-idsexternal_id) for each way to
-monitor a submission.
+marked `rel="monitor"` ([RFC 5989](https://datatracker.ietf.org/doc/html/rfc5989)), gives
+the submission's status URI reference. For now it resolves against the host you submitted
+to, naming the [deprecated](#get-v1submissionsreceipt) status endpoint. A future version
+will make it an absolute URL on the
+[Member Portal](tap-member-portal-api-specification.md#base-urls), which requires your
+organization API token. The `message` field says the same thing in prose — prefer the
+header for automation. Poll with backoff rather than in a tight loop.
 
 ### `409 Conflict`
 
@@ -385,10 +393,12 @@ Link: </v1/submissions/SUB-d2mhenw4iave42m4oe>; rel="monitor"
 }
 ```
 
-Your member already filed a report with this `external_id`, under `receipt`. Nothing from
+Your organization already filed a report with this `external_id`, under `receipt`. Nothing from
 this request was stored.
 
 ### Status
+
+Returned by the [deprecated](#get-v1submissionsreceipt) status endpoints:
 
 ```json
 {
@@ -400,12 +410,13 @@ this request was stored.
 
 | Field | Values |
 |---|---|
-| `status` | `queued`, `processing`, `done` |
+| `status` | `queued`, `done` |
 | `at` | [RFC 3339](https://datatracker.ietf.org/doc/html/rfc3339) timestamp of the last change to `status` |
 
-**Errata:** Dedupe outcome will be available in a future release.
-
-**Note:** Full status information (when available) requires both the receipt and a submission token from the same member as the original submission.
+**Note:** The [Member Portal](tap-member-portal-api-specification.md) gives full status
+information and, once Akrites has placed the submission on one, its
+[vulnerability](tap-member-portal-api-specification.md#where-a-submission-stands). Only
+the filing organization's API tokens can read the submission.
 
 ---
 
@@ -460,15 +471,15 @@ A JSON body or multipart `report` part that is not UTF-8 is `malformed-json`.
 | Status | Meaning |
 |---|---|
 | `400` | `malformed-json`, `validation`, a body that could not be read, a malformed multipart body, or malformed `Content-Type` parameters (`about:blank`). |
-| `401` | Missing, unrecognized, expired or revoked [submission token](#submission-token), or one of a disabled member; the response does not say which. The body is not read. |
+| `401` | Missing, unrecognized, expired or revoked [organization API token](#organization-api-token), or one of a disabled organization; the response does not say which. The body is not read. |
 | `403` | Cross-origin browser submission (`about:blank`), or a web firewall block (HTML). |
-| `404` | Unknown receipt, an `external_id` your member has not filed, or unknown path. |
+| `404` | Unknown receipt, an `external_id` your organization has not filed, or unknown path. |
 | `405` | Wrong method for the path; `Allow` names the right one. |
 | `408` | The body did not arrive in time. Nothing was stored; resend. |
 | `409` | [`duplicate-external-id`](#409-conflict). Nothing was stored. |
 | `413` | Body or metadata over its [limit](#limits) (`about:blank`), or an oversize field (`validation`). |
 | `415` | `Content-Type` is neither `application/json` nor `multipart/mixed`. The body is not read. |
-| `429` | Rate limit exceeded. The window is a fixed hour, not a rolling bucket — back off exponentially. |
+| `429` | Your organization is over its submission rate or has too many uploads in flight; see [Limits](#limits). Wait `Retry-After` seconds and resend. The body is not read. |
 | `500` | The report passed validation but could not be encrypted, a fault on our side. **Your report was not stored.** Resubmitting the same report fails the same way. |
 | `503` | Pipeline saturated or unavailable, or an attachment could not be encrypted. **Your report was not stored.** Honor `Retry-After` and resubmit. A `503` to a status poll says nothing about the report; poll again. |
 
@@ -483,6 +494,8 @@ A JSON body or multipart `report` part that is not UTF-8 is `malformed-json`.
 | Each attachment's `data` | the request body |
 | `attachments` | 16 |
 | Upload | 240 s after the token is accepted |
+| Submissions | 60 a minute per organization, across all its tokens: a burst of 60, then one a second |
+| Uploads in flight | 4 per organization, of 8, on each Intake instance |
 
 Payloads may fill the body. Everything else counts as metadata: the other fields, keys,
 JSON punctuation and whitespace, and any multipart headers, boundaries and `report` part. A
@@ -490,6 +503,10 @@ JSON payload's size is its string as sent, quotes and base64 included, so JSON c
 under 48 MiB of binary; send large files as [multipart](#multipart-submissions) parts,
 which are the bytes themselves. A full 64 MiB body needs about 2.2 Mbps to arrive in time;
 one that does not gets `408`.
+
+Every submission counts toward the rate, valid or not, unless it is refused for its
+token or `Content-Type`, or with `429`. A `503` may have counted. An instance with 8
+uploads in flight answers `503`.
 
 ---
 
@@ -500,7 +517,7 @@ Submit:
 ```bash
 RECEIPT=$(curl -sS -X POST https://intake.tap.akrites.dev/v1/reports \
   -H 'Content-Type: application/json' \
-  -H "Authorization: Bearer $TAP_SUBMISSION_TOKEN" \
+  -H "Authorization: Bearer $TAP_ORGANIZATION_API_TOKEN" \
   -d '{
         "software": "example-lib",
         "ecosystem": "npm",
@@ -512,17 +529,18 @@ RECEIPT=$(curl -sS -X POST https://intake.tap.akrites.dev/v1/reports \
       }' | jq -r .receipt)
 ```
 
-Then poll:
+Then poll the [Member Portal](tap-member-portal-api-specification.md):
 
 ```bash
-curl -sS "https://intake.tap.akrites.dev/v1/submissions/${RECEIPT}"
+curl -sS "https://api.portal.tap.akrites.dev/v1/submissions/${RECEIPT}" \
+  -H "Authorization: Bearer $TAP_ORGANIZATION_API_TOKEN"
 ```
 
 Or, for a report filed with an `external_id`:
 
 ```bash
-curl -sS https://intake.tap.akrites.dev/v1/external-ids/scan-2026-10-16-0042 \
-  -H "Authorization: Bearer $TAP_SUBMISSION_TOKEN"
+curl -sS https://api.portal.tap.akrites.dev/v1/external-ids/scan-2026-10-16-0042 \
+  -H "Authorization: Bearer $TAP_ORGANIZATION_API_TOKEN"
 ```
 
 ---
