@@ -25,6 +25,11 @@ For each case, the automated triage has already produced a **proposed severity s
 vulnerability report**. Your job is to verify and complete each one. When your review is done, **tag your Case Coordinator in
 your comment**.
 
+## How you validate
+
+You are expected to use a **combination of your own cognitive skills and confidential AI tools** for validation. Use only
+confidential, access-controlled AI tooling, never public AI services.
+
 ## Where to ask
 
 For **issue-specific questions**, use the **`#sirt-ops-eng`** Slack channel. It is also the place to reach the SIRT Coordinators,
@@ -50,7 +55,7 @@ expect you to provide.
 
 | File | What it is |
 | --- | --- |
-| `Member-Engineer-Demo-DEMO-0001.mp4` | The recorded, narrated walkthrough (4:53), two voices: Case Coordinator and Member Engineer, with red circles on what is being discussed |
+| `Member-Engineer-Demo-DEMO-0001.mp4` | The recorded, narrated walkthrough (4:55), two voices: Case Coordinator and Member Engineer, with red circles on what is being discussed |
 | `demo-script.md` | Scene-by-scene script with timings, the label flow, links to each comment, and the full dialogue transcript |
 | This README | Overview |
 
