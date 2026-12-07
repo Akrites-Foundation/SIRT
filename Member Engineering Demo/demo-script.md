@@ -1,6 +1,6 @@
 # Demo script and transcript: DEMO-0001 (issue #284)
 
-Recording: `Member-Engineer-Demo-DEMO-0001.mp4`, 4:55. Two synthetic voices play the Case Coordinator and the Member Engineer
+Recording: `Member-Engineer-Demo-DEMO-0001.mp4`, 4:56. Two synthetic voices play the Case Coordinator and the Member Engineer
 and hand the case back and forth, following the comment order of a real example case. Red circles on the screen mark what
 is being discussed. The issue scenes are a rendering of the real content of [#284](https://github.com/Akrites-Foundation/SIRT/issues/284) laid out like a GitHub issue page;
 they are not a live capture of github.com.
@@ -19,7 +19,7 @@ The engineer verifies and completes each one.
 
 ## How you validate
 
-Use a **combination of your own cognitive skills and confidential AI tools**. Never use public AI services.
+Validate with a **combination of your own cognitive skills and confidential AI tools**. Never use public AI services.
 
 ## The 2-day list review
 
@@ -106,6 +106,6 @@ If we do not hear from you, **we will assume you accept the list**, and you perf
 
 **Member Engineer:** I have onboarding questions. How do I get access? Which tools do I use? And who do I ask for what?
 
-**Case Coordinator:** Access first: you must be read in. If you are not, stop and tell me. Tools: the private GitHub repositories, labels, issue comments, and report templates. You validate with your own judgment plus confidential AI tools. When your review is done, tag your coordinator in a comment. For issue specific questions, use the sirt-ops-eng Slack channel. Disagreements or slipping dates go to the SIRT Director. No question is too small.
+**Case Coordinator:** Access first: you must be read in. If you are not, stop and tell me. Tools: the private GitHub repositories, labels, comments, and report templates. Validate with a combination of your own cognitive skills and confidential AI tools. When your review is done, tag your coordinator in a comment. For issue specific questions, use the sirt-ops-eng Slack channel. Disagreements or slipping dates go to the SIRT Director. No question is too small.
 
 **Case Coordinator:** That is the full path from intake to accepted upstream. The demo issue and recording live in the Member Engineering Demo folder. Thank you.
