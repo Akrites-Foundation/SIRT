@@ -13,17 +13,27 @@ step by step, from intake to `submitted: accepted-upstream`.
 | **Expectations for working cases:** what is expected of you from start to finish | Scenes 11 to 14: hand-off to upstream and acceptance, then what a Member engineer and the Case Coordinator each owe the case |
 | **Onboarding questions:** access, tooling, processes, and who to ask for what | Scenes 15 to 17: the questions, the answers, and where to ask |
 
+## Your prioritized list: review it within 2 days
+
+After you receive your prioritized list of issues, **review it and let us know within 2 days** whether there are any concerns or
+reassignments needed. If we do not hear from you, **we will assume you accept the list**, and you perform your human validation
+actions **within the week**.
+
 ## You are not starting from scratch
 
-When you are assigned a case, the automated triage has already produced a **proposed severity scoring**, a **proposed patch**
-and a **proposed vulnerability report**. Your job is to verify and complete each one. When your review is done, **tag your
-Case Coordinator in your comment**. Slack is open for questions and for getting in touch with the SIRT Coordinators, and for
-anything that needs attention or additional engineering eyes.
+For each case, the automated triage has already produced a **proposed severity scoring**, a **proposed patch** and a **proposed
+vulnerability report**. Your job is to verify and complete each one. When your review is done, **tag your Case Coordinator in
+your comment**.
+
+## Where to ask
+
+For **issue-specific questions**, use the **`#sirt-ops-eng`** Slack channel. It is also the place to reach the SIRT Coordinators,
+and for anything that needs attention or additional engineering eyes. Everything about a case is documented in **comments on the issue**.
 
 ## The examples to copy
 
 The Member engineer's comments on [#284](https://github.com/Akrites-Foundation/SIRT/issues/284) are the model for what we
-expect you to provide. Everything is documented in **comments on the issue**.
+expect you to provide.
 
 - **[Work packages](https://github.com/Akrites-Foundation/SIRT/issues/284#issuecomment-7444691298)**, answered point by point, with evidence:
   - **A, Severity verification:** reachability, vulnerability assessment (how it was reproduced), CVSS score, CWE,
@@ -50,7 +60,8 @@ expect you to provide. Everything is documented in **comments on the issue**.
 (receipt table, untrusted-input banner, attachments table, report sections 1 to 7, and the comment trail from automated
 triage through work packages, an incomplete patch sent back, a replacement patch and re-test, to upstream acceptance).
 It ends at `submitted: accepted-upstream` and stays open, as the procedure requires until the closing checklist is complete.
-Issues #282 and #283 were earlier drafts and are closed as superseded.
+Issues #282 and #283 were earlier drafts and are closed as superseded. "PR-1" and "PR-2" in the demo are fictional patch names,
+not real pull requests.
 
 > **Everything in DEMO-0001 is fictional.** The project (`widgetlib`), versions, receipt, hashes, finder and upstream
 > links do not exist. In the recording, the issue scenes show the real content of #284 laid out like a GitHub issue page;
