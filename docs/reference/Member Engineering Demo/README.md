@@ -2,7 +2,7 @@
 
 Training material for Member Engineers and PSIRT Leads. A Case Coordinator and a Member Engineer work one **fictional**
 case together, following the
-[GitHub Fallback Case Handling Procedure](../docs/procedures/github-fallback-case-handling-procedure.md),
+[GitHub Fallback Case Handling Procedure](../../procedures/github-fallback-case-handling-procedure.md),
 step by step, from intake to `submitted: accepted-upstream`.
 
 ## What the demo covers
@@ -79,4 +79,4 @@ not real pull requests.
 
 `DEMO`, `action: need-triage`, `action: need-SME-review`, `action: need-more-artifacts`, `action: ready-for-submission`,
 `severity: high`, `submitted: not-acknowledged-yet`, `submitted: accepted-upstream`. The full label set and workflow are in the
-[procedure](../docs/procedures/github-fallback-case-handling-procedure.md#labels).
+[procedure](../../procedures/github-fallback-case-handling-procedure.md#labels).

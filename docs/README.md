@@ -53,6 +53,7 @@ Titles follow `<Subject> <Type>`, and filenames follow `<subject>-<type>.md` in 
 - [TAP Intake API Specification](reference/tap-intake-api-specification.md) (members)
 - [Read-In Engineer Quick Reference](reference/read-in-engineer-quick-reference.md)
 - [Read-In Process Diagram](reference/read-in-process-diagram.svg)
+- [Member Engineering Demo](reference/Member%20Engineering%20Demo/README.md) — training recording and script for Member engineers
 
 ## Templates
 - [Templates index](../templates/README.md)
