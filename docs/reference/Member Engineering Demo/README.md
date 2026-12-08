@@ -9,7 +9,7 @@ step by step, from intake to `submitted: accepted-upstream`.
 
 | Agenda item | Where it appears in the recording |
 | --- | --- |
-| **Vulnerability case handling:** how we triage, assess and prioritize cases, and what good looks like at each step | Scenes 2 to 10: Coordinator pick-up and hand-over (C1 to C3), Member engineer assessment (E1 to E10, including the work package write-up), the incomplete patch sent back, the replacement patch, the re-test, Coordinator approval (C4) |
+| **Vulnerability case handling:** how we triage, assess and prioritize cases, and what good looks like at each step | Scenes 2 to 10: Coordinator pick-up and hand-over (C1 to C3), Member engineer assessment (E1 to E10, including the work package write-up), the incomplete patch and the request for new patches from the reporter, the reporter's replacement patch, the re-test and the report-draft update, Coordinator approval (C4) |
 | **Expectations for working cases:** what is expected of you from start to finish | Scenes 11 to 14: hand-off to upstream and acceptance, then what a Member engineer and the Case Coordinator each owe the case |
 | **Onboarding questions:** access, tooling, processes, and who to ask for what | Scenes 15 to 17: the questions, the answers, and where to ask |
 
@@ -44,18 +44,20 @@ expect you to provide.
   - **A, Severity verification:** reachability, vulnerability assessment (how it was reproduced), CVSS score, CWE,
     affected versions (confirmed by running versus inferred from code).
   - **B, Patch review:** is the fix complete, does it build, are there regressions. If the patch is incomplete, say so, show
-    what you tested, and send it back with `action: need-more-artifacts`.
-  - **C, Report review:** what must change in the upstream report before it is sent.
+    what you tested, and either fix it yourself or ask your Case Coordinator for new patches from the reporter with
+    `action: need-more-artifacts`.
+  - **C, Report review:** what must change in the upstream report before it is sent. Push your findings to the report
+    draft so the Coordinator can review them.
   - The procedure's assessment note template sits inside the same comment, in a collapsed block.
-- **[Re-test](https://github.com/Akrites-Foundation/SIRT/issues/284#issuecomment-7444699827)**, when the Coordinator proposes a replacement patch:
+- **[Re-test](https://github.com/Akrites-Foundation/SIRT/issues/284#issuecomment-7444699827)**, when a replacement patch arrives (in the demo, from the reporter):
   **the exact tree**, **the exact literal inputs**, a **verdict per finding** (F-1, F-2 ...), and whether the new patch is complete.
-  Withdraw what does not reproduce, and route what is not addressed.
+  Withdraw what does not reproduce, and route what is not addressed. Then push your findings to the report draft and tag your Case Coordinator.
 
 ## Contents of this folder
 
 | File | What it is |
 | --- | --- |
-| `Member-Engineer-Demo-DEMO-0001.mp4` | The recorded, narrated walkthrough (4:55), two voices: Case Coordinator and Member Engineer, with red circles on what is being discussed |
+| `Member-Engineer-Demo-DEMO-0001.mp4` | The recorded, narrated walkthrough (5:18), two voices: Case Coordinator and Member Engineer, with red circles on what is being discussed |
 | `demo-script.md` | Scene-by-scene script with timings, the label flow, links to each comment, and the full dialogue transcript |
 | This README | Overview |
 
@@ -63,7 +65,7 @@ expect you to provide.
 
 **[Issue #284: DEMO-0001](https://github.com/Akrites-Foundation/SIRT/issues/284)** mirrors the structure of a real case
 (receipt table, untrusted-input banner, attachments table, report sections 1 to 7, and the comment trail from automated
-triage through work packages, an incomplete patch sent back, a replacement patch and re-test, to upstream acceptance).
+triage through work packages, an incomplete patch, new patches requested from the reporter, a replacement patch and re-test, to upstream acceptance).
 It ends at `submitted: accepted-upstream` and stays open, as the procedure requires until the closing checklist is complete.
 Issues #282 and #283 were earlier drafts and are closed as superseded. "PR-1" and "PR-2" in the demo are fictional patch names,
 not real pull requests.

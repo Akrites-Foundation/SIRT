@@ -3,8 +3,7 @@
 Recording: `Member-Engineer-Demo-DEMO-0001.mp4`, 5:18. Two synthetic voices play the Case Coordinator and the Member Engineer
 and hand the case back and forth, following the comment order of a real example case. Red circles on the screen mark what
 is being discussed. The issue scenes are a rendering of the real content of [#284](https://github.com/Akrites-Foundation/SIRT/issues/284) laid out like a GitHub issue page;
-they are not a live capture of github.com. In scenes 7 to 11 the recording shows the updated flow (the replacement patch comes
-from the reporter, and the engineer pushes findings to the report draft); the matching comments on #284 still carry the earlier wording.
+they are not a live capture of github.com.
 
 Pronunciation note: "Akrites" is said **uh-KREE-teez**.
 
