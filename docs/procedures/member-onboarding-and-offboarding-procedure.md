@@ -169,21 +169,34 @@ SIRT staff send the guide below, filling in the engineer's name and the prioriti
 >
 > #### Getting started
 >
-> **Process and scope.** Read the full workflow in the [Lightweight CVD Process Documentation](github-fallback-case-handling-procedure.md). Each issue (ACT-) should already contain an automated severity assessment, a candidate patch, and a draft report. Your main task is human verification, organized into four work packages:
+> **Process and scope.** Read the full workflow in the [GitHub Fallback Case Handling Procedure](github-fallback-case-handling-procedure.md). Each issue (ACT-) should already contain an automated severity assessment, a draft patch based on automation, and a draft report. The Akrites Case Coordinator assigns you the case; your main task is human verification, organized into three work packages:
 >
 > | Work package | Focus | What you do |
 > |---|---|---|
 > | **A. Severity verification** | Is the finding real, and how bad is it? | Verify reachability, the vulnerability, CVSS, CWE, and affected versions. |
-> | **B. Patch review** | Does the candidate fix work? | Check the candidate patch for fix completeness, buildability, and regressions. |
-> | **C. Report review** | Is the draft report ready to send? | Review the maintainer draft report for accuracy, formatting, and compliance. |
-> | **D. Fix authoring** | No usable patch exists. | Write a minimal, production-grade fix with regression tests. |
+> | **B. Patch review** | Does the draft patch work? | Check the patch for fix completeness, buildability, and regressions. If you are comfortable fixing it, update it yourself. |
+> | **C. Report review** | Is the draft report ready to send? | Review the draft report for accuracy, formatting, and compliance. |
+>
+> Record the result in an assessment note on the issue, then propose one outcome with a label:
+>
+> | Outcome | Label |
+> |---|---|
+> | Everything checks out | `action: ready-for-submission` |
+> | Something is missing (information from the Finder, or no usable patch you can generate) | `action: need-more-artifacts` |
+> | Anything else you want the Akrites Case Coordinator to look at | `action: need-SIRT-review` |
+> | Inconclusive | `action: need-SME-review` |
+> | Not a vulnerability | Say so in your note. The Akrites Case Coordinator applies the label. |
 >
 > **Target timelines**
 >
-> | Work package | Target |
+> | Step | Target |
 > |---|---|
-> | A, B, C | Complete within 2 business days. |
-> | D | Complete within 5 business days. Escalate blockers to Akrites within 1 business day. |
+> | Accept the case, or say you cannot take it | 2 business days |
+> | High and Critical: assessment and review done | 7 days |
+> | Low and Medium: review, report and patch done | 7 days from receipt |
+> | High and Critical: Akrites finalizes and contacts upstream | 7 days after review |
+>
+> The fallback procedure's SLO section is the source for these targets.
 >
 > **Out of scope.** Akrites SIRT handles all upstream communication. Please do not:
 >
