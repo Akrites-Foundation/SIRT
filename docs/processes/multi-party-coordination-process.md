@@ -9,7 +9,7 @@
 
 This process describes how the Akrites SIRT coordinates a single vulnerability that affects the products or projects of two or more participating organizations. It adds the multi-party steps to the [CVD Process](cvd-process.md) and sets no rules of its own: the numbers and rules live in the policies, and this document points to them. Where this process and a policy differ, the policy governs.
 
-A **participating organization** is any organization that has agreed to coordinate through the Akrites SIRT under this process. It may or may not be an Akrites Member. The process is written to be reused for any set of participants.
+A **participating organization** is any organization that has agreed to coordinate through the Akrites SIRT under this process. It may or may not be an Akrites Member. For its own project, a participating organization acts as the Maintainer in the [CVD Process](cvd-process.md). The process is written to be reused for any set of participants.
 
 ---
 
