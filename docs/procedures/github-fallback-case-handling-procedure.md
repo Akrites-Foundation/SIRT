@@ -68,7 +68,7 @@ flowchart TD
 
     %% --- assessment outcomes ---
     assess -->|missing information, or no usable patch| artifacts["action: need-more-artifacts"]
-    assess -->|invalid / duplicate / wontfix| label-before-close[Apply the right label - 'invalid'/'duplicate'/'wontfix'] --> closed
+    assess -->|invalid / duplicate / wontfix / already fixed upstream| label-before-close[Apply the right label - 'invalid'/'duplicate'/'wontfix'] --> closed
     assess -->|not a vulnerability: hardening / non-security bug| hardening["action: public-intake-report"]
     assess -->|inconclusive| sme["action: need-SME-review"]
     assess -->|proposed changes or questions for the Case Coordinator| sirt["action: need-SIRT-review"]
@@ -160,8 +160,8 @@ The Member engineer can propose the report be `action: ready-for-submission`. Th
 | --- | --- | --- |
 | E1 | **Accept or decline** the assignment within 2 business days. If you cannot take it, say so and name someone who can. | You have accepted, or the Akrites Case Coordinator knows to find someone else. |
 | E2 | **Check it is complete.** It needs the affected project, a version or commit, the impact, and steps to reproduce. If something is missing, comment with the exact list and set `action: need-more-artifacts`. | You have what you need, or you are waiting on the reporter. |
-| E3 | **Check for duplicates.** Search the open and closed issues in the private repositories, and the upstream project's issues and security advisories. If it is a duplicate, link the original and tell the Akrites Case Coordinator. If the reporter found it independently, the Akrites Case Coordinator follows [Play 13 (co-finder)](../playbooks/communications-playbook.md). | You have recorded what you searched and found. |
-| E4 | **Make the first-pass call** using the table below. If you are not sure, set `action: need-SME-review`. For anything that is not a vulnerability, write the verdict and reason in the note and tell the Akrites Case Coordinator, who tells the reporter and applies the label. | The note records one of the four verdicts. |
+| E3 | **Check for duplicates.** Search the open and closed issues in the private repositories, and the upstream project's issues and security advisories. If it is a duplicate, link the original and tell the Akrites Case Coordinator. If upstream has already fixed it, use the *Already fixed upstream* verdict below. If the reporter found it independently, the Akrites Case Coordinator follows [Play 13 (co-finder)](../playbooks/communications-playbook.md). | You have recorded what you searched and found. |
+| E4 | **Make the first-pass call** using the table below. If you are not sure, set `action: need-SME-review`. For anything that is not a vulnerability, write the verdict and reason in the note and tell the Akrites Case Coordinator, who tells the reporter and applies the label. | The note records one of the five verdicts. |
 | E5 | **Reproduce it.** Use an isolated environment (a container, a VM, or a sanitizer build). Record what you ran and what you saw. If you cannot reproduce it, say exactly what you tried and ask the reporter for what is missing (`action: need-more-artifacts`). | Status is `reproduced` or `not reproduced`, with the environment and a one-line note. |
 | E6 | **Confirm the affected versions and root cause.** Give an exact commit or version, not only a range. Say which versions you confirmed by running them and which you inferred from reading the code. Name the root cause as a CWE. | Versions and CWE are in the note. |
 | E7 | **Check the threat model.** Find the project's threat model or security policy, if it has one. Say whether the issue is inside it, and link what you used. If the project has none, say so. | The note says inside, outside, or no threat model found. |
@@ -177,12 +177,13 @@ The Member engineer can propose the report be `action: ready-for-submission`. Th
 | **Hardening or defense in depth** | A weakness with no exploit path today. | `action: public-intake-report` |
 | **Non-security bug** | Wrong behavior, but no security boundary is crossed. | `action: public-intake-report` |
 | **Intended behavior, or outside the project's threat model** | The project documents the behavior, or the attacker already needs the access that would make the attack pointless. | `wontfix` or `invalid`, with the reason in the note |
+| **Already fixed upstream** | The Member engineer has confirmed that the issue is already fixed in the upstream project (in a release, or in a merged commit on the default branch). | Apply `duplicate`, comment "Closing - Already fixed upstream", and close the issue. Record the fixed version or commit in the note. *(Proposed: see the open question in the pull request.)* |
 
 ### Definition of done for an assessment
 
 An assessment is done when all of these are true:
 
-- [ ] The note records the verdict: vulnerability, hardening, non-security bug, or intended behavior.
+- [ ] The note records the verdict: vulnerability, hardening, non-security bug, intended behavior, or already fixed upstream.
 - [ ] The duplicate check is recorded.
 - [ ] For a vulnerability: reproduction status, affected versions, CWE, CVSS v4.0 vector and score, severity label, threat-model check and provisional SSVC outcome are all in the note.
 - [ ] The Member engineer has proposed the next `action:` label, and the Akrites Case Coordinator has applied the `severity:` label.
@@ -197,7 +198,7 @@ Post this as a comment on the issue. Copy it and fill it in.
 Assessment note: <issue>
 Assessed by: <member engineer name>   Date: <date>
 
-Verdict: <vulnerability | hardening | non-security bug | intended behavior>
+Verdict: <vulnerability | hardening | non-security bug | intended behavior | already fixed upstream>
 Why: <two or three sentences; link the threat model or documentation used>
 
 Duplicate check: <where you searched; result>
