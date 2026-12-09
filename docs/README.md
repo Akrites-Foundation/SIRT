@@ -24,6 +24,7 @@ Titles follow `<Subject> <Type>`, and filenames follow `<subject>-<type>.md` in 
 
 ## Processes
 - [CVD Process](processes/cvd-process.md)
+- [Multi-Party Coordination Process](processes/multi-party-coordination-process.md)
 
 ## Procedures
 - [Read-In Procedure](procedures/read-in-procedure.md)
@@ -103,6 +104,7 @@ Titles follow `<Subject> <Type>`, and filenames follow `<subject>-<type>.md` in 
 | [Pipeline Timelines](reference/pipeline-timelines.md) | Reference | SIRT Director | Draft — for Akrites SIRT review |
 | [TAP Intake API Specification](reference/tap-intake-api-specification.md) | Reference | SIRT Director | Draft — for Akrites SIRT review |
 | [CVD Process](processes/cvd-process.md) | Process | SIRT Director | Draft — for Akrites SIRT review |
+| [Multi-Party Coordination Process](processes/multi-party-coordination-process.md) | Process | SIRT Director | Draft — for Akrites SIRT review |
 | [Communications Playbook](playbooks/communications-playbook.md) | Playbook | SIRT Director | Draft — for Akrites SIRT review |
 | [Upstream Engagement Guidelines](guidelines/upstream-engagement-guidelines.md) | Guidelines | SIRT Director | Draft — for Akrites SIRT review |
 | [Public Disclosure Guidelines](guidelines/public-disclosure-guidelines.md) | Guidelines | SIRT Director | Draft — for Akrites SIRT review |
