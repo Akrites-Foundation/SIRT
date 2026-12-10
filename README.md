@@ -55,20 +55,6 @@ To develop a cohort of trustworthy, vendor-neutral, vetted, well-orchestrated an
 - Comments/feedback on the plan or services you'd like to see the Akrites SIRT offer
 - Where to file issues - [https://github.com/Akrites-Foundation/SIRT/issues](https://github.com/Akrites-Foundation/SIRT/issues)
 
-### Meeting times
-Community Meetings forthcoming
- 
-### Project Maintainers
-- [CRob](https://github.com/SecurityCRob), Akrites CTO
-- [Francis](https://github.com/u269c), Akrites SIRT Director
-- Akrites SIRT Team Lead (TBD)
-
-### Project Collaborators
-TBD 
-
-### Project Contributors
-TBD
-
 ## Code of Conduct
 Project Akrites members pledge to follow the [Akrites Code of Conduct](https://github.com/Akrites-Foundation/SIRT/blob/main/Code_of_Conduct.md) in all of our activities and interactions.
 
