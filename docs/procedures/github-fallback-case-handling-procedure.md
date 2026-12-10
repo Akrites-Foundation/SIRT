@@ -2,7 +2,7 @@
 
 **Type:** Procedure
 **Owner:** Akrites SIRT
-**Approver:** Akrites SIRT Director
+**Approver:** SIRT Director
 **Status:** Draft — for Akrites SIRT review
 **Formerly titled:** GitHub Lightweight CVD Playbook
 

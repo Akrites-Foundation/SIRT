@@ -4,7 +4,7 @@
 **Approver:** SIRT Director
 **Formerly titled:** Member Onboarding Playbook
 **Owner:** Akrites SIRT (with Linux Foundation program staff)
-**Status:** Draft for Akrites SIRT review
+**Status:** Draft — for Akrites SIRT review
 **Audience:** Akrites staff who onboard people, and member organizations joining Akrites
 **Companion docs:** [Glossary](../reference/glossary.md) (member, member engineer, Akrites staff), [Read-In Policy](../policies/read-in-policy.md), [Communications Playbook](../playbooks/communications-playbook.md) (Play 21), [Metrics](../reference/metrics-framework.md)
 

@@ -3,7 +3,7 @@
 **Type:** Guidelines
 **Approver:** SIRT Director
 **Owner:** Akrites SIRT
-**Status:** Draft for Akrites SIRT review
+**Status:** Draft — for Akrites SIRT review
 **Audience:** SIRT staff, Akrites Case Coordinators, and Working Group analysts who assess and communicate vulnerability severity
 **Companion docs:** [CVD Policy](../policies/cvd-policy.md) (§8 severity targets, §9 actively exploited vulnerabilities, §10 severity and identifiers), [Case Handling Procedure](../procedures/case-handling-procedure.md), [Critical Situation Playbook](../playbooks/crit-sit-playbook.md), [Communications Playbook](../playbooks/communications-playbook.md), [Notification Templates](../../templates/notification-templates.md), [Metrics](../reference/metrics-framework.md)
 **Credits:** Based on an initial draft by Robb Gatica ([PR #61](https://github.com/Akrites-Foundation/SIRT/pull/61)), with the layered model proposed by Jenny Ferries and review by CRob in [issue #32](https://github.com/Akrites-Foundation/SIRT/issues/32).

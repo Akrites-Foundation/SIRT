@@ -3,7 +3,7 @@
 **Type:** Guidelines
 **Owner:** Akrites SIRT
 **Approver:** SIRT Director
-**Status:** Draft for Akrites SIRT review
+**Status:** Draft — for Akrites SIRT review
 **Formerly titled:** Communications Playbook, Part I
 **Audience:** SIRT staff and coordinators; referenced by WGs and read-in participants
 **Related:** [Attribution and AI-Use Disclosure Policy](../policies/attribution-and-ai-use-disclosure-policy.md), [Embargo Handling Guidelines](../guidelines/embargo-handling-guidelines.md), [CVD Policy](../policies/cvd-policy.md), [Read-In Policy](../policies/read-in-policy.md)

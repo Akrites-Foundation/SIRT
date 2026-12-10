@@ -3,7 +3,7 @@
 **Type:** Playbook
 **Approver:** SIRT Director
 **Owner:** Akrites SIRT
-**Status:** Draft for Akrites SIRT review
+**Status:** Draft — for Akrites SIRT review
 **Formerly titled:** Communications Playbook, Parts II and appendices
 **Used with:** [Communications Guidelines](../guidelines/communications-guidelines.md), the standards that apply to every play
 **Audience:** SIRT staff and coordinators; referenced by WGs and read-in participants

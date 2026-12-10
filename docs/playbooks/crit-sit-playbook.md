@@ -3,7 +3,7 @@
 **Type:** Playbook
 **Approver:** SIRT Director
 **Owner:** Akrites SIRT
-**Status:** Draft for Akrites SIRT review
+**Status:** Draft — for Akrites SIRT review
 **Audience:** SIRT Director, Incident Commanders, Akrites Case Coordinators, and Working Group members working a declared Crit-Sit
 **Companion docs:** [CVD Policy](../policies/cvd-policy.md) (§8 embargo and TLP, §9 actively exploited vulnerabilities, §15 escalation), [Read-In Policy](../policies/read-in-policy.md), [Case Handling Procedure](../procedures/case-handling-procedure.md), [Communications Playbook](communications-playbook.md), [Public Disclosure Guidelines](../guidelines/public-disclosure-guidelines.md), [Maintainer of Last Resort Policy](../policies/molr-policy.md)
 

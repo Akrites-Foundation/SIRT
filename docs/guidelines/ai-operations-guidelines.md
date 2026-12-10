@@ -3,7 +3,7 @@
 **Type:** Guidelines
 **Approver:** SIRT Director
 **Owner:** Akrites SIRT
-**Status:** Draft for Akrites SIRT review
+**Status:** Draft — for Akrites SIRT review
 **Audience:** SIRT staff, Akrites Case Coordinators, and Working Group members who build, run, or rely on AI-assisted tooling
 **Companion docs:** [Attribution and AI-Use Disclosure Policy](../policies/attribution-and-ai-use-disclosure-policy.md), [CVD Policy](../policies/cvd-policy.md) (§8 confidentiality, §13 AI disclosure), [Case Handling Procedure](../procedures/case-handling-procedure.md), [Maintainer of Last Resort Policy](../policies/molr-policy.md) (Part II §5.4), [Communications Playbook](../playbooks/communications-playbook.md) (Play 18), [Metrics](../reference/metrics-framework.md), [Upstream Engagement Guidelines](upstream-engagement-guidelines.md)
 
