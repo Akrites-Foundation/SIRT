@@ -26,7 +26,7 @@ Follow these steps for each person, for each case.
 3. **Approve.** The Akrites Case Coordinator approves. In a declared Crit-Sit, the Incident Commander approves, on the Akrites Case Coordinator's verification in step 2 ([Crit-Sit Playbook §2](../playbooks/crit-sit-playbook.md#2-roles)). Consult the Finder and the maintainer on Tier 0, 1 and 1.5 additions. They are consulted, not asked for a veto.
 4. **Assign tier.** Apply policy §5 and record the reason for the tier chosen.
 5. **Acknowledge.** Send the [Read-In Notice](../../templates/case-read-in-notice-template.md) from the SIRT. The individual must acknowledge it **before** access is enabled.
-6. **Grant scoped access.** Give access to that single case's private repository and communications channel, and nothing else.
+6. **Grant scoped access.** Give access to that single case's private repository and issue, and nothing else.
 7. **Log it.** Record in the case read-in log: who, sponsoring organization, role, tier, gate-by-gate determination, approved by, and expiry.
 8. **Time-bound.** Set the access to expire (see §5 of this procedure).
 
@@ -70,7 +70,7 @@ Use this only for an external SME sponsored directly by an active maintainer or 
 - the need-to-know ends; or
 - the person breaches the Code of Conduct or the embargo (then also follow §8).
 
-To revoke, remove repository and channel access, log the revocation and the reason, and confirm to the person that access has ended.
+To revoke, remove repository and issue access, log the revocation and the reason, and confirm to the person that access has ended.
 
 **Another case.** A person needs a fresh read-in for each future case. Use §3 if they qualify.
 
@@ -115,7 +115,7 @@ Use this when an upstream maintainer's published policy says they do not sign ND
 2. Record the project's own confidentiality and embargo terms in the case read-in log, next to the maintainer's entry.
 3. Send the [Read-In Notice](../../templates/case-read-in-notice-template.md) **for information only**, and say so in the message.
 4. Share only what those terms allow. If they do not cover something, do not share it. Ask the SIRT Director.
-5. Complete the Three-Gate Test, the exclusion check, tier placement, logging and expiry as in §2. Enable hardware-key 2FA only if they are given access to an Akrites case repository or channel.
+5. Complete the Three-Gate Test, the exclusion check, tier placement, logging and expiry as in §2. Enable hardware-key 2FA only if they are given access to an Akrites case repository or issue.
 
 ---
 

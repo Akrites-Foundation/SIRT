@@ -111,11 +111,11 @@ Every person, regardless of tier, must have all of the following before access i
 4. **A sponsor** — a member organization vouching for them, or a delegated authority (e.g., a coordinating body such as CISA, or the affected maintainer) nominating them for a specific case.
 5. **Authorization from the SIRT**, and access granted to the specific incident.
 
-**Finders.** A Finder (Tier 0) needs prerequisites 1, 3 and 5 only; hardware-key 2FA is required only if the Finder is given access to the case repository or channel.
+**Finders.** A Finder (Tier 0) needs prerequisites 1, 3 and 5 only; hardware-key 2FA is required only if the Finder is given access to the case repository or issue.
 
 **Automatic invitations.** The SIRT invites each impacted Member's PSIRT lead automatically, based on the Member's prioritized package list. The invitation does not grant access: the lead still meets every prerequisite above, including acceptance of the Read-In Notice, before access is enabled.
 
-**Upstream maintainers (Tier 1.5).** An upstream maintainer or security team member needs prerequisites 1, 3 and 5 only. Hardware-key 2FA is required only if they are given access to an Akrites case repository or channel. Where prerequisite 3 cannot be met because the project's published policy does not allow its maintainers to sign agreements, see §10.
+**Upstream maintainers (Tier 1.5).** An upstream maintainer or security team member needs prerequisites 1, 3 and 5 only. Hardware-key 2FA is required only if they are given access to an Akrites case repository or issue. Where prerequisite 3 cannot be met because the project's published policy does not allow its maintainers to sign agreements, see §10.
 
 ### 3.1 Emergency Read-In
 
@@ -195,7 +195,7 @@ Every read-in meets these requirements. The steps for doing it are in the [Read-
 - **Verified and approved by the Akrites Case Coordinator**, who records each of the three gates (§2), confirms the prerequisites (§3), and completes the exclusion check. The Finder and maintainer are consulted on Tier 0, 1 and 1.5 additions; they do not hold a veto. In a declared Crit-Sit, the Incident Commander approves, on the Akrites Case Coordinator's verification (§13).
 - **Tier assigned under §5**, with the rationale recorded.
 - **Acknowledged first.** The read-in is sent from the SIRT and the individual must acknowledge it **before** access is enabled.
-- **Scoped.** Access covers that single case's private repository and communications channel — nothing else.
+- **Scoped.** Access covers that single case's private repository and issue — nothing else.
 - **Logged and time-bound.** Every read-in is recorded in the case read-in log and given an expiry (§8).
 
 ---
