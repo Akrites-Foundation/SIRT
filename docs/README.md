@@ -52,6 +52,7 @@ Titles follow `<Subject> <Type>`, and filenames follow `<subject>-<type>.md` in 
 - [Metrics Framework](reference/metrics-framework.md)
 - [Pipeline Timelines](reference/pipeline-timelines.md)
 - [TAP Intake API Specification](reference/tap-intake-api-specification.md) (members)
+- [TAP Member Portal API Specification](reference/tap-member-portal-api-specification.md) (members)
 - [Read-In Engineer Quick Reference](reference/read-in-engineer-quick-reference.md)
 - [Read-In Process Diagram](reference/read-in-process-diagram.svg)
 - [Member Engineering Demo](reference/Member%20Engineering%20Demo/README.md) — training recording and script for Member engineers
@@ -103,6 +104,7 @@ Titles follow `<Subject> <Type>`, and filenames follow `<subject>-<type>.md` in 
 | [Metrics Framework](reference/metrics-framework.md) | Reference | SIRT Director | Draft — for Akrites SIRT review |
 | [Pipeline Timelines](reference/pipeline-timelines.md) | Reference | SIRT Director | Draft — for Akrites SIRT review |
 | [TAP Intake API Specification](reference/tap-intake-api-specification.md) | Reference | SIRT Director | Draft — for Akrites SIRT review |
+| [TAP Member Portal API Specification](reference/tap-member-portal-api-specification.md) | Reference | SIRT Director | Draft — for Akrites SIRT review |
 | [CVD Process](processes/cvd-process.md) | Process | SIRT Director | Draft — for Akrites SIRT review |
 | [Multi-Party Coordination Process](processes/multi-party-coordination-process.md) | Process | SIRT Director | Draft — for Akrites SIRT review |
 | [Communications Playbook](playbooks/communications-playbook.md) | Playbook | SIRT Director | Draft — for Akrites SIRT review |

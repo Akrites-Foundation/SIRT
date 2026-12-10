@@ -53,8 +53,8 @@ Business days unless noted.
 | --- | --- |
 | 1 business day | The Akrites Case Coordinator reviews the queue and responds to assigned tasks. |
 | 2 days | The Akrites SIRT Director runs the import and initial scaffolding of the case. For Low and Medium this counts inside the 7 days below. |
-| 2 business days | The Case Coordinator acknowledges the report. The assigned Member engineer accepts the case or says they cannot. |
-| 7 days | High and Critical: the Member engineer's assessment and the Case Coordinator's review are done, and the Akrites SIRT has confirmed the report is ready. |
+| 2 business days | The Akrites Case Coordinator acknowledges the report. The assigned Member engineer accepts the case or says they cannot. |
+| 7 days | High and Critical: the Member engineer's assessment and the Akrites Case Coordinator's review are done, and the Akrites SIRT has confirmed the report is ready. |
 | 7 days after that | High and Critical: the Akrites SIRT finalizes the report and patch and contacts upstream. |
 | 7 days from T0 | Low and Medium: report and patch are finished and upstream is contacted. |
 
