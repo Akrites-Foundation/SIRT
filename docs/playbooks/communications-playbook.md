@@ -694,8 +694,6 @@ public. This is also where general statistics promised to members are shared.
 ---
 ## Play 21 — General onboarding: reading an engineer into Akrites (welcome email)
 
-**Status:** Member engineers are no longer sent a separate welcome email. The Akrites roster sends it when the person is added (see the [Member Onboarding and Offboarding Procedure](../procedures/member-onboarding-and-offboarding-procedure.md) §7). The template below is kept as reference orientation text for a person-signed welcome when one is needed.
-
 **When to use:** First-time welcome for an engineer joining the Akrites effort — *not* tied to any
 specific case. Orientation, resources, and expectations only. No case details.
 **Audience:** Newly added member engineers / participants.
