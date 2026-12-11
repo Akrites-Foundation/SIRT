@@ -178,6 +178,8 @@ The Member engineer can propose the report be `action: ready-for-submission`. Th
 | **Non-security bug** | Wrong behavior, but no security boundary is crossed. | `action: public-intake-report` |
 | **Intended behavior, or outside the project's threat model** | The project documents the behavior, or the attacker already needs the access that would make the attack pointless. | `wontfix` or `invalid`, with the reason in the note |
 
+> **Open question:** reports that are already fixed upstream are not covered by the verdicts above, and how to handle and label them is under discussion. See the pull request that added this note.
+
 ### Definition of done for an assessment
 
 An assessment is done when all of these are true:
