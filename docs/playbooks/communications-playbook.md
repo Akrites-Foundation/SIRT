@@ -692,78 +692,76 @@ Asks / recommendations to the Governing Board: {…}
 public. This is also where general statistics promised to members are shared.
 
 ---
-## Play 21 — General onboarding: reading an engineer into Akrites (welcome email)
+## Play 21 — Welcome email for member engineers read in to work cases
 
-**When to use:** First-time welcome for an engineer joining the Akrites effort — *not* tied to any
-specific case. Orientation, resources, and expectations only. No case details.
-**Audience:** Member engineers who have been read in to work cases. This is separate from the welcome email the Akrites roster sends each person by role when they are added.
-**Channel & TLP:** Signed email from a person; TLP:CLEAR/GREEN (contains no case material).
+**When to use:** When a member engineer has been read in to work cases and starts SIRT operations onboarding ([Member Onboarding and Offboarding Procedure](../procedures/member-onboarding-and-offboarding-procedure.md) §8.2). Orientation only: no case details. It is separate from the welcome email the Akrites roster sends each person by role when they are added (§7 of that procedure).
+**Audience:** Member engineers who have been read in to work cases.
+**Channel & TLP:** Signed email from a person (the engineer's SIRT contact); TLP:CLEAR (contains no case material).
 
 **Template**
 
 ```
-Subject: Welcome to Akrites — getting you set up
+Subject: Welcome to the Akrites SIRT — working cases with us
 
 Hi {Name},
 
-Welcome, and thank you for lending your time to Akrites. This note is your orientation — no
-active case here, just what Akrites is, where the resources live, and how we work together.
+Thank you for lending your time to Akrites. This note is your orientation as an engineer who
+has been read in to work cases: how we work, where to ask questions, and what to do first. It
+contains no case details. Your Getting Started guide and your first prioritized issues come
+separately.
 
-What Akrites is
-Akrites (the Akrites SIRT, also "OSS-SIRT") is a neutral, non-profit operational partner that
-helps open source communities turn vulnerability reports into trusted fixes and actionable
-security intelligence. We coordinate; maintainers keep final authority over their projects,
-fixes, and disclosure timing. We contribute fixes — we don't impose process or tooling.
+What the Akrites SIRT does
+We coordinate vulnerability reports with open source maintainers and help turn them into
+trusted fixes. Maintainers keep final authority over their projects, fixes and disclosure
+timing. We contribute; we don't impose process or tooling.
 
-How we operate (the short version)
-- Confidentiality first. We default to TLP:RED and share on a need-to-know basis (circles of
-  trust / Traffic Light Protocol).
-- Least privilege. You're read into only what you need, for as long as you need it.
-- Human-to-human. Upstream and coordinator relationships start person-to-person; we meet
-  communities where they are.
-- Technical contribution is the price of admission — your expertise is exactly why you're here.
-- Synchronized disclosure, coordinated through the SIRT as the single maintainer-facing front door.
+How we work
+- Cases are private. Each case lives in its own private GitHub issue, and you are read in to
+  that case only, under the Read-In Policy, for as long as you need it. Nothing about a case
+  goes in Slack, in a public channel or in a public AI tool.
+- Your Akrites Case Coordinator assigns you a case and is your main contact while you work it.
+  When your review is done, tag them in a comment on the issue.
+- Your job is human verification of the automated assessment, draft patch and draft report.
+  The Getting Started guide explains the work packages and timelines.
+- Confidentiality follows the phased TLP model in the CVD Policy. When in doubt, treat it as
+  TLP:RED and ask.
 
-Public resources (open to everyone)
-- SIRT repository — policy, process, guidelines, and templates:
+Resources
+- SIRT repository: policy, process, guidelines and templates:
   https://github.com/Akrites-Foundation/SIRT
-- {Website / pipeline}: {akrites.dev}
-Start with the README and the docs/ folder — the CVD process, embargo guidance, and comms
-templates all live there.
-
-Member-only resources (please keep access within the community)
-- Member Slack: https://akritesfoundation.slack.com/archives/C0BED9SLZ7W
-  (plus working-group channels: #sirt and #<your-wg>)
+  Start with the README, the GitHub Fallback Case Handling Procedure and the Read-In Engineer
+  Quick Reference.
 - Member mailing list: {list address / signup}
-- Working-group private mailing list(s): {as applicable to your WG}
+- Working-group private mailing list(s): {as applicable}
+- Slack (preferred, not required): #all-akrites for general discussion and #sirt-ops-eng for
+  questions on issues. If you can't use Slack, that is fine. Just reply to this email and your
+  Case Coordinator will work with you by email.
 - Tooling once provisioned: {Spyglass (your submissions & status), Watchful Eye (access console),
   Open Door Policy DB (upstream engagement info)}
 
 A few ground rules
-- Never post files, PoCs, or exploit code in Slack — use the designated case repo / encrypted
-  file share. TLP:RED work does not happen in general Slack.
-- Access requires {hardware-backed 2FA / your org's vetting}; we'll walk you through provisioning.
-- We operate under the [Akrites Code of Conduct](https://github.com/Akrites-Foundation/SIRT/blob/main/Code_of_Conduct.md)
-and the Linux Foundation antitrust guidance applies to our meetings.
+- Never post files, PoCs or exploit code in Slack or email. Use the case repository.
+- Use only confidential AI tools on case material. Public AI tools can void the embargo. See the
+  Attribution and AI-Use Disclosure Policy.
+- Access requires {hardware-backed 2FA / your org's vetting}; we'll walk you through
+  provisioning.
+- We operate under the Akrites Code of Conduct, and the Linux Foundation antitrust guidance
+  applies to our meetings.
 
 Getting started this week
-1. Accept the Slack invite and say hello in #sirt.
-2. Skim the SIRT repo (README + docs/).
-3. {Confirm your working group / area of focus with {contact}.}
+1. Skim the repository README and the Fallback Case Handling Procedure.
+2. {Confirm your area of focus with {contact}.}
+3. If you use Slack, join #sirt-ops-eng and say hello.
 4. Reply with your preferred contact address and GitHub handle so we can finish provisioning.
 
-Questions any time — just reply here or ping me in Slack.
+Questions any time. Just reply to this email, or message me in Slack if you use it.
 
 Welcome aboard,
 {Your name}
 Akrites SIRT
 ```
 
-**Notes:** Keep this free of any case specifics — it's orientation only, so it can be sent broadly
-and reused. Confirm the correct member Slack channel/link and mailing-list addresses before sending;
-verify tool names/access match what's live. Send from a person, and offer a verification path if the
-recipient is new to Akrites. Pair with provisioning (2FA, repo access) rather than sending in
-isolation.
+**Notes:** Keep this free of any case specifics, so it can be reused. Confirm the member mailing-list addresses and that the tool names and access match what is live before sending. Send from a person, and offer a verification path if the recipient is new to Akrites. Pair with provisioning (2FA, repository access) and the Getting Started guide ([Member Onboarding and Offboarding Procedure](../procedures/member-onboarding-and-offboarding-procedure.md) §8.3), not in isolation. Slack is optional for engineers; do not ask why someone is not on it.
 
 ---
 
@@ -792,7 +790,7 @@ isolation.
 | 18 | Blameless postmortem | Case team |
 | 19 | Escalation to Board | Governance |
 | 20 | Trend / periodic report | ecosystem |
-| 21 | General onboarding / welcome | New member engineers |
+| 21 | Welcome for read-in member engineers | Member engineers read in to work cases |
 
 # Appendix B — Companion documents
 
