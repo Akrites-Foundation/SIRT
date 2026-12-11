@@ -54,8 +54,8 @@ Slack is the preferred way for Akrites staff and member engineers to stay in tou
 
 - Record "no Slack" on the person's roster entry and skip the Slack step in §7. Do not ask them to justify it.
 - Make sure they are on the **extended-sirt** mailing list (member engineers) or their group's list in LFX. Announcements that matter to them go out on that list; the rest of `#all-akrites` is optional reading.
-- Give them email contacts in place of Slack: the onboarding contact for administrative questions, and the case support address for questions about cases once they are read in. Put both in the welcome email in place of the Slack contact line.
-- For case work, nothing changes. Cases are handled in the private GitHub issue, so a read-in engineer without Slack works entirely in that issue and the questions they would have asked in `#sirt-ops-eng` go in the issue as comments or to the case support address. Do not copy case details into email beyond what the Read-In Policy allows.
+- Send the standard welcome email. If they cannot use Slack, they reply to that email and staff adjust how they are reached (by email, in place of Slack). The welcome email itself does not change.
+- For case work, nothing changes. Cases are handled in the private GitHub issue, so a read-in engineer without Slack works entirely in that issue and the questions they would have asked in `#sirt-ops-eng` go in the issue as comments or by reply to their SIRT contact. Do not copy case details into email beyond what the Read-In Policy allows.
 - If they later gain Slack access, invite them then. Read-in is what grants `#sirt-ops-eng`, as before.
 
 **Cases are not discussed in Slack.** Every case is handled in its private GitHub issue (in TAP once it is live), and access is granted only through the Read-In Policy. Never post case information in `#all-akrites`.
@@ -165,7 +165,7 @@ Once the requirements are met, Akrites SIRT staff provide the engineer with:
 2. **A prioritized issue list** matched to the engineer's skills and capacity.
 3. **Access to the specific repositories** for those issues, granted through the [Read-In Policy](../policies/read-in-policy.md), so that triage can begin.
 
-The SIRT is the engineer's main contact. Engineers can reach their SIRT contact directly on Slack, or engage the wider team in the `#sirt-ops-eng` channel. Engineers without Slack use the case support address and work in the case issue (§2).
+The SIRT is the engineer's main contact. Engineers can reach their SIRT contact directly on Slack, or engage the wider team in the `#sirt-ops-eng` channel. Engineers without Slack reply to the welcome email and work in the case issue (§2).
 
 ### 8.3 Getting Started guide template
 
@@ -175,7 +175,7 @@ SIRT staff send the guide below, filling in the engineer's name and the prioriti
 
 > Welcome, `<engineer name>`.
 >
-> This guide covers how to get started, and a prioritized list of issues for your review is attached. You can reach me directly on Slack (or by email at `<case support address>` if you do not use Slack), or engage the Akrites SIRT in the [#sirt-ops-eng](https://akritesfoundation.slack.com/archives/C0CDZ3DGP7D) channel. Thank you for your help, and welcome aboard.
+> This guide covers how to get started, and a prioritized list of issues for your review is attached. You can reach me directly on Slack (or by email if you do not use Slack), or engage the Akrites SIRT in the [#sirt-ops-eng](https://akritesfoundation.slack.com/archives/C0CDZ3DGP7D) channel. Thank you for your help, and welcome aboard.
 >
 > #### Getting started
 >
