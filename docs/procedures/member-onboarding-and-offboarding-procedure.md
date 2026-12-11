@@ -54,7 +54,7 @@ Slack is the preferred way for Akrites staff and member engineers to stay in tou
 
 - Record "no Slack" on the person's roster entry and skip the Slack step in §7. Do not ask them to justify it.
 - Make sure they are on the **extended-sirt** mailing list (member engineers) or their group's list in LFX. Announcements that matter to them go out on that list; the rest of `#all-akrites` is optional reading.
-- Send the standard welcome email. If they cannot use Slack, they simply reply to that email to say Slack is not an option, and staff note it. The welcome email itself does not change.
+- The welcome email is sent from the Akrites roster, and there is no separate one. If they cannot use Slack, they simply reply to it to say so, and staff note it.
 - For case work, nothing changes. Cases are handled in the private GitHub issue, so a read-in engineer without Slack works in that issue, and the Akrites Case Coordinator communicates with them by email while the case is worked. Questions they would have asked in `#sirt-ops-eng` go by email to the Case Coordinator or in the issue as comments. Do not copy case details into email beyond what the Read-In Policy allows.
 - If they later gain Slack access, invite them then. Read-in is what grants `#sirt-ops-eng`, as before.
 
@@ -165,7 +165,7 @@ Once the requirements are met, Akrites SIRT staff provide the engineer with:
 2. **A prioritized issue list** matched to the engineer's skills and capacity.
 3. **Access to the specific repositories** for those issues, granted through the [Read-In Policy](../policies/read-in-policy.md), so that triage can begin.
 
-The SIRT is the engineer's main contact. Engineers can reach their SIRT contact directly on Slack, or engage the wider team in the `#sirt-ops-eng` channel. An engineer who cannot use Slack simply replies to the welcome email to say so, and the Akrites Case Coordinator then communicates with them by email while working a case (§2).
+The SIRT is the engineer's main contact. Engineers can reach their SIRT contact directly on Slack, or engage the wider team in the `#sirt-ops-eng` channel. An engineer who cannot use Slack simply replies to the email sent from the Akrites roster to say so, and the Akrites Case Coordinator then communicates with them by email while working a case (§2).
 
 ### 8.3 Getting Started guide template
 
