@@ -15,14 +15,12 @@ A **maintainer** here is the owner of an affected upstream project: its maintain
 
 ## 1. Principles
 
-| Principle | What it means | Source |
-| --- | --- | --- |
-| **The maintainer decides** | The upstream project holds final authority over the fix and the Public Disclosure date. The SIRT advises and facilitates. | CVD Policy §8; Read-In Policy |
-| **We contribute, we don't impose** | We bring a tested report and a proposed patch, and adapt to the project's workflow and tools. | Upstream Engagement Guidelines |
-| **A relationship grants no case access** | A maintainer is read in per case at Tier 1.5, never because of who they are. | Read-In Policy |
-| **A person, not a bot** | One consistent human coordinates each relationship, makes first contact, and is verifiable as Akrites. | Upstream Engagement Guidelines §1.2 |
-| **Leave the project better off** | Each engagement should leave the project's security practice stronger than we found it. | Upstream Engagement Guidelines §3 |
-| **We never take ownership** | The last resort is a MoLR release, approved by the SIRT Director, with the Governing Board informed. | MoLR Policy §5.2 |
+The principles that govern every maintainer relationship are set in other documents, and this process does not restate them:
+
+- The maintainer decides the fix and the Public Disclosure date ([CVD Policy](../policies/cvd-policy.md) §8).
+- Akrites contributes and does not impose; one consistent person coordinates each relationship; each engagement leaves the project better off ([Upstream Engagement Guidelines](../guidelines/upstream-engagement-guidelines.md) §1.2, §3).
+- A relationship grants no case access. A maintainer is read in per case at Tier 1.5 ([Read-In Policy](../policies/read-in-policy.md)).
+- Akrites never takes ownership of a project. The last resort is a MoLR release approved by the SIRT Director, with the Governing Board informed ([MoLR Policy](../policies/molr-policy.md) §5.2).
 
 ---
 
@@ -47,43 +45,47 @@ Every maintainer is read in at Tier 1.5 for the case at hand. The type decides h
 | Party | Role in the relationship | Source |
 | --- | --- | --- |
 | **Maintainer** | Owns the fix and the Public Disclosure date, and decides how their project is contacted. Is read in at Tier 1.5 per case. | Read-In Policy; CVD Policy §8 |
-| **Relationship owner** | The Technical Program Management Director. Coordinates each maintainer relationship, makes first contact and keeps it warm. | Upstream Engagement Guidelines §1.2 |
-| **Akrites Case Coordinator** | Owns each case through Public Disclosure, logs every contact attempt, and runs the escalation ladder. | MoLR Procedure; CVD Policy §6 |
+| **Relationship owner** | The Technical Program Management Director. Coordinates each maintainer relationship and keeps it warm. Makes first contact where no relationship exists yet, and helps a Case Coordinator when a maintainer goes quiet. | Upstream Engagement Guidelines §1.2 |
+| **Akrites Case Coordinator** | Owns each case through Public Disclosure. Makes contact where a relationship already exists, logs every contact attempt, runs the escalation ladder, and closes the case with the maintainer. | MoLR Procedure; CVD Policy §6 |
 | **Member engineers** | Share what they know about a project and its people, and can make a warm introduction. | Upstream Engagement Guidelines §1.1; MoLR Procedure |
-| **SIRT Director** | The SIRT's final decision point. Approves each MoLR engagement. If the SIRT Director is conflicted, the Technical Program Management Director approves. If both are conflicted, the Chief Technology Officer approves. | CVD Policy §8; MoLR Policy §5.2 |
+| **SIRT Director** | The SIRT's final decision point. Approves each MoLR engagement (the fallback approvers are in MoLR Policy §5.2). Decides whether to pause or end a relationship. | CVD Policy §8; MoLR Policy §5.2 |
 | **Governing Board** | Approved the MoLR Policy and is informed of every new MoLR engagement. Decides policy and legal matters, including government coordination. | MoLR Policy §5.2; Read-In Policy §13 |
 
-**Recusal.** MoLR Policy §5.2 requires an approver with a commercial, personal or organizational dependency on the affected package to recuse. To recuse means to step out of the approval of that one engagement. The recused person does not approve the engagement or any additional vulnerability fixed during it, does not sign off its release, and does not argue for or against approval. They may answer questions when asked. The recusal and its reason are recorded in the MoLR case issue, and the next approver applies the same test to themselves. Recusal covers that package only and is not a finding of misconduct.
-
-A **dependency** exists when:
-
-- **Commercial:** the approver, or an organization that employs, contracts or pays them or in which they hold a financial stake, ships, sells, hosts or operates a product or service that includes the package, or receives payment from the project or its maintainers.
-- **Personal:** the approver is, or recently was, a maintainer or significant contributor to the package, or has a close personal or financial relationship with one of its maintainers, beyond the working relationship.
-- **Organizational:** the approver's organization has a formal agreement with the project or funds it. Hosting by the Linux Foundation alone is not a dependency for Akrites staff; individual ties to the project are. A Member staffing the engagement may have a dependency, but it does not approve the engagement or sign off its own releases (MoLR Procedure).
-
-Owning the relationship with the maintainer, having worked the case, and using open source software in general are not dependencies. The approver declares any dependency in the MoLR case issue before approving. When in doubt, treat it as a dependency.
+**Recusal.** The rules on recusal, what counts as a dependency, and who approves when an approver is conflicted are in [MoLR Policy](../policies/molr-policy.md) §5.2. This process adds only who passes the request on (§4.8).
 
 ---
 
 ## 4. Lifecycle
 
-A maintainer relationship moves through the stages below. Stages 4.2 to 4.4 happen inside a case and follow the CVD Process; they are listed so the relationship is not lost between cases.
+A maintainer relationship moves through the stages below. Stages 4.2 to 4.4 happen inside a case and follow the CVD Process; they are listed so the relationship is not lost between cases. Where capacity allows, Akrites starts a relationship with an upstream maintainer before any case exists (4.5). While the SIRT is still being built up that will not always be possible, and the first contact then happens at the first case (4.2).
 
 | Stage | What happens | Owner | Source |
 | --- | --- | --- | --- |
 | **4.1 Prepare** | Before first contact, research the project: its reporting channel, who is in charge, how it works, its state, and how it has handled past reports. Record this in the case file only. Keep no reputation score on a maintainer. | Akrites Case Coordinator | Upstream Engagement Guidelines §1.1 |
-| **4.2 First contact** | A human sends a short, humble note through the project's published private channel, offers a proposed patch, and gives a way to verify that the message is from Akrites. State the commitments in MoLR Policy Part I. | Relationship owner | Upstream Engagement Guidelines §1.2; Communications Playbook Play 9 |
+| **4.2 First contact** | A human sends a short, humble note through the project's published private channel, offers a proposed patch, and gives a way to verify that the message is from Akrites. State the commitments in MoLR Policy Part I. | Relationship owner where no relationship exists; otherwise the Akrites Case Coordinator | Upstream Engagement Guidelines §1.2; Communications Playbook Play 9 |
 | **4.3 Work the case** | Share the report, work to the maintainer's timeline, and defer to their fix and disclosure date. The narrow exceptions are confirmed exploitation and a public embargo break (CVD Policy §9). | Akrites Case Coordinator | CVD Process §3; Upstream Engagement Guidelines §1.3 to 1.5 |
-| **4.4 Close the case** | Thank the maintainer, offer the leave-behind resources that fit the project, and invite their input to the retrospective. | Relationship owner | CVD Process §3; Upstream Engagement Guidelines §3 |
-| **4.5 Keep it warm** | Between cases, check in respectfully and route needs beyond a fix (new maintainers, tooling, funding, governance help) to the group or foundation scoped to provide them. Offer the project a way to reach the SIRT when it needs help. There is no fixed cadence. | Relationship owner | Upstream Engagement Guidelines §1.7 |
-| **4.6 When the project goes quiet** | Check the contact path first, then classify the project as unmaintained, unresponsive, overwhelmed or stable. Follow the MoLR Procedure's contact and escalation ladder, log every attempt, and lead with help. Any reply returns the case to normal coordination. | Akrites Case Coordinator | Upstream Engagement Guidelines §2; MoLR Procedure |
-| **4.7 Pause or end** | Record the outcome and keep the full attempt history for the retrospective. The door stays open: the maintainer can adopt, refine or replace our work, and reclaim their project, at any time. | Relationship owner | Upstream Engagement Guidelines §2.5 |
+| **4.4 Close the case** | Thank the maintainer, offer the leave-behind resources that fit the project, and invite their input to the retrospective. Update the maintainer's roster record with the outcome. | Akrites Case Coordinator | CVD Process §3; Upstream Engagement Guidelines §3 |
+| **4.5 Keep it warm** | Between cases, check in respectfully and route needs beyond a fix (new maintainers, tooling, funding, governance help) to the group or foundation scoped to provide them. Offer the project a way to reach the SIRT when it needs help. Where capacity allows, do this before any case exists. There is no fixed cadence. | Relationship owner | Upstream Engagement Guidelines §1.7 |
+| **4.6 When the project goes quiet** | Check the contact path first, then classify the project as unmaintained, unresponsive, overwhelmed or stable. Follow the MoLR Procedure's contact and escalation ladder, log every attempt, and lead with help. Tell the SIRT Director and the relationship owner when the ladder starts; they help as needed. Any reply returns the case to normal coordination. | Akrites Case Coordinator | Upstream Engagement Guidelines §2; MoLR Procedure |
+| **4.7 Pause or end** | Record the outcome and keep the full attempt history for the retrospective. The door stays open: the maintainer can adopt, refine or replace our work, and reclaim their project, at any time. The SIRT Director decides whether to pause or end, on the relationship owner's recommendation, and the relationship owner tells the maintainer. | SIRT Director | Upstream Engagement Guidelines §2.5 |
 
 **Escalation ladder, summarised.** First contact at T0. If there is no acknowledgement, re-send on a second verified channel after 3 business days, escalate to the umbrella organization, foundations and distribution security teams after 7 business days, and hand off to a coordinator before the decision point. The decision point is the case's Public Disclosure date. A MoLR release becomes possible only after the abandonment floor in the MoLR Policy. The MoLR Procedure owns these steps and timers; this summary does not change them.
 
 **Getting a fix to users when upstream does not act**, in order of preference: the maintainer fixes it; the SIRT publishes a patch file and mitigation for consumers; a MoLR release as the last resort. Never a general-purpose fork.
 
 **Disagreement and end-of-life.** A maintainer may decline a fix, declare a version end-of-life, or dispute a finding. The SIRT engages in a good-faith technical exchange. If the maintainer persuades the SIRT, the case is closed, no advisory is created and reserved CVEs are withdrawn. If the disagreement persists and the SIRT proceeds with an advisory, the maintainer may print their reasoning word for word in it. A decision not to fix, or a disputed finding, never leads to an Akrites release. A release for an end-of-life branch is possible only with SIRT Director approval and advance notice to the maintainer (MoLR Policy Part I §1, §2).
+
+### 4.8 Hand-offs
+
+| When | Who passes to whom | What passes |
+| --- | --- | --- |
+| A case opens and a relationship exists | None | The Akrites Case Coordinator uses the roster record and goes ahead. |
+| A case opens and no relationship exists | Akrites Case Coordinator to relationship owner | The project and its reporting channel. The relationship owner makes first contact, or helps the Case Coordinator make it. |
+| The Case Coordinator starts the escalation ladder | Akrites Case Coordinator to SIRT Director and relationship owner | Notice that the ladder has started. The Case Coordinator keeps running it; the others help as needed. |
+| A MoLR engagement is proposed | Akrites Case Coordinator to SIRT Director | The request in the MoLR case issue, after the Case Coordinator has consulted the relationship owner. |
+| An approver has a dependency | The first approver to recuse to the next approver | The recusal and its reason, recorded in the MoLR case issue. If both the SIRT Director and the Technical Program Management Director are recused, whichever recused first tells the Chief Technology Officer. |
+| The case closes | None | The Case Coordinator closes, thanks the maintainer and updates the roster record. |
+| A relationship is to be paused or ended | Relationship owner to SIRT Director, then back | The recommendation, then the decision. The relationship owner tells the maintainer. |
 
 ---
 
@@ -108,16 +110,9 @@ A maintainer does not join Akrites. The [Member Onboarding and Offboarding Proce
 
 The SIRT keeps what it needs to reach a maintainer again and to show how it acted, and nothing that scores or labels the person.
 
-| Kept | Where | Source |
-| --- | --- | --- |
-| **Relationship summary**: the maintainer's verified contact channels, the project's policies that affect the work, agreed preferences such as batching and cadence, and the outcome of each case | Akrites roster, kept by the relationship owner | Upstream Engagement Guidelines §1.1, 1.6 |
-| The channels verified for this case and the date each was verified | Case file | Upstream Engagement Guidelines §1.1, 2.1 |
-| The project's own policies that apply to this case: reporting channel, CVD or CNA process, no-AI-content rule, whether it signs read-in notices | Case file; read-in log for confidentiality terms | Upstream Engagement Guidelines §1.1, 1.5; Read-In Policy |
-| Every contact attempt, with date, channel and outcome | Contact attempt log | MoLR Procedure; Upstream Engagement Guidelines §2.3 |
-| Who was read in, at which tier, and when | Case read-in log | Read-In Policy |
-| The outcome of the case and what was offered at close | Case file; retrospective | CVD Process §3 |
-
-**Not kept:** a reputation score, a rating of how cooperative a maintainer is, or any note on how they handled past reports beyond the public record, which goes in the case file only (Upstream Engagement Guidelines §1.1). Personal data is held under the Data Retention and Privacy Policy once that policy exists.
+- **The roster** holds a summary for each maintainer: verified contact channels, the project's policies that affect the work, agreed preferences such as batching and cadence, and the outcome of each case. The relationship owner keeps it; the Case Coordinator updates it when a case closes (Upstream Engagement Guidelines §1.1, §1.6).
+- **The case** holds the channels verified for it, the project's own policies, every contact attempt (MoLR Procedure) and the read-in log (Read-In Policy).
+- **Not kept:** a reputation score, a rating of how cooperative a maintainer is, or any note on how they handled past reports beyond the public record, which goes in the case file only. Personal data is held under the Data Retention and Privacy Policy once that policy exists.
 
 ---
 
@@ -129,6 +124,6 @@ The projects Akrites works with today, and the type of each, are in the [Upstrea
 
 ## 8. Open items
 
-1. **Move the recusal rules into policy.** MoLR Policy §5.2 does not define a dependency and does not name a third approver. Add the definition and the Chief Technology Officer fallback from §3 to the policy, which the Governing Board approved, and report the change to the Board. Version 1.3 of the policy replaced "CTO" as undefined, so the title needs defining too. *(SIRT Director)*
+1. **Report the MoLR Policy change.** Version 1.6 of the MoLR Policy moves the recusal and dependency rules here from this process and adds the Chief Technology Officer as the last approver. Report it to the Governing Board. Define the Chief Technology Officer title, which version 1.3 removed as undefined. *(SIRT Director)*
 2. **Confirm the register.** Check each project, the agreements status and the joint work noted in the [Upstream Maintainer Register](../reference/upstream-maintainer-register.md). *(Akrites SIRT)*
 3. **Other partners.** Government, clearinghouse and distribution partners are not covered here. They need their own treatment. *(SIRT Director)*
