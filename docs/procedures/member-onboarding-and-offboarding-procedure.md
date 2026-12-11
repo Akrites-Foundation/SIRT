@@ -54,8 +54,8 @@ Slack is the preferred way for Akrites staff and member engineers to stay in tou
 
 - Record "no Slack" on the person's roster entry and skip the Slack step in §7. Do not ask them to justify it.
 - Make sure they are on the **extended-sirt** mailing list (member engineers) or their group's list in LFX. Announcements that matter to them go out on that list; the rest of `#all-akrites` is optional reading.
-- The roster sends the welcome email as usual. If they cannot use Slack, they simply reply to it to say so, and staff note it.
-- For case work, nothing changes. Cases are handled in the private GitHub issue, so a read-in engineer without Slack works in that issue, and the Akrites Case Coordinator communicates with them by email while the case is worked. Questions they would have asked in `#sirt-ops-eng` go by email to the Case Coordinator or in the issue as comments. Do not copy case details into email beyond what the Read-In Policy allows.
+- The roster sends the welcome email for their role as usual ([Communications Playbook](../playbooks/communications-playbook.md) Play 21). If they cannot use Slack, they reply to it with their preferred way to be contacted. Staff record that on the roster entry.
+- For case work, nothing else changes. Cases are handled in the private GitHub issue. When a read-in member engineer needs to be contacted about a case, the Akrites Case Coordinator uses Slack where the engineer has it, and otherwise the preferred method recorded on the roster (by default the email on file). Do not copy case details into email beyond what the Read-In Policy allows.
 - If they later gain Slack access, invite them then. Read-in is what grants `#sirt-ops-eng`, as before.
 
 **Cases are not discussed in Slack.** Every case is handled in its private GitHub issue (in TAP once it is live), and access is granted only through the Read-In Policy. Never post case information in `#all-akrites`.
@@ -140,7 +140,7 @@ Work through every step that applies to the person's groups (§1).
 - [ ] **LFX meetings** — add them to each group's meeting series in LFX so they receive the invitations (board meetings, PSIRT Leads meetings).
 - [ ] **Slack** — invite them to the Akrites Slack workspace and `#all-akrites` (accepting is up to them; if they cannot use Slack, see §2 and skip this step). For PSIRT leads, also add `#psirt-leads` and `#sirt-disclosures`. **Do not** add anyone to `#sirt-ops-eng` or a case issue at onboarding; that happens only through read-in.
 - [ ] **GitHub** — for member engineers and PSIRT leads, add their GitHub ID to the [Akrites-Foundation GitHub organization](https://github.com/Akrites-Foundation). **Do not** add anyone to a case repository; that happens only through read-in.
-- [ ] **Welcome** — the Akrites roster sends each person the welcome email for their role when they are added. If they reply that Slack is not an option, note it (§2). Member engineers who are later read in to work cases also get the SIRT welcome in §8.2.
+- [ ] **Welcome** — the Akrites roster sends each person the welcome email for the role assigned in the roster ([Communications Playbook](../playbooks/communications-playbook.md) Play 21). If they reply with a preferred contact method because Slack is not an option, record it on the roster entry (§2).
 - [ ] **Record** — note the date and the groups, channels, and repo access added on the roster entry.
 
 ---
@@ -161,12 +161,11 @@ A member engineer is ready for SIRT operations onboarding when all of the follow
 
 Once the requirements are met, Akrites SIRT staff provide the engineer with:
 
-1. **The SIRT welcome email** ([Communications Playbook](../playbooks/communications-playbook.md) Play 21), sent to member engineers who have been read in to work cases. It is separate from the roster welcome email in §7.
-2. **A Getting Started guide** (template in §8.3) that explains the workflow, work packages, timelines, and scope.
-3. **A prioritized issue list** matched to the engineer's skills and capacity.
-4. **Access to the specific repositories** for those issues, granted through the [Read-In Policy](../policies/read-in-policy.md), so that triage can begin.
+1. **A Getting Started guide** (template in §8.3) that explains the workflow, work packages, timelines, and scope.
+2. **A prioritized issue list** matched to the engineer's skills and capacity.
+3. **Access to the specific repositories** for those issues, granted through the [Read-In Policy](../policies/read-in-policy.md), so that triage can begin.
 
-The SIRT is the engineer's main contact. Engineers can reach their SIRT contact directly on Slack, or engage the wider team in the `#sirt-ops-eng` channel. An engineer who cannot use Slack simply replies to the welcome email to say so, and the Akrites Case Coordinator then communicates with them by email while working a case (§2).
+The SIRT is the engineer's main contact. Engineers can reach their SIRT contact directly on Slack, or engage the wider team in the `#sirt-ops-eng` channel. Case communications go through Slack where the engineer has it, and otherwise through the preferred contact method recorded on the roster, by default the email on file (§2).
 
 ### 8.3 Getting Started guide template
 
