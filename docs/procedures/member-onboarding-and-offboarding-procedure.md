@@ -37,6 +37,8 @@ This playbook explains how member organizations and their people are added to Ak
 | **Premier Members - Governing Board** | The Governing Board | Each Premier member organization's designated board member and alternate; Akrites staff who support the board | LFX, Slack | Board meeting invitations; weekly updates on progress, metrics, and membership; `#all-akrites` |
 | **General Members** | Information for General members | *To be defined after the November 2026 board meeting* | — | — |
 
+**Upstream maintainers are not onboarded through this procedure.** A maintainer is not a member. They are recorded on the Akrites roster as a maintainer contact, get no Slack, mailing-list or LFX access, and receive no member welcome email. To establish a relationship with a maintainer, see the [Upstream Maintainer Relationship Process](../processes/upstream-maintainer-relationship-process.md).
+
 ## 2. Slack channel access
 
 Everyone onboarded to Akrites is invited to the Akrites Slack workspace and `#all-akrites`. Accepting the invite is optional and up to each person. Further channels depend on role.
