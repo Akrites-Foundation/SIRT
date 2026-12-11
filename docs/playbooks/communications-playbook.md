@@ -694,120 +694,17 @@ public. This is also where general statistics promised to members are shared.
 ---
 ## Play 21 — General onboarding: welcome email by role
 
-**When to use:** When someone who works with Akrites for a member organization is added to the Akrites roster. The welcome email depends on the role assigned in the roster (board member, PSIRT lead, member engineer, program manager, and so on; one person can hold several roles). It explains the person's role, how we communicate, the documents that matter for that role, and what is expected. It is the general onboarding email: it carries no case details, and it is not the communication a member engineer gets when read in to a case (see "When a member engineer is read in" below).
-**Audience:** Everyone onboarded through the roster ([Member Onboarding and Offboarding Procedure](../procedures/member-onboarding-and-offboarding-procedure.md) §7).
-**Channel & TLP:** Email sent from the Akrites roster, signed by a person; TLP:CLEAR (contains no case material).
+**When to use:** When someone who works with Akrites for a member organization is added to the Akrites roster. The roster sends a welcome email that depends on the role assigned there (board member, PSIRT lead, member engineer, program manager, and so on; one person can hold several roles). The email outlines the person's role, how we communicate, the documents that matter for that role, and what is expected.
+**Audience:** Everyone onboarded through the roster.
+**Channel & TLP:** Email sent from the Akrites roster; TLP:CLEAR (contains no case material).
 
-**Template**
+**Templates:** The welcome email templates are kept within the Akrites roster, and are not repeated in this playbook. For what each role is, gets and is expected to do, see the [Member Onboarding and Offboarding Procedure](../procedures/member-onboarding-and-offboarding-procedure.md) (§1 and §4 for the roles, §7 for the onboarding checklist).
 
-Use the common text, then the part for each role the person holds. Remove parts that do not apply.
-
-```
-Subject: Welcome to Akrites — {role}
-
-Hi {Name},
-
-Welcome, and thank you for lending your time to Akrites. This note is your orientation: what
-Akrites is, your role, how we communicate, which documents matter for you, and what we expect.
-It contains no case details.
-
-What Akrites is
-Akrites (the Akrites SIRT, also "OSS-SIRT") is a neutral, non-profit operational partner that
-helps open source communities turn vulnerability reports into trusted fixes and actionable
-security intelligence. We coordinate; maintainers keep final authority over their projects,
-fixes, and disclosure timing. We contribute fixes — we don't impose process or tooling.
-
-How we operate (the short version)
-- Confidentiality first. We default to TLP:RED and share on a need-to-know basis (circles of
-  trust / Traffic Light Protocol).
-- Least privilege. You're read into only what you need, for as long as you need it.
-- Human-to-human. Upstream and coordinator relationships start person-to-person; we meet
-  communities where they are.
-- Technical contribution is the price of admission — your expertise is exactly why you're here.
-- Synchronized disclosure, coordinated through the SIRT as the single maintainer-facing front door.
-
-Your role
-{Insert the role part(s) below.}
-
-How we communicate
-- Slack is preferred. If you can use it, we'll invite you to the Akrites Slack workspace
-  (accepting is up to you). Slack is never used to report vulnerabilities or to discuss cases.
-- Prefer not to, or can't use Slack (for example, your employer blocks it)? That is fine. Just
-  reply to this email with the way you'd like us to reach you. We'll note it on the Akrites
-  roster and use it whenever we need to contact you.
-- Questions any time: reply to this email.
-
-Public resources (open to everyone)
-- SIRT repository — policy, process, guidelines, and templates:
-  https://github.com/Akrites-Foundation/SIRT
-- {Website / pipeline}: {akrites.dev}
-Start with the README and the docs/ folder.
-
-A few ground rules
-- Never post files, PoCs, or exploit code in Slack or email. Case material stays in the
-  designated case repository.
-- Access requires {hardware-backed 2FA / your org's vetting}; we'll walk you through provisioning.
-- We operate under the [Akrites Code of Conduct](https://github.com/Akrites-Foundation/SIRT/blob/main/Code_of_Conduct.md)
-and the Linux Foundation antitrust guidance applies to our meetings.
-
-Please reply with your preferred contact address and, if you'll work in GitHub, your GitHub
-handle, so we can finish provisioning.
-
-Welcome aboard,
-{Your name}
-Akrites SIRT
-```
-
-**Role parts**
-
-*Member engineer*
-
-```
-As a member engineer you're on the extended-sirt mailing list, you get a monthly update by email,
-and you're in #all-akrites on Slack if you use it. Your GitHub ID is added to the Akrites-Foundation
-GitHub organization.
-Read these first: the Read-In Policy and the Read-In Engineer Quick Reference, plus the CVD
-Policy and CVD Process for context.
-Being a member engineer does not by itself give you access to any case. You're read into a case
-only under the Read-In Policy, and you'll get separate communications when that happens.
-Tooling once provisioned: {Spyglass (your submissions & status), Watchful Eye (access console),
-Open Door Policy DB (upstream engagement info)}
-```
-
-*PSIRT lead (and alternate)*
-
-```
-As your organization's PSIRT lead (or alternate) you're in the PSIRT Leads group: the bi-monthly
-PSIRT Leads meeting, the PSIRT Leads mailing list, and #psirt-leads and #sirt-disclosures on Slack
-if you use it. Your GitHub ID is added to the Akrites-Foundation GitHub organization.
-Read these first: the CVD Policy, CVD Process, Embargo Handling Guidelines, Public Disclosure
-Guidelines and Read-In Policy.
-Case-specific discussion happens only with people read in to that case, never in the group
-meeting or channels.
-```
-
-*Board member (and alternate)*
-
-```
-As a Governing Board member (or alternate) you receive board meeting invitations and weekly email
-updates on progress, metrics and membership, and you're in #all-akrites on Slack if you use it.
-There is no board channel.
-Read these first: the CVD Policy, Read-In Policy and MoLR Policy (the policies the Board
-reviews), and the Metrics Framework.
-Updates follow the Metrics confidentiality gate and contain no live embargoed case detail. Board
-membership gives no additional access to case information.
-```
-
-*Program manager or other role*
-
-```
-{Describe the role, the groups, lists and channels it gets, the documents that matter, and what
-is expected.}
-```
+**Slack:** Slack is preferred for staying in touch. A person who cannot use it replies to the welcome email with their preferred way to be contacted. Staff record this on the roster entry (Member Onboarding and Offboarding Procedure §2).
 
 **When a member engineer is read in:** the SIRT sends separate communications for the case. These go through Slack where the engineer uses it. Where they don't, the Akrites Case Coordinator uses the preferred contact method recorded on the roster, by default the email on file. Case details never go in the welcome email.
 
-**Notes:** Keep the welcome email free of any case specifics, so it can be sent broadly. Confirm the member mailing-list addresses and that tool names and access match what is live before sending. Send from a person, and offer a verification path if the recipient is new to Akrites. Pair with provisioning (2FA, repository access) rather than sending in isolation. Note any reply about contact preferences on the roster entry.
+**Notes:** Keep the welcome email free of any case specifics. Check that the roster templates match the current onboarding procedure whenever the procedure changes.
 
 ---
 
