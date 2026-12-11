@@ -50,7 +50,7 @@ Everyone onboarded to Akrites is invited to the Akrites Slack workspace and `#al
 
 ### If Slack is not an option
 
-Some people cannot use Slack, for example because their employer blocks it, or they decline the invite. Slack is a convenience, not a requirement, so nothing in onboarding or case work depends on it. Akrites staff:
+Slack is the preferred way for Akrites staff and member engineers to stay in touch, so if a person can use it, we prefer that they do. We understand it is not always possible, for example because their employer blocks it. Nothing in onboarding or case work depends on Slack. Akrites staff:
 
 - Record "no Slack" on the person's roster entry and skip the Slack step in §7. Do not ask them to justify it.
 - Make sure they are on the **extended-sirt** mailing list (member engineers) or their group's list in LFX. Announcements that matter to them go out on that list; the rest of `#all-akrites` is optional reading.
