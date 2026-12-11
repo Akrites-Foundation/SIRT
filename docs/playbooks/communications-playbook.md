@@ -696,7 +696,7 @@ public. This is also where general statistics promised to members are shared.
 
 **When to use:** First-time welcome for an engineer joining the Akrites effort — *not* tied to any
 specific case. Orientation, resources, and expectations only. No case details.
-**Audience:** Newly added member engineers / participants.
+**Audience:** Member engineers who have been read in to work cases. This is separate from the welcome email the Akrites roster sends each person by role when they are added.
 **Channel & TLP:** Signed email from a person; TLP:CLEAR/GREEN (contains no case material).
 
 **Template**
