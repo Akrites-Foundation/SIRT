@@ -152,7 +152,7 @@ Order of preference (least intervention first — takeovers/forks demand real ca
 1. **Maintainer fixes** based on our disclosure package. *(Always the goal.)*
 2. **Akrites publishes a patch file / mitigation** so consumers can protect themselves, framed as an
    initial/proposed fix and inviting the maintainer back in at any time.
-3. **Maintainer of Last Resort** — a per-CVE security release under an Akrites-controlled namespace, with **Governing Board approval**, as a last resort ([MoLR Policy](../policies/molr-policy.md)).
+3. **Maintainer of Last Resort** — a per-CVE security release under an Akrites-controlled namespace, approved by the **SIRT Director**, with the Governing Board informed, as a last resort ([MoLR Policy](../policies/molr-policy.md) §5.2).
 
 Mechanics and cautions:
 
