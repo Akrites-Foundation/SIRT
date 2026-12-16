@@ -50,7 +50,7 @@ We rely on the following labels, and their definitions:
 | `action: need-SIRT-review` | Anything else the Member engineer wants the Akrites Case Coordinator's eyes on: changes they propose to the patch or report before it goes to upstream, if they would rather not make them themselves; questions about the issue. The Akrites Case Coordinator reviews first, and takes it to the Akrites SIRT Director only if a decision is needed. | Akrites Case Coordinator |
 | `action: need-more-artifacts` | Something is missing. Use it when there is not enough information to validate the report (the Finder is asked), or when there is no usable draft patch and the Member engineer cannot generate one. The comment on the issue says what is missing. | Finder (missing information); Akrites Case Coordinator (patch) |
 | `action: public-intake-report` | For post-triaged issues identified as non-vulnerabilities (hardening, defense-in-depth, non-security bugs) and can be filed publicly upstream. Anything that is a vulnerability goes through the private upstream submission path. | Akrites SIRT |
-| `triage:already-fixed-upstream` | The Member engineer confirmed that the upstream project has already fixed the reported issue. The assessment note records the fixed version and the commit or link. Apply it before closing the issue. | Member engineer proposes, Akrites Case Coordinator applies |
+| `already-fixed-upstream` | The Member engineer confirmed that the upstream project has already fixed the reported issue. The assessment note records the fixed version and the commit or link. Apply it before closing the issue. | Member engineer proposes, Akrites Case Coordinator applies |
 | `action: ready-for-submission` | Use this label once the issue has completed human validation and is ready to be sent to the upstream project. A Member engineer proposes it; the Akrites Case Coordinator reviews it and, if they agree, takes the case to the upstream maintainers. | Member engineer proposes, Akrites Case Coordinator confirms |
 | `submitted: not-acknowledged-yet` | Use this label once the issue has been sent to the upstream maintainers, but has yet to receive a receipt... this could be normal, but we want to make sure we do not let those linger | Akrites SIRT |
 | `submitted: delayed-upstream-acceptance` | issue has been reported upstream, but seems stuck or is taking additional time to be accepted, somewhere... This may be an additional step on the upstream maintainers' side (for example, their validation process), a lack of response, or anything else. Subjective, but should get attention once tagged. | Akrites SIRT |
@@ -70,7 +70,7 @@ flowchart TD
     %% --- assessment outcomes ---
     assess -->|missing information, or no usable patch| artifacts["action: need-more-artifacts"]
     assess -->|invalid / duplicate / wontfix| label-before-close[Apply the right label - 'invalid'/'duplicate'/'wontfix'] --> closed
-    assess -->|already fixed upstream| fixed-upstream["triage:already-fixed-upstream"] --> closed
+    assess -->|already fixed upstream| fixed-upstream["already-fixed-upstream"] --> closed
     assess -->|not a vulnerability: hardening / non-security bug| hardening["action: public-intake-report"]
     assess -->|inconclusive| sme["action: need-SME-review"]
     assess -->|proposed changes or questions for the Case Coordinator| sirt["action: need-SIRT-review"]
@@ -179,9 +179,9 @@ The Member engineer can propose the report be `action: ready-for-submission`. Th
 | **Hardening or defense in depth** | A weakness with no exploit path today. | `action: public-intake-report` |
 | **Non-security bug** | Wrong behavior, but no security boundary is crossed. | `action: public-intake-report` |
 | **Intended behavior, or outside the project's threat model** | The project documents the behavior, or the attacker already needs the access that would make the attack pointless. | `wontfix` or `invalid`, with the reason in the note |
-| **Already fixed upstream** | The upstream project has already fixed the reported issue, in a released version or a merged commit. | `triage:already-fixed-upstream` |
+| **Already fixed upstream** | The upstream project has already fixed the reported issue, in a released version or a merged commit. | `already-fixed-upstream` |
 
-For an already-fixed-upstream verdict, record the fixed version and the commit or link in the assessment note. Tell the Akrites Case Coordinator, who tells the reporter and applies `triage:already-fixed-upstream` before closing the issue.
+For an already-fixed-upstream verdict, record the fixed version and the commit or link in the assessment note. Tell the Akrites Case Coordinator, who tells the reporter and applies `already-fixed-upstream` before closing the issue.
 
 ### Definition of done for an assessment
 
