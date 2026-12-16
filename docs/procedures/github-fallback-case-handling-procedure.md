@@ -50,6 +50,7 @@ We rely on the following labels, and their definitions:
 | `action: need-SIRT-review` | Anything else the Member engineer wants the Akrites Case Coordinator's eyes on: changes they propose to the patch or report before it goes to upstream, if they would rather not make them themselves; questions about the issue. The Akrites Case Coordinator reviews first, and takes it to the Akrites SIRT Director only if a decision is needed. | Akrites Case Coordinator |
 | `action: need-more-artifacts` | Something is missing. Use it when there is not enough information to validate the report (the Finder is asked), or when there is no usable draft patch and the Member engineer cannot generate one. The comment on the issue says what is missing. | Finder (missing information); Akrites Case Coordinator (patch) |
 | `action: public-intake-report` | For post-triaged issues identified as non-vulnerabilities (hardening, defense-in-depth, non-security bugs) and can be filed publicly upstream. Anything that is a vulnerability goes through the private upstream submission path. | Akrites SIRT |
+| `triage:already-fixed-upstream` | The Member engineer confirmed that the upstream project has already fixed the reported issue. The assessment note records the fixed version and the commit or link. Apply it before closing the issue. | Member engineer proposes, Akrites Case Coordinator applies |
 | `action: ready-for-submission` | Use this label once the issue has completed human validation and is ready to be sent to the upstream project. A Member engineer proposes it; the Akrites Case Coordinator reviews it and, if they agree, takes the case to the upstream maintainers. | Member engineer proposes, Akrites Case Coordinator confirms |
 | `submitted: not-acknowledged-yet` | Use this label once the issue has been sent to the upstream maintainers, but has yet to receive a receipt... this could be normal, but we want to make sure we do not let those linger | Akrites SIRT |
 | `submitted: delayed-upstream-acceptance` | issue has been reported upstream, but seems stuck or is taking additional time to be accepted, somewhere... This may be an additional step on the upstream maintainers' side (for example, their validation process), a lack of response, or anything else. Subjective, but should get attention once tagged. | Akrites SIRT |
@@ -69,6 +70,7 @@ flowchart TD
     %% --- assessment outcomes ---
     assess -->|missing information, or no usable patch| artifacts["action: need-more-artifacts"]
     assess -->|invalid / duplicate / wontfix| label-before-close[Apply the right label - 'invalid'/'duplicate'/'wontfix'] --> closed
+    assess -->|already fixed upstream| fixed-upstream["triage:already-fixed-upstream"] --> closed
     assess -->|not a vulnerability: hardening / non-security bug| hardening["action: public-intake-report"]
     assess -->|inconclusive| sme["action: need-SME-review"]
     assess -->|proposed changes or questions for the Case Coordinator| sirt["action: need-SIRT-review"]
@@ -160,8 +162,8 @@ The Member engineer can propose the report be `action: ready-for-submission`. Th
 | --- | --- | --- |
 | E1 | **Accept or decline** the assignment within 2 business days. If you cannot take it, say so and name someone who can. | You have accepted, or the Akrites Case Coordinator knows to find someone else. |
 | E2 | **Check it is complete.** It needs the affected project, a version or commit, the impact, and steps to reproduce. If something is missing, comment with the exact list and set `action: need-more-artifacts`. | You have what you need, or you are waiting on the reporter. |
-| E3 | **Check for duplicates.** Search the open and closed issues in the private repositories, and the upstream project's issues and security advisories. If it is a duplicate, link the original and tell the Akrites Case Coordinator. If the reporter found it independently, the Akrites Case Coordinator follows [Play 13 (co-finder)](../playbooks/communications-playbook.md). | You have recorded what you searched and found. |
-| E4 | **Make the first-pass call** using the table below. If you are not sure, set `action: need-SME-review`. For anything that is not a vulnerability, write the verdict and reason in the note and tell the Akrites Case Coordinator, who tells the reporter and applies the label. | The note records one of the four verdicts. |
+| E3 | **Check for duplicates.** Search the open and closed issues in the private repositories, and the upstream project's issues and security advisories. If it is a duplicate, link the original and tell the Akrites Case Coordinator. If the reporter found it independently, the Akrites Case Coordinator follows [Play 13 (co-finder)](../playbooks/communications-playbook.md). If the upstream project has already fixed the issue, see the already-fixed-upstream verdict in E4. | You have recorded what you searched and found. |
+| E4 | **Make the first-pass call** using the table below. If you are not sure, set `action: need-SME-review`. For anything that is not a vulnerability, write the verdict and reason in the note and tell the Akrites Case Coordinator, who tells the reporter and applies the label. | The note records one of the five verdicts. |
 | E5 | **Reproduce it.** Use an isolated environment (a container, a VM, or a sanitizer build). Record what you ran and what you saw. If you cannot reproduce it, say exactly what you tried and ask the reporter for what is missing (`action: need-more-artifacts`). | Status is `reproduced` or `not reproduced`, with the environment and a one-line note. |
 | E6 | **Confirm the affected versions and root cause.** Give an exact commit or version, not only a range. Say which versions you confirmed by running them and which you inferred from reading the code. Name the root cause as a CWE. | Versions and CWE are in the note. |
 | E7 | **Check the threat model.** Find the project's threat model or security policy, if it has one. Say whether the issue is inside it, and link what you used. If the project has none, say so. | The note says inside, outside, or no threat model found. |
@@ -177,14 +179,15 @@ The Member engineer can propose the report be `action: ready-for-submission`. Th
 | **Hardening or defense in depth** | A weakness with no exploit path today. | `action: public-intake-report` |
 | **Non-security bug** | Wrong behavior, but no security boundary is crossed. | `action: public-intake-report` |
 | **Intended behavior, or outside the project's threat model** | The project documents the behavior, or the attacker already needs the access that would make the attack pointless. | `wontfix` or `invalid`, with the reason in the note |
+| **Already fixed upstream** | The upstream project has already fixed the reported issue, in a released version or a merged commit. | `triage:already-fixed-upstream` |
 
-> **Open question:** reports that are already fixed upstream are not covered by the verdicts above, and how to handle and label them is under discussion. See the pull request that added this note.
+For an already-fixed-upstream verdict, record the fixed version and the commit or link in the assessment note. Tell the Akrites Case Coordinator, who tells the reporter and applies `triage:already-fixed-upstream` before closing the issue.
 
 ### Definition of done for an assessment
 
 An assessment is done when all of these are true:
 
-- [ ] The note records the verdict: vulnerability, hardening, non-security bug, or intended behavior.
+- [ ] The note records the verdict: vulnerability, hardening, non-security bug, intended behavior, or already fixed upstream.
 - [ ] The duplicate check is recorded.
 - [ ] For a vulnerability: reproduction status, affected versions, CWE, CVSS v4.0 vector and score, severity label, threat-model check and provisional SSVC outcome are all in the note.
 - [ ] The Member engineer has proposed the next `action:` label, and the Akrites Case Coordinator has applied the `severity:` label.
@@ -199,8 +202,9 @@ Post this as a comment on the issue. Copy it and fill it in.
 Assessment note: <issue>
 Assessed by: <member engineer name>   Date: <date>
 
-Verdict: <vulnerability | hardening | non-security bug | intended behavior>
+Verdict: <vulnerability | hardening | non-security bug | intended behavior | already fixed upstream>
 Why: <two or three sentences; link the threat model or documentation used>
+Fixed upstream (only for already fixed upstream): <fixed version>; <commit or link>
 
 Duplicate check: <where you searched; result>
 Exploited in the wild: <yes, with evidence | no evidence found>
