@@ -1,4 +1,4 @@
-# Member Engineering Roles and Requirements Guidelines
+# Akrites Roles and Requirements Guidelines
 
 **Type:** Guidelines\
 **Owner:** Akrites SIRT\
@@ -234,3 +234,4 @@ These items are owned by the SIRT Director unless another owner is named.
 | Version | Date | Change |
 | --- | --- | --- |
 | 0.1 | 2026-12-17 | Initial draft. |
+| 0.2 | 2026-12-18 | Renamed from "Member Engineering Roles and Requirements Guidelines". The document defines every Akrites role, not only member engineering. |
