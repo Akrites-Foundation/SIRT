@@ -81,13 +81,13 @@ Need-to-know must be **demonstrable and case-specific**, not inferred from role,
 
 **Satisfied by all of:**
 
-1. **Verified named individual.** A real, named human — never a shared, role, team, or distribution account. Identity is verified by the sponsor's vouching plus an employer email address.
+1. **Verified named individual.** A real, named human — never a shared, role, team, or distribution account. Identity is verified by the sponsor's vouching plus an employer email address. **For an engineer of a Member, or that Member's authorized and approved delegate, the sponsor's vouching is the vetting done by the Member's PSIRT lead. The Akrites Case Coordinator relies on it and does not repeat it.** **For a nominee of a delegated authority or a partner, the vouching is the sponsoring organization's vetting (see §3, prerequisite 4).**
 2. **Confirmed affiliation.** The person is one of the following:
    - an engineer of an Akrites member organization, or that member's authorized and approved delegate;
    - an engineer of a designated upstream security team for the affected project; or
    - a nominee of a delegated authority (e.g., a coordinating body such as CISA, or the affected maintainer) for this specific case.
    - the **Finder of this case** (Tier 0), whose identity is verified to the extent needed to communicate securely. A Finder's sponsor of record is the Finder themself (or their organization, if they reported on its behalf). Anonymous Finders are not read in to the case workspace; the SIRT relays information to them through the reporting channel.
-3. **An accountable sponsor of record.** A named sponsoring organization that vouches for the individual and to which conduct and embargo obligations attach.
+3. **An accountable sponsor of record.** A named sponsoring organization that vouches for the individual and to which conduct and embargo obligations attach. **An upstream maintainer or security team member's sponsor of record is their project, and the Finder's is the Finder (see item 2). Neither needs a separate sponsor.**
 4. **Exclusion check clear.** The SIRT has affirmatively asked and answered: *is there anyone who should specifically not be read in?* — covering conflicts of interest, competitive or antitrust sensitivity, prior embargo breach, sanctions or legal bars, and case-specific sensitivities.
 
 **Gate 3 is about identity and accountability; §3 is about controls.** Gate 3 asks *who is this person and who answers for them*. The Prerequisites ask *what has this person signed, enabled, and been authorized for*. Both are required.
@@ -106,22 +106,22 @@ Need-to-know must be **demonstrable and case-specific**, not inferred from role,
 Every person, regardless of tier, must have all of the following before access is enabled. **No prerequisite, no access — even if all three gates in §2 are met.**
 
 1. **A verified, named identity** — an individual, never a shared or role account.
-2. **Hardware-key 2FA** enabled on the Akrites environment.
-3. **Agreements on file** — acceptance of the Read-In Notice (embargo and confidentiality acknowledgement), the Akrites Code of Conduct, and the antitrust acknowledgment under the [Linux Foundation Antitrust Policy](https://www.linuxfoundation.org/antitrust-policy).
-4. **A sponsor** — a member organization vouching for them, or a delegated authority (e.g., a coordinating body such as CISA, or the affected maintainer) nominating them for a specific case.
+2. **Hardware-key 2FA — suspended for now.** Not required for any person or tier. It may be added back later if the need arises.
+3. **Agreements on file** — acceptance of the Read-In Notice (embargo and confidentiality acknowledgement) by the individual, and acceptance of the Akrites Code of Conduct and the antitrust acknowledgment under the [Linux Foundation Antitrust Policy](https://www.linuxfoundation.org/antitrust-policy) by the person's organization. **A Member accepts the Code of Conduct and the antitrust acknowledgment once, in the Member Agreement (the antitrust duty is in its §10(a)), for all of its engineers. The Member Agreement also covers confidentiality and the Traffic Light Protocol (Akrites Charter §3(e)): the Member adopts TLP 2.0, keeps Confidential Information within the sharing boundaries of its label, and answers to the Governing Board for violations. Any other sponsoring organization accepts the Code of Conduct and the antitrust acknowledgment once, when it is enrolled. Where the sponsor of record is an individual (a Finder acting for themselves), the individual accepts them. An upstream maintainer accepts them once, with their first Read-In Notice, and the acceptance is kept on the roster and reused while the record is current (§7). Where a maintainer cannot sign, §10 applies.** The individual still acknowledges the Read-In Notice for each case before access is enabled (§6), because the Notice carries that case's embargo and handling rules.
+4. **A sponsor** — a member organization vouching for them, or a delegated authority (e.g., a coordinating body such as CISA, or the affected maintainer) nominating them for a specific case. **For an engineer of a Member, the Member's PSIRT lead vets the engineer. A Member is responsible for vetting the associates it provides to Akrites to work on cases.** **For a nominee of a delegated authority or a distribution or coordination partner, the sponsoring organization is responsible for vetting the people it nominates, as a Member is for its engineers. The SIRT vets the sponsor's named contact when the sponsor is enrolled, and may rely on that vetting for Gate 3. The SIRT may decline any nominee.**
 5. **Authorization from the SIRT**, and access granted to the specific incident.
 
-**Finders.** A Finder (Tier 0) needs prerequisites 1, 3 and 5 only; hardware-key 2FA is required only if the Finder is given access to the case repository or issue.
+**Finders.** A Finder (Tier 0) needs prerequisites 1, 3 and 5 only.
 
 **Automatic invitations.** The SIRT invites each impacted Member's PSIRT lead automatically, based on the Member's prioritized package list. The invitation does not grant access: the lead still meets every prerequisite above, including acceptance of the Read-In Notice, before access is enabled.
 
-**Upstream maintainers (Tier 1.5).** An upstream maintainer or security team member needs prerequisites 1, 3 and 5 only. Hardware-key 2FA is required only if they are given access to an Akrites case repository or issue. Where prerequisite 3 cannot be met because the project's published policy does not allow its maintainers to sign agreements, see §10.
+**Upstream maintainers (Tier 1.5).** An upstream maintainer or security team member needs prerequisites 1, 3 and 5 only. Where prerequisite 3 cannot be met because the project's published policy does not allow its maintainers to sign agreements, see §10.
 
 ### 3.1 Emergency Read-In
 
-The SIRT may grant **temporary, time-bounded** access to an external SME sponsored directly by an active maintainer or an Akrites member organization, using fast electronic agreements where possible and software-based TOTP/MFA, for **up to 72 hours** while hardware-key logistics are processed. Sponsorship is not limited by membership level.
+The SIRT may grant **temporary, time-bounded** access to an external SME sponsored directly by an active maintainer or an Akrites member organization, using fast electronic agreements where possible, for **up to 72 hours** while the full agreements are processed. Sponsorship is not limited by membership level.
 
-Emergency Read-In relaxes the *mechanism* of prerequisites 2 and 3 — it does **not** relax the Three-Gate Test, the sponsor requirement, the exclusion check, or logging. Access lapses automatically at 72 hours unless the full prerequisites are complete.
+Emergency Read-In relaxes the *mechanism* of prerequisite 3 — it does **not** relax the Three-Gate Test, the sponsor requirement, the exclusion check, or logging. Access lapses automatically at 72 hours unless the full prerequisites are complete.
 
 ---
 
@@ -194,7 +194,7 @@ Every read-in meets these requirements. The steps for doing it are in the [Read-
 - **Nominated with a stated role.** The Finder, WG, maintainer, or delegated authority proposes the person and the sanctioned role they will perform.
 - **Verified and approved by the Akrites Case Coordinator**, who records each of the three gates (§2), confirms the prerequisites (§3), and completes the exclusion check. The Finder and maintainer are consulted on Tier 0, 1 and 1.5 additions; they do not hold a veto. In a declared Crit-Sit, the Incident Commander approves, on the Akrites Case Coordinator's verification (§13).
 - **Tier assigned under §5**, with the rationale recorded.
-- **Acknowledged first.** The read-in is sent from the SIRT and the individual must acknowledge it **before** access is enabled.
+- **Acknowledged first.** The read-in is sent from the SIRT and the individual must acknowledge it **before** access is enabled. An upstream maintainer whose acknowledged Notice is on record and current (§7) is instead sent the case details and does not sign again.
 - **Scoped.** Access covers that single case's private repository and issue — nothing else.
 - **Logged and time-bound.** Every read-in is recorded in the case read-in log and given an expiry (§8).
 
@@ -204,7 +204,7 @@ Every read-in meets these requirements. The steps for doing it are in the [Read-
 
 Working Groups are convened as needed; there are no standing Working Groups (see the [Working Group Governance Policy](wg-governance-policy.md)). Read-in to a WG follows the same rules as read-in to a case.
 
-- Only member engineers — employees of Akrites member organizations and their authorized and approved delegates — are eligible to participate.
+- Only member engineers — employees of Akrites member organizations and their authorized and approved delegates — are eligible to participate. The Member's PSIRT lead vets each engineer and delegate the Member provides; the Member is responsible for vetting the associates it provides to Akrites to work on cases.
 - **Contribution is a condition of participation.** Access is granted to people who can actively collaborate to develop and vet a solution to the issue.
 - **All three gates in §2 apply**, evaluated against the WG's focus area; all §3 prerequisites are required.
 - A participant's expertise is entered in the **Security Rolodex** so the SIRT understands who is available to pull into future cases. Access is always gated by the SIRT and the particulars of a given incident.
@@ -215,6 +215,8 @@ Working Groups are convened as needed; there are no standing Working Groups (see
 **Members' PSIRT leads.** A Member's PSIRT lead is vetted when the Member joins Akrites. For a case that affects the Member's packages, the Akrites Case Coordinator may rely on that vetting to satisfy **Gate 2** and **Gate 3**, as for any other person already vetted. All §3 prerequisites still apply.
 
 **Reduced paperwork for people already vetted.** A person who was vetted for earlier WG work, and is recognized for their contributions and domain expertise, is expected to receive read-in approval quickly. For such a person the Akrites Case Coordinator may rely on the earlier record to satisfy **Gate 2** (capacity, already assessed for the domain) and **Gate 3** (identity and affiliation, already verified), and on the §3 prerequisites already on file, provided the record is current. **Gate 1 is always assessed fresh**, against the specific case, and the exclusion check is always re-run. This is a reduction in paperwork, not a waiver of a gate (§2.1).
+
+**Upstream maintainers.** A maintainer's verified identity and acknowledged Read-In Notice (or, under §10, the project's recorded terms) are kept on the Akrites roster and may be reused for later cases while the record is current: it was verified within the last 12 months, the maintainer is still with the same project, the contact channel is still verified, and the Notice terms have not changed. Any change, or 12 months without verification, ends currency and the full §6 read-in applies. For each case the Akrites Case Coordinator still assesses **Gate 1** fresh, re-runs the exclusion check, and the SIRT authorizes the read-in. The maintainer is sent the case details (repository, channels, embargo date) and does not sign again. This reduces paperwork and waives no gate (§2.1).
 
 People whose earlier record is out of date, or who have been unresponsive or not contributing for an extended period, follow the full §6 vetting.
 
@@ -267,7 +269,7 @@ Exceptions are handled case-by-case. Each is time-bounded, justified, approved b
 - Anyone read in to the case — participant, WG member, or staff — who discovers a breach **must promptly notify the SIRT**.
 - **An embargo break results in immediate suspension of access.** The Governing Board decides on permanent removal. An accidental break that the participant promptly self-reports is reviewed blamelessly.
 - The SIRT coordinates the response and escalates the violation to the Governing Board, which holds final authority for permanent revocation or further administrative action. The steps are in the [Read-In Procedure](../procedures/read-in-procedure.md), and the incident response to the break itself is in the [Embargo Break Playbook](../playbooks/embargo-break-playbook.md).
-- Where the person who broke the embargo is an Akrites Member's representative, the Charter's process applies in addition: violations are reported to the Governing Board, the Chair or a Co-Chair may suspend the Member, and the Member may appeal to the Linux Foundation (Akrites Charter §1(e)(iii)–(iv)).
+- Where the person who broke the embargo is an Akrites Member's representative, or the Member's vetting of that person was inadequate, the Charter's process applies in addition: violations are reported to the Governing Board, the Chair or a Co-Chair may suspend the Member, and the Member may appeal to the Linux Foundation (Akrites Charter §1(e)(iii)–(iv)).
 
 ---
 
