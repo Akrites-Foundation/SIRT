@@ -126,6 +126,6 @@ The projects Akrites works with today, and the type of each, are in the [Upstrea
 
 ## 8. Open items
 
-1. **Report the MoLR Policy change.** Version 1.6 of the MoLR Policy moves the recusal and dependency rules here from this process and adds the Chief Technology Officer as the last approver. Report it to the Governing Board. Define the Chief Technology Officer title, which version 1.3 removed as undefined. *(SIRT Director)*
+1. **Define the Chief Technology Officer.** Version 1.6 of the MoLR Policy moves the recusal and dependency rules here from this process and adds the Chief Technology Officer as the last approver. Version 1.3 had removed the title as undefined, so define it (for example in the Glossary) before v1.6 is approved. *(SIRT Director)*
 2. **Confirm the register.** Check each project, the agreements status and the joint work noted in the [Upstream Maintainer Register](../reference/upstream-maintainer-register.md). *(Akrites SIRT)*
 3. **Other partners.** Government, clearinghouse and distribution partners are not covered here. They need their own treatment. *(SIRT Director)*
