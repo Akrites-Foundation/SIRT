@@ -51,7 +51,7 @@ If the record is out of date, or the person has been unresponsive or not contrib
 
 When an upstream maintainer has been read in before, the coordinator may reuse their roster record.
 
-1. Check the roster record is current: the maintainer is still with the same project, the contact channel is verified, and the Notice terms have not changed. For a maintainer who cannot sign (§7), check the project's recorded terms still apply.
+1. Check the roster record is current: it was verified within the last 12 months, the maintainer is still with the same project, the contact channel is still verified, and the Notice terms have not changed. If any of these fails, follow the full §2. For a maintainer who cannot sign (§7), check the project's recorded terms still apply.
 2. If so, rely on the record for the verified identity and the acknowledged Notice.
 3. **Assess Gate 1 fresh**, against this case. **Re-run the exclusion check.**
 4. Send the maintainer the case details (repository, channels, embargo date). They do not sign again.
