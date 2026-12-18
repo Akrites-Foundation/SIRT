@@ -25,6 +25,7 @@ Titles follow `<Subject> <Type>`, and filenames follow `<subject>-<type>.md` in 
 ## Processes
 - [CVD Process](processes/cvd-process.md)
 - [Multi-Party Coordination Process](processes/multi-party-coordination-process.md)
+- [Upstream Maintainer Relationship Process](processes/upstream-maintainer-relationship-process.md)
 
 ## Procedures
 - [Read-In Procedure](procedures/read-in-procedure.md)
@@ -54,6 +55,7 @@ Titles follow `<Subject> <Type>`, and filenames follow `<subject>-<type>.md` in 
 - [TAP Intake API Specification](reference/tap-intake-api-specification.md) (members)
 - [TAP Member Portal API Specification](reference/tap-member-portal-api-specification.md) (members)
 - [Read-In Engineer Quick Reference](reference/read-in-engineer-quick-reference.md)
+- [Upstream Maintainer Register](reference/upstream-maintainer-register.md)
 - [Read-In Process Diagram](reference/read-in-process-diagram.svg)
 - [Member Engineering Demo](reference/Member%20Engineering%20Demo/README.md) — training recording and script for Member engineers
 
@@ -107,6 +109,8 @@ Titles follow `<Subject> <Type>`, and filenames follow `<subject>-<type>.md` in 
 | [TAP Member Portal API Specification](reference/tap-member-portal-api-specification.md) | Reference | SIRT Director | Draft — for Akrites SIRT review |
 | [CVD Process](processes/cvd-process.md) | Process | SIRT Director | Draft — for Akrites SIRT review |
 | [Multi-Party Coordination Process](processes/multi-party-coordination-process.md) | Process | SIRT Director | Draft — for Akrites SIRT review |
+| [Upstream Maintainer Relationship Process](processes/upstream-maintainer-relationship-process.md) | Process | SIRT Director | Draft — for Akrites SIRT review |
+| [Upstream Maintainer Register](reference/upstream-maintainer-register.md) | Reference | SIRT Director | Draft — for Akrites SIRT review |
 | [Communications Playbook](playbooks/communications-playbook.md) | Playbook | SIRT Director | Draft — for Akrites SIRT review |
 | [Upstream Engagement Guidelines](guidelines/upstream-engagement-guidelines.md) | Guidelines | SIRT Director | Draft — for Akrites SIRT review |
 | [Public Disclosure Guidelines](guidelines/public-disclosure-guidelines.md) | Guidelines | SIRT Director | Draft — for Akrites SIRT review |
