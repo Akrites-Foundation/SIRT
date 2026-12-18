@@ -194,7 +194,7 @@ Every read-in meets these requirements. The steps for doing it are in the [Read-
 - **Nominated with a stated role.** The Finder, WG, maintainer, or delegated authority proposes the person and the sanctioned role they will perform.
 - **Verified and approved by the Akrites Case Coordinator**, who records each of the three gates (§2), confirms the prerequisites (§3), and completes the exclusion check. The Finder and maintainer are consulted on Tier 0, 1 and 1.5 additions; they do not hold a veto. In a declared Crit-Sit, the Incident Commander approves, on the Akrites Case Coordinator's verification (§13).
 - **Tier assigned under §5**, with the rationale recorded.
-- **Acknowledged first.** The read-in is sent from the SIRT and the individual must acknowledge it **before** access is enabled.
+- **Acknowledged first.** The read-in is sent from the SIRT and the individual must acknowledge it **before** access is enabled. An upstream maintainer whose acknowledged Notice is on record and current (§7) is instead sent the case details and does not sign again.
 - **Scoped.** Access covers that single case's private repository and issue — nothing else.
 - **Logged and time-bound.** Every read-in is recorded in the case read-in log and given an expiry (§8).
 
@@ -215,6 +215,8 @@ Working Groups are convened as needed; there are no standing Working Groups (see
 **Members' PSIRT leads.** A Member's PSIRT lead is vetted when the Member joins Akrites. For a case that affects the Member's packages, the Akrites Case Coordinator may rely on that vetting to satisfy **Gate 2** and **Gate 3**, as for any other person already vetted. All §3 prerequisites still apply.
 
 **Reduced paperwork for people already vetted.** A person who was vetted for earlier WG work, and is recognized for their contributions and domain expertise, is expected to receive read-in approval quickly. For such a person the Akrites Case Coordinator may rely on the earlier record to satisfy **Gate 2** (capacity, already assessed for the domain) and **Gate 3** (identity and affiliation, already verified), and on the §3 prerequisites already on file, provided the record is current. **Gate 1 is always assessed fresh**, against the specific case, and the exclusion check is always re-run. This is a reduction in paperwork, not a waiver of a gate (§2.1).
+
+**Upstream maintainers.** A maintainer's verified identity and acknowledged Read-In Notice (or, under §10, the project's recorded terms) are kept on the Akrites roster and may be reused for later cases while the record is current: the maintainer is still with the same project, the contact channel is verified, and the Notice terms have not changed. For each case the Akrites Case Coordinator still assesses **Gate 1** fresh, re-runs the exclusion check, and the SIRT authorizes the read-in. The maintainer is sent the case details (repository, channels, embargo date) and does not sign again. This reduces paperwork and waives no gate (§2.1).
 
 People whose earlier record is out of date, or who have been unresponsive or not contributing for an extended period, follow the full §6 vetting.
 

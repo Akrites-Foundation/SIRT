@@ -25,7 +25,7 @@ Follow these steps for each person, for each case.
 2. **Verify.** The Akrites Case Coordinator evaluates and records **each of the three gates** (policy §2), confirms all prerequisites (policy §3), and completes the exclusion check. For an engineer of a Member, the Member's PSIRT lead has vetted the engineer, and the Case Coordinator relies on that for Gate 3 (policy §2). A nomination that is unclear is returned for more information. It is not approved provisionally.
 3. **Approve.** The Akrites Case Coordinator approves. In a declared Crit-Sit, the Incident Commander approves, on the Akrites Case Coordinator's verification in step 2 ([Crit-Sit Playbook §2](../playbooks/crit-sit-playbook.md#2-roles)). Consult the Finder and the maintainer on Tier 0, 1 and 1.5 additions. They are consulted, not asked for a veto.
 4. **Assign tier.** Apply policy §5 and record the reason for the tier chosen.
-5. **Acknowledge.** Send the [Read-In Notice](../../templates/case-read-in-notice-template.md) from the SIRT. The individual must acknowledge it **before** access is enabled.
+5. **Acknowledge.** Send the [Read-In Notice](../../templates/case-read-in-notice-template.md) from the SIRT. The individual must acknowledge it **before** access is enabled. For an upstream maintainer with a current record, see §3A: send the case details instead.
 6. **Grant scoped access.** Give access to that single case's private repository and issue, and nothing else.
 7. **Log it.** Record in the case read-in log: who, sponsoring organization, role, tier, gate-by-gate determination, approved by, and expiry.
 8. **Time-bound.** Set the access to expire (see §5 of this procedure).
@@ -44,6 +44,20 @@ Working Groups are convened as needed (see the [Working Group Governance Policy]
 4. Continue from step 4 of §2.
 
 If the record is out of date, or the person has been unresponsive or not contributing for an extended period, follow the full §2.
+
+---
+
+## 3A. Returning upstream maintainers
+
+When an upstream maintainer has been read in before, the coordinator may reuse their roster record.
+
+1. Check the roster record is current: the maintainer is still with the same project, the contact channel is verified, and the Notice terms have not changed. For a maintainer who cannot sign (§7), check the project's recorded terms still apply.
+2. If so, rely on the record for the verified identity and the acknowledged Notice.
+3. **Assess Gate 1 fresh**, against this case. **Re-run the exclusion check.**
+4. Send the maintainer the case details (repository, channels, embargo date). They do not sign again.
+5. Continue from step 4 of §2, and record in the log that the Notice acknowledgment was reused, with its original date.
+
+If the record is out of date, follow the full §2.
 
 ---
 
