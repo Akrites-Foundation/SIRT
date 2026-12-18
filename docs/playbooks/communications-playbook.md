@@ -316,7 +316,7 @@ Your expertise in {area} is needed on a coordinated, embargoed security case. Be
 details we need to confirm:
 - You accept the TLP handling for your tier (TLP:RED for intake material; TLP:AMBER+STRICT for case material), no forwarding, no PoC outside the case repo.
 - Your access is scoped to {scope} and time-boxed until {date/milestone}.
-- {Any org-vetting / hardware-2FA / access prerequisites}.
+- {Any org-vetting / access prerequisites}.
 
 Reply to accept the attached Read-In Notice and we'll provision access to {case repo/channel}. Access is revoked when the
 work concludes.

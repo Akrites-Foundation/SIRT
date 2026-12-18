@@ -22,7 +22,7 @@ The Read-In Policy says who may be read in, to which tier, and under what limits
 Follow these steps for each person, for each case.
 
 1. **Nominate.** The Finder, WG, maintainer, or delegated authority proposes a person and states which sanctioned role they will perform (policy §2, Gate 2). The nomination includes the written statement of need required by Gate 1.
-2. **Verify.** The Akrites Case Coordinator evaluates and records **each of the three gates** (policy §2), confirms all prerequisites (policy §3), and completes the exclusion check. A nomination that is unclear is returned for more information. It is not approved provisionally.
+2. **Verify.** The Akrites Case Coordinator evaluates and records **each of the three gates** (policy §2), confirms all prerequisites (policy §3), and completes the exclusion check. For an engineer of a Member, the Member's PSIRT lead has vetted the engineer, and the Case Coordinator relies on that for Gate 3 (policy §2). A nomination that is unclear is returned for more information. It is not approved provisionally.
 3. **Approve.** The Akrites Case Coordinator approves. In a declared Crit-Sit, the Incident Commander approves, on the Akrites Case Coordinator's verification in step 2 ([Crit-Sit Playbook §2](../playbooks/crit-sit-playbook.md#2-roles)). Consult the Finder and the maintainer on Tier 0, 1 and 1.5 additions. They are consulted, not asked for a veto.
 4. **Assign tier.** Apply policy §5 and record the reason for the tier chosen.
 5. **Acknowledge.** Send the [Read-In Notice](../../templates/case-read-in-notice-template.md) from the SIRT. The individual must acknowledge it **before** access is enabled.
@@ -52,9 +52,9 @@ If the record is out of date, or the person has been unresponsive or not contrib
 Use this only for an external SME sponsored directly by an active maintainer or an Akrites member organization, when the full prerequisites cannot be finished in time.
 
 1. Complete the Three-Gate Test, the sponsor check, the exclusion check and logging exactly as in §2. None of these is relaxed.
-2. Collect fast electronic agreements in place of the full agreements, and enable software-based TOTP/MFA in place of hardware-key 2FA.
+2. Collect fast electronic agreements in place of the full agreements.
 3. Log the access as **Emergency**, with an expiry **no later than 72 hours** from the grant.
-4. Start the hardware-key and full-agreement steps at once.
+4. Start the full-agreement steps at once.
 5. If they are not complete at 72 hours, access lapses. Confirm it was removed and log that.
 
 ---
@@ -115,7 +115,7 @@ Use this when an upstream maintainer's published policy says they do not sign ND
 2. Record the project's own confidentiality and embargo terms in the case read-in log, next to the maintainer's entry.
 3. Send the [Read-In Notice](../../templates/case-read-in-notice-template.md) **for information only**, and say so in the message.
 4. Share only what those terms allow. If they do not cover something, do not share it. Ask the SIRT Director.
-5. Complete the Three-Gate Test, the exclusion check, tier placement, logging and expiry as in §2. Enable hardware-key 2FA only if they are given access to an Akrites case repository or issue.
+5. Complete the Three-Gate Test, the exclusion check, tier placement, logging and expiry as in §2.
 
 ---
 

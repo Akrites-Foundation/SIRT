@@ -69,8 +69,6 @@ Use **only** the case channels below. Do not discuss this case on general Slack,
 - **Formal notices — {{NOTICE_CONTACT}}**
   The Akrites Case Coordinator's signed email, for formal notices and announcements. Signed and encrypted email is encouraged.
 
-Access requires hardware-key two-factor authentication.
-
 ---
 
 ## 5. Handling rules

@@ -24,7 +24,7 @@
 2. **Named Parties Only**: Discuss a case *only* with individuals explicitly read into that specific case. Un-read-in individuals do not exist with respect to the case.
 3. **Work Stays Private**: All technical artifacts reside in the WG's private repository until formal upstream coordination at public disclosure. Never commit fixes to public forks or branches ahead of time.
 4. **No Sensitive Artifacts in Chat or Email**: Never paste exploit code, PoCs, or raw patches into Slack or unencrypted email. Use private repository attachments.
-5. **Environment Containment & 2FA**: Hardware-key 2FA is required for repository access. Do not copy Case Material to personal accounts or unapproved local machines.
+5. **Environment Containment**: Do not copy Case Material to personal accounts or unapproved local machines.
 6. **Immediate Embargo Break Escalation**: Report any suspected or actual embargo break to the SIRT immediately. Embargo breaches result in immediate access suspension; the Governing Board decides on permanent removal (Read-In Policy §11).
 
 ---
@@ -45,7 +45,6 @@ The SIRT provisions one private **GitHub repository** for each new WG. WG discus
 3. **Announce Internally**: Post an announcement in `#all-akrites` calling for qualified member participation.
 4. **Leadership**: The Akrites Case Coordinator for the case chairs the WG. A Co-Chair is optional, and is a Member engineer with expertise in the matter ([Governance Policy](../policies/wg-governance-policy.md) §3.3).
 5. **Agree on Cadence**: Establish working norms (e.g., async repository tracking plus short weekly syncs) and assign functional roles (analysis, patching, testing).
-6. **Verify Access**: Ensure all members complete hardware-key 2FA setup.
 
 ---
 
@@ -58,7 +57,7 @@ Working Group members **cannot** add individuals directly to the repository or i
    * **Need-to-Know**: Case or domain genuinely requires their specific expertise.
    * **Capacity to Contribute**: Candidate will actively analyze/patch, test, or stage fixes.
 2. **Submit Nomination**: Email **`SIRT@Akrites.dev`** with the candidate's name, organizational affiliation, and assigned role.
-3. **SIRT Verification & Access**: The SIRT verifies prerequisites (2FA, signed agreements, Three-Gate Test) and grants scoped access.
+3. **SIRT Verification & Access**: The SIRT verifies prerequisites (signed agreements, Three-Gate Test) and grants scoped access.
 
 ---
 
