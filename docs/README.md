@@ -47,6 +47,7 @@ Titles follow `<Subject> <Type>`, and filenames follow `<subject>-<type>.md` in 
 - [Severity Scoring Guidelines](guidelines/severity-scoring-guidelines.md)
 - [AI Operations Guidelines](guidelines/ai-operations-guidelines.md)
 - [Upstream Engagement Guidelines](guidelines/upstream-engagement-guidelines.md)
+- [Member Engineering Roles and Requirements Guidelines](guidelines/member-engineering-roles-and-requirements-guidelines.md)
 
 ## Reference
 - [Glossary](reference/glossary.md) — includes how to contribute terms
@@ -116,3 +117,4 @@ Titles follow `<Subject> <Type>`, and filenames follow `<subject>-<type>.md` in 
 | [Public Disclosure Guidelines](guidelines/public-disclosure-guidelines.md) | Guidelines | SIRT Director | Draft — for Akrites SIRT review |
 | [Glossary](reference/glossary.md) | Reference | SIRT Director | Draft — for Akrites SIRT review |
 | [Member Onboarding and Offboarding Procedure](procedures/member-onboarding-and-offboarding-procedure.md) | Procedure | SIRT Director | Draft — for Akrites SIRT review |
+| [Member Engineering Roles and Requirements Guidelines](guidelines/member-engineering-roles-and-requirements-guidelines.md) | Guidelines | SIRT Director | Draft — for Akrites SIRT review |
