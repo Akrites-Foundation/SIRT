@@ -84,7 +84,7 @@ A maintainer relationship moves through the stages below. Stages 4.2 to 4.4 happ
 | A case opens and no relationship exists | Akrites Case Coordinator to relationship owner | The project and its reporting channel. The relationship owner makes first contact, or helps the Case Coordinator make it. |
 | The Case Coordinator starts the escalation ladder | Akrites Case Coordinator to SIRT Director and relationship owner | Notice that the ladder has started. The Case Coordinator keeps running it; the others help as needed. |
 | A MoLR engagement is proposed | Akrites Case Coordinator to SIRT Director | The request in the MoLR case issue, after the Case Coordinator has consulted the relationship owner. |
-| An approver has a dependency | The first approver to recuse to the next approver | The recusal and its reason, recorded in the MoLR case issue. If both the SIRT Director and the Technical Program Management Director are recused, whichever recused first tells the Chief Technology Officer. |
+| An approver has a dependency | The first approver to recuse to the next approver | The recusal and its reason, recorded in the MoLR case issue. If both the SIRT Director and the Technical Program Management Director are recused, whichever recused first tells the Chief Technology Officer. If the Chief Technology Officer is also recused, they tell the Executive Director. |
 | The case closes | None | The Case Coordinator closes, thanks the maintainer and updates the roster record. |
 | A relationship is to be paused or ended | Relationship owner to SIRT Director, then back | The recommendation, then the decision. The relationship owner tells the maintainer. |
 
@@ -126,6 +126,5 @@ The projects Akrites works with today, and the type of each, are in the [Upstrea
 
 ## 8. Open items
 
-1. **Define the Chief Technology Officer.** Version 1.6 of the MoLR Policy moves the recusal and dependency rules here from this process and adds the Chief Technology Officer as the last approver. Version 1.3 had removed the title as undefined, so define it (for example in the Glossary) before v1.6 is approved. *(SIRT Director)*
-2. **Confirm the register.** Check each project, the agreements status and the joint work noted in the [Upstream Maintainer Register](../reference/upstream-maintainer-register.md). *(Akrites SIRT)*
-3. **Other partners.** Government, clearinghouse and distribution partners are not covered here. They need their own treatment. *(SIRT Director)*
+1. **Confirm the register.** Check each project, the agreements status and the joint work noted in the [Upstream Maintainer Register](../reference/upstream-maintainer-register.md). *(Akrites SIRT)*
+2. **Other partners.** Government, clearinghouse and distribution partners are not covered here. They need their own treatment. *(SIRT Director)*
