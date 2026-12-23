@@ -56,9 +56,9 @@ Discover → Deduplicate & Triage → Validate → Coordination → Patch → Te
 
 ## The case record and workspace
 
-**Identifiers.** TAP already issues a **receipt** (`SUB-…`) for each submission, accepts an optional Member-supplied `external_id`, places the submission on a **vulnerability** (short handle `vuln_ref`, `VUL-…`), and coordinates that vulnerability's disclosure in a **case** (short handle `case_ref`); a case can hold several vulnerabilities, and a duplicate is merged into another vulnerability ([Member Portal API](../reference/tap-member-portal-api-specification.md)). This procedure uses the case handle as the tracking ID. In the fallback the ID is `ACT-<n>` (Akrites Case Tracking) on the issue in the private `AK-<project>` repository.
+**Identifiers.** TAP already issues a **receipt** (`SUB-…`) for each submission, accepts an optional Member-supplied `external_id`, places the submission on a **vulnerability** (short handle `vuln_ref`, `VUL-…`), and coordinates that vulnerability's disclosure in a **case** (short handle `case_ref`); a case can hold several vulnerabilities, and a duplicate is merged into another vulnerability ([Member Portal API](../reference/tap-member-portal-api-specification.md)). This procedure uses the case handle as the tracking ID. In the fallback the ID is `ACT-<n>` (Akrites Case Tracking) on the issue in the private `AK-<project>` repository. A case imported from the fallback gets a new TAP case handle, and its fallback ID is recorded as the submission's `external_id`. TAP handles also start with `ACT-`, and issue numbers repeat across repositories, so write a fallback ID with its repository: `AK-<project>-<n>` (`external_id` does not accept `#`).
 
-> **[TAP-Q01]** Needed from TAP developers: how case, vulnerability and project relate (one case per project?), where the case workspace (discussion, drafts, evidence) lives, and how cases opened in the GitHub fallback are imported into TAP with their `ACT-` ID, T0, state and history preserved.
+> **[TAP-Q01]** Needed from TAP developers: how case, vulnerability and project relate (one case per project?), where the case workspace (discussion, drafts, evidence) lives, and how cases opened in the GitHub fallback are imported into TAP with their T0, state and history preserved.
 
 **Case discussion** happens in the case itself. Cases do not get their own Slack channels, and no private GitHub Security Advisory is opened for a case. Everything private (case, patch, reproducer, evidence) stays in the case workspace, never in a public repository.
 
@@ -467,7 +467,7 @@ Next step: <state you recommend>   Open questions: <anything left>
 
 ## If TAP is unavailable
 
-Use the [GitHub Fallback Case Handling Procedure](github-fallback-case-handling-procedure.md). It is temporary and only a stopgap. When TAP returns, cases opened in the fallback are imported into TAP and continue from their current state.
+Use the [GitHub Fallback Case Handling Procedure](github-fallback-case-handling-procedure.md). It is temporary and only a stopgap. When TAP returns, cases opened in the fallback are imported into TAP and continue from their current state. TAP has no importer: the SIRT, with agents where useful, submits each report to the intake API with its fallback ID as `external_id`, then opens its case in TAP.
 
 > **[TAP-Q26]** Needed from TAP developers: how a TAP outage is declared and who declares it, how in-flight cases are exported to the fallback and imported back, and how T0, state history and the read-in log are preserved either way. **[TAP-Q01]**
 
@@ -479,7 +479,7 @@ Priority: **F** = foundational (blocks the shape of the procedure), **I** = impo
 
 | ID | Pri | Section | What we need to know | Assumed in this draft |
 | --- | --- | --- | --- | --- |
-| TAP-Q01 | F | Case record | TAP issues a submission receipt (`SUB-`), a vulnerability handle (`VUL-`) and a case handle, and a case can hold several vulnerabilities. How do case, vulnerability and project relate? Where does the case workspace (discussion, drafts, evidence) live? How are cases opened in the GitHub fallback (`ACT-` in `AK-` repos) imported, keeping ID, T0, state and history? | The case handle is the tracking ID; `ACT-` IDs are kept as a cross-reference. |
+| TAP-Q01 | F | Case record | TAP issues a submission receipt (`SUB-`), a vulnerability handle (`VUL-`) and a case handle, and a case can hold several vulnerabilities. How do case, vulnerability and project relate? Where does the case workspace (discussion, drafts, evidence) live? How are cases opened in the GitHub fallback (`ACT-` in `AK-` repos) imported, keeping T0, state and history? **Answered for the ID:** an imported case gets a new handle ([#301](https://github.com/Akrites-Foundation/SIRT/issues/301)). | The case handle is the tracking ID; fallback IDs are kept as a cross-reference in `external_id`. |
 | TAP-Q02 | F | Step 1 | The intake API specification covers submissions by Member organizations with an organization API token. How do reports filed through GitHub private vulnerability reporting or email, and reports entered by staff, reach TAP? How is a wrong-channel report moved private? When does T0 start for each? | All channels end in the same intake; T0 is the moment of receipt. |
 | TAP-Q03 | I | Step 2 | What deduplication and enrichment check (open and closed cases, upstream issues and advisories, prior assessments, threat models, bug bars). Match thresholds. What does a human see afterwards? Co-finder linking. | Automated, under 2 hours; humans confirm in step 3. |
 | TAP-Q04 | F | Steps 1–2 | Which triage outputs TAP produces (verdict, provisional SSVC, severity, exploitation evidence, tier, draft patch, draft report). The intake API can email the submitter at milestones: does that replace or sit beside Template 1, 2a and 2b? | Outputs are proposals; the Case Coordinator sends Templates, and 2a/2b only after human confirmation. |
